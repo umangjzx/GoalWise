@@ -1,0 +1,9 @@
+household,versus,mean_diff,se_across_starts,win_rate,starts
+career_break_and_home_loan,Fixed 60/40,-3.700743415417188e-17,2.3983558466659082e-17,0.0,9
+career_break_and_home_loan,Age glide path,1.2335811384723961e-17,1.1170552308009571e-17,0.0,9
+career_break_and_home_loan,Per-goal SIP plans,0.14945929089078022,0.02172636433767061,1.0,9
+career_break_and_home_loan,Per-goal SIP (annual re-plan),0.07486514866649603,0.010552971814151218,1.0,9
+loan_and_provident_funds,Fixed 60/40,-0.015491276386923526,0.005197779006298514,0.08888888888888889,9
+loan_and_provident_funds,Age glide path,-0.013833514189163437,0.00505655457608265,0.1111111111111111,9
+loan_and_provident_funds,Per-goal SIP plans,0.4788698208594333,0.021544322964469176,1.0,9
+loan_and_provident_funds,Per-goal SIP (annual re-plan),0.2802283534074885,0.01610616646452943,1.0,9

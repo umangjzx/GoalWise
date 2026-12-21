@@ -1,0 +1,2 @@
+strategy,versus,mean_diff,win_rate,tie_rate,se_across_starts,starts
+SP: blended returns (50%),Fixed 60/40,4.934324553889585e-18,0.0,1.0,2.448588645580903e-17,9

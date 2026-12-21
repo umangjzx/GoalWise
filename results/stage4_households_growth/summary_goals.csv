@@ -1,0 +1,40 @@
+household,strategy,goal,type,priority,success_rate,mean_funded
+near_retiree,Fixed 60/40,Retirement,RETIREMENT,3.0,0.3333333333333333,0.8700053492610359
+near_retiree,Fixed 60/40,Child marriage,FIXED,2.0,1.0,1.0
+near_retiree,Fixed 60/40,Medical emergency,RANDOM,3.0,1.0,1.0
+near_retiree,Fixed 60/40,Home upgrade,FLEXIBLE,1.0,1.0,1.0
+near_retiree,SP: prior-mean returns,Retirement,RETIREMENT,3.0,0.1111111111111111,0.8754247064532271
+near_retiree,SP: prior-mean returns,Child marriage,FIXED,2.0,1.0,1.0
+near_retiree,SP: prior-mean returns,Medical emergency,RANDOM,3.0,1.0,1.0
+near_retiree,SP: prior-mean returns,Home upgrade,FLEXIBLE,1.0,1.0,1.0
+near_retiree,"SP: goals first, then growth (2%)",Retirement,RETIREMENT,3.0,0.2222222222222222,0.8863274085589659
+near_retiree,"SP: goals first, then growth (2%)",Child marriage,FIXED,2.0,1.0,0.9999999055555554
+near_retiree,"SP: goals first, then growth (2%)",Medical emergency,RANDOM,3.0,1.0,0.9999999333333335
+near_retiree,"SP: goals first, then growth (2%)",Home upgrade,FLEXIBLE,1.0,1.0,0.9999998999999998
+mid_career_tight,Fixed 60/40,Education child 1,FIXED,3.0,1.0,1.0
+mid_career_tight,Fixed 60/40,Education child 2,FIXED,3.0,0.6111111111111112,0.9626345042597847
+mid_career_tight,Fixed 60/40,Medical emergency,RANDOM,2.5,1.0,1.0
+mid_career_tight,Fixed 60/40,Home renovation,FLEXIBLE,1.5,1.0,1.0
+mid_career_tight,Fixed 60/40,Early retirement,RETIREMENT,2.5,0.0,0.3489024945380972
+mid_career_tight,SP: prior-mean returns,Education child 1,FIXED,3.0,1.0,1.0
+mid_career_tight,SP: prior-mean returns,Education child 2,FIXED,3.0,0.8888888888888888,0.9920573391205002
+mid_career_tight,SP: prior-mean returns,Medical emergency,RANDOM,2.5,1.0,1.0
+mid_career_tight,SP: prior-mean returns,Home renovation,FLEXIBLE,1.5,0.9444444444444444,0.9955544256078466
+mid_career_tight,SP: prior-mean returns,Early retirement,RETIREMENT,2.5,0.0,0.3272625530933213
+mid_career_tight,"SP: goals first, then growth (2%)",Education child 1,FIXED,3.0,1.0,0.9999999777777779
+mid_career_tight,"SP: goals first, then growth (2%)",Education child 2,FIXED,3.0,0.8888888888888888,0.9950418956334494
+mid_career_tight,"SP: goals first, then growth (2%)",Medical emergency,RANDOM,2.5,1.0,0.9999999444444446
+mid_career_tight,"SP: goals first, then growth (2%)",Home renovation,FLEXIBLE,1.5,0.9444444444444444,0.9962570139705874
+mid_career_tight,"SP: goals first, then growth (2%)",Early retirement,RETIREMENT,2.5,0.0,0.3377443674320497
+comfortable,Fixed 60/40,Education,FIXED,3.0,1.0,1.0
+comfortable,Fixed 60/40,Home,FLEXIBLE,2.0,1.0,1.0
+comfortable,Fixed 60/40,Medical emergency,RANDOM,2.5,1.0,1.0
+comfortable,Fixed 60/40,Retirement,RETIREMENT,3.0,1.0,1.0
+comfortable,SP: prior-mean returns,Education,FIXED,3.0,1.0,1.0
+comfortable,SP: prior-mean returns,Home,FLEXIBLE,2.0,1.0,1.0
+comfortable,SP: prior-mean returns,Medical emergency,RANDOM,2.5,1.0,1.0
+comfortable,SP: prior-mean returns,Retirement,RETIREMENT,3.0,1.0,1.0
+comfortable,"SP: goals first, then growth (2%)",Education,FIXED,3.0,1.0,1.0
+comfortable,"SP: goals first, then growth (2%)",Home,FLEXIBLE,2.0,1.0,0.9999999
+comfortable,"SP: goals first, then growth (2%)",Medical emergency,RANDOM,2.5,1.0,0.999999975
+comfortable,"SP: goals first, then growth (2%)",Retirement,RETIREMENT,3.0,1.0,1.0

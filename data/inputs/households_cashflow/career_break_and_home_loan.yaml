@@ -1,0 +1,23 @@
+# Age 35 with a long home loan, a two-year career break (half pay in years 2-3) and a promotion from year 5.
+household:
+  age: 35
+  surplus: 1300000
+  step_up: 0.05
+  initial_wealth: {equity: 500000, debt: 700000, gold: 0}
+  initial_basis:  {equity: 500000, debt: 700000, gold: 0}
+  loans:
+    - {name: Home loan, emi: 420000, years: 10}
+  income_changes:
+    - {from_year: 2, factor: 0.5, to_year: 4}
+    - {from_year: 5, factor: 1.3}
+
+model:
+  alpha: 0.90
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+
+goals:
+  - {name: "Child education", type: FIXED, year: 7, target: 2500000, inflation: education, priority: 3.0, high_priority: true}
+  - {name: "Car", type: FLEXIBLE, year: 3, max_postpone: 2, postpone_penalty: 0.10, target: 800000, inflation: general, priority: 1.0}
+  - {name: "Medical emergency", type: RANDOM, annual_prob: 0.05, target: 500000, inflation: health, priority: 2.5, high_priority: true}

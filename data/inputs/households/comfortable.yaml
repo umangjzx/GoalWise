@@ -1,0 +1,19 @@
+# Age 45, high surplus and a sizeable portfolio; resources exceed needs, so the question is whether the optimiser wastes anything.
+household:
+  age: 45
+  surplus: 1500000
+  step_up: 0.05
+  initial_wealth: {equity: 4000000, debt: 3000000, gold: 1000000}
+  initial_basis:  {equity: 4000000, debt: 3000000, gold: 1000000}
+
+model:
+  alpha: 0.90
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+
+goals:
+  - {name: "Education", type: FIXED, year: 3, target: 3000000, inflation: education, priority: 3.0, high_priority: true}
+  - {name: "Home", type: FLEXIBLE, year: 5, max_postpone: 2, postpone_penalty: 0.10, target: 5000000, inflation: housing, priority: 2.0}
+  - {name: "Medical emergency", type: RANDOM, annual_prob: 0.05, target: 600000, inflation: health, priority: 2.5, high_priority: true}
+  - {name: "Retirement", type: RETIREMENT, year: 10, target: 700000, inflation: general, priority: 3.0, retire_age: 55}

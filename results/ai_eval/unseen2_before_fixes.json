@@ -1,0 +1,246 @@
+{
+ "cases": [
+  {
+   "right": 4,
+   "expected": 4,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: words",
+   "seconds": 42.8,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: yearly",
+   "seconds": 14.1,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 3,
+   "expected": 4,
+   "invented": 0,
+   "problems": [
+    "wealth: got 0, wanted 3000000"
+   ],
+   "case": "u2: L and cr",
+   "seconds": 13.9,
+   "valid": true,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: absolute year",
+   "seconds": 16.5,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: house not investable",
+   "seconds": 12.0,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: two education goals",
+   "seconds": 22.1,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 2,
+   "expected": 4,
+   "invented": 0,
+   "problems": [
+    "wealth: got 4400000, wanted 2200000",
+    "retire_age: got None, wanted 60"
+   ],
+   "case": "u2: retire in N years",
+   "seconds": 14.2,
+   "valid": false,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: step up percent",
+   "seconds": 14.5,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 3,
+   "expected": 3,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: goal without amount",
+   "seconds": 14.3,
+   "valid": false,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: spouse age",
+   "seconds": 11.5,
+   "valid": true,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 2,
+   "expected": 3,
+   "invented": 0,
+   "problems": [
+    "wealth: got 370000, wanted 350000"
+   ],
+   "case": "u2: salary vs invest",
+   "seconds": 11.2,
+   "valid": false,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 6,
+   "expected": 6,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: three goals",
+   "seconds": 24.4,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 3,
+   "expected": 5,
+   "invented": 0,
+   "problems": [
+    "wealth: got 40000000, wanted 25000000",
+    "retire_need: got 2400000, wanted 1440000"
+   ],
+   "case": "u2: crore retirement",
+   "seconds": 12.5,
+   "valid": true,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 1,
+   "expected": 1,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: nothing",
+   "seconds": 13.5,
+   "valid": false,
+   "flagged": 9,
+   "error": null
+  },
+  {
+   "right": 2,
+   "expected": 2,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: only age",
+   "seconds": 8.7,
+   "valid": false,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 2,
+   "expected": 4,
+   "invented": 0,
+   "problems": [
+    "surplus: got 360000, wanted 960000",
+    "goal ('marriage', 2800000, 9) not found"
+   ],
+   "case": "u2: monthly and lump",
+   "seconds": 15.2,
+   "valid": false,
+   "flagged": 2,
+   "error": null
+  },
+  {
+   "right": 4,
+   "expected": 4,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: emi distractor",
+   "seconds": 10.9,
+   "valid": true,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 3,
+   "expected": 4,
+   "invented": 0,
+   "problems": [
+    "surplus: got None, wanted 660000"
+   ],
+   "case": "u2: hinglish 3",
+   "seconds": 14.5,
+   "valid": false,
+   "flagged": 2,
+   "error": null
+  },
+  {
+   "right": 4,
+   "expected": 5,
+   "invented": 1,
+   "problems": [
+    "goal ('medical', 600000, 1) not found",
+    "extra goal ('medical', 600000, None)"
+   ],
+   "case": "u2: next year",
+   "seconds": 14.1,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: long ramble",
+   "seconds": 17.7,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  }
+ ],
+ "accuracy": 0.881,
+ "invented": 1,
+ "failures": 0,
+ "seconds_median": 14.2
+}

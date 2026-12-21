@@ -1,0 +1,3 @@
+strategy,versus,mean_diff,win_rate,tie_rate,se_across_starts,starts
+SP: prior-mean returns,Fixed 60/40,0.0022000231505581477,0.5,0.0,0.004350043880770564,9
+SP: prior-mean returns,"SP: goals first, then growth (2%)",-0.002896956145493537,0.1111111111111111,0.0,0.0008115492551921554,9

@@ -1,0 +1,7 @@
+strategy,goal,type,priority,paths,success_rate,mean_funded,cvar_shortfall,mean_shortfall_rupees
+Fixed 60/40,Education,FIXED,3.0,45,1.0,1.0,2.220446049250313e-16,7.515931259308018e-11
+Fixed 60/40,Marriage,FIXED,2.0,45,1.0,1.0,2.220446049250313e-16,8.311691074590869e-11
+Fixed 60/40,Medical emergency,RANDOM,2.5,24,1.0,1.0,2.220446049250313e-16,1.75189357088109e-11
+"SP: long-run, wealth 0.25",Education,FIXED,3.0,45,1.0,1.0,2.220446049250313e-16,1.5230759892252138e-10
+"SP: long-run, wealth 0.25",Marriage,FIXED,2.0,45,0.9777777777777777,0.9983752279349782,0.01624772065021822,4099.535876675781
+"SP: long-run, wealth 0.25",Medical emergency,RANDOM,2.5,24,1.0,1.0,2.220446049250313e-16,-4.531830441228561e-12

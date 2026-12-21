@@ -1,0 +1,217 @@
+goal,type,priority,needed,funded,shortfall_frac,amount_due,shortfall_rupees,paid_year,high_priority,group,strategy,start,draw,K
+Retirement,RETIREMENT,3.0,True,0.698626071461572,0.30137392853842804,21081251.398232013,6353339.552391411,5.0,False,near_retiree,Fixed 60/40,2008,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,near_retiree,Fixed 60/40,2008,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,Fixed 60/40,2008,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,4051094.744265816,4.4976186600218695e-10,3.0,False,near_retiree,Fixed 60/40,2008,0,10
+Retirement,RETIREMENT,3.0,True,0.698626071461572,0.30137392853842804,21081251.398232013,6353339.552391411,5.0,False,near_retiree,Fixed 60/40,2008,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,near_retiree,Fixed 60/40,2008,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,Fixed 60/40,2008,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,4051094.744265816,4.4976186600218695e-10,3.0,False,near_retiree,Fixed 60/40,2008,1,10
+Retirement,RETIREMENT,3.0,True,0.8326720436036208,0.1673279563963792,21123646.889497712,3534576.6656583846,5.0,False,near_retiree,Fixed 60/40,2009,0,10
+Child marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2499999.9999999995,5.551115123125782e-10,2.0,True,near_retiree,Fixed 60/40,2009,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1504318.0880632491,0.0,4.0,True,near_retiree,Fixed 60/40,2009,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,4074324.4675401743,0.0,3.0,False,near_retiree,Fixed 60/40,2009,0,10
+Retirement,RETIREMENT,3.0,True,0.9126268575011379,0.08737314249886208,21123646.889497712,1845639.4097717283,5.0,False,near_retiree,Fixed 60/40,2009,1,10
+Child marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2499999.9999999995,5.551115123125782e-10,2.0,True,near_retiree,Fixed 60/40,2009,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,Fixed 60/40,2009,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,4074324.4675401743,0.0,3.0,False,near_retiree,Fixed 60/40,2009,1,10
+Retirement,RETIREMENT,3.0,True,0.8183770495286813,0.1816229504713187,19356199.16401678,3515530.0020792,5.0,False,near_retiree,Fixed 60/40,2010,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,near_retiree,Fixed 60/40,2010,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,Fixed 60/40,2010,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3928925.117428326,0.0,3.0,False,near_retiree,Fixed 60/40,2010,0,10
+Retirement,RETIREMENT,3.0,True,0.7406443103590724,0.2593556896409276,19356199.16401678,5020140.383010718,5.0,False,near_retiree,Fixed 60/40,2010,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,near_retiree,Fixed 60/40,2010,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1088235.3574365664,0.0,1.0,True,near_retiree,Fixed 60/40,2010,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3928925.117428326,0.0,3.0,False,near_retiree,Fixed 60/40,2010,1,10
+Retirement,RETIREMENT,3.0,True,0.6954803382538565,0.30451966174614353,18645040.336789582,5677781.376602366,5.0,False,near_retiree,Fixed 60/40,2011,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2406908.9409011994,0.0,2.0,True,near_retiree,Fixed 60/40,2011,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1203454.4704505997,0.0,2.0,True,near_retiree,Fixed 60/40,2011,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,4070648.786504221,0.0,3.0,False,near_retiree,Fixed 60/40,2011,0,10
+Retirement,RETIREMENT,3.0,True,0.7795626953054384,0.22043730469456158,18645040.336789582,4110062.437763276,5.0,False,near_retiree,Fixed 60/40,2011,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2406908.9409011994,0.0,2.0,True,near_retiree,Fixed 60/40,2011,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1677264.4764525995,0.0,8.0,True,near_retiree,Fixed 60/40,2011,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,4070648.786504221,0.0,3.0,False,near_retiree,Fixed 60/40,2011,1,10
+Retirement,RETIREMENT,3.0,True,0.9311125693805413,0.06888743061945868,17828224.09557963,1228140.5504524033,5.0,False,near_retiree,Fixed 60/40,2012,0,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2397998.7930948804,-5.324626946234546e-10,2.0,True,near_retiree,Fixed 60/40,2012,0,10
+Medical emergency,RANDOM,3.0,True,0.9999999999999998,2.220446049250313e-16,1349462.0816180103,2.9964077477418145e-10,5.0,True,near_retiree,Fixed 60/40,2012,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,3925342.4522803356,-8.716011140120407e-10,3.0,False,near_retiree,Fixed 60/40,2012,0,10
+Retirement,RETIREMENT,3.0,True,0.9311125693805413,0.06888743061945868,17828224.09557963,1228140.5504524033,5.0,False,near_retiree,Fixed 60/40,2012,1,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2397998.7930948804,-5.324626946234546e-10,2.0,True,near_retiree,Fixed 60/40,2012,1,10
+Medical emergency,RANDOM,3.0,True,0.9999999999999998,2.220446049250313e-16,1349462.0816180103,2.9964077477418145e-10,5.0,True,near_retiree,Fixed 60/40,2012,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,3925342.4522803356,-8.716011140120407e-10,3.0,False,near_retiree,Fixed 60/40,2012,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16784011.521953,0.0,5.0,False,near_retiree,Fixed 60/40,2013,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2278672.985781991,0.0,2.0,True,near_retiree,Fixed 60/40,2013,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1218303.1458531935,0.0,4.0,True,near_retiree,Fixed 60/40,2013,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,3732071.7131474116,-8.286863890977018e-10,3.0,False,near_retiree,Fixed 60/40,2013,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16784011.521953,0.0,5.0,False,near_retiree,Fixed 60/40,2013,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2278672.985781991,0.0,2.0,True,near_retiree,Fixed 60/40,2013,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1757864.632983794,0.0,10.0,True,near_retiree,Fixed 60/40,2013,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,3732071.7131474116,-8.286863890977018e-10,3.0,False,near_retiree,Fixed 60/40,2013,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,15948380.22526332,0.0,5.0,False,near_retiree,Fixed 60/40,2014,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2206654.9912434327,0.0,2.0,True,near_retiree,Fixed 60/40,2014,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,Fixed 60/40,2014,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3474381.6254416956,3.857338476899947e-10,3.0,False,near_retiree,Fixed 60/40,2014,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,15948380.22526332,0.0,5.0,False,near_retiree,Fixed 60/40,2014,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2206654.9912434327,0.0,2.0,True,near_retiree,Fixed 60/40,2014,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,Fixed 60/40,2014,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3474381.6254416956,3.857338476899947e-10,3.0,False,near_retiree,Fixed 60/40,2014,1,10
+Retirement,RETIREMENT,3.0,True,0.7699395938613599,0.2300604061386401,16037250.725781437,3689536.415320478,5.0,False,near_retiree,Fixed 60/40,2015,0,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2178036.605657238,-4.836212776154176e-10,2.0,True,near_retiree,Fixed 60/40,2015,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1305055.6983718942,0.0,5.0,True,near_retiree,Fixed 60/40,2015,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3591905.5649241144,3.987816260457982e-10,3.0,False,near_retiree,Fixed 60/40,2015,0,10
+Retirement,RETIREMENT,3.0,True,0.8513161166012514,0.1486838833987486,16037250.725781437,2384480.7169485837,5.0,False,near_retiree,Fixed 60/40,2015,1,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2178036.605657238,-4.836212776154176e-10,2.0,True,near_retiree,Fixed 60/40,2015,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1385604.1131105402,0.0,6.0,True,near_retiree,Fixed 60/40,2015,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3591905.5649241144,3.987816260457982e-10,3.0,False,near_retiree,Fixed 60/40,2015,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16143254.38692687,0.0,5.0,False,near_retiree,Fixed 60/40,2016,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2166666.6666666665,0.0,2.0,True,near_retiree,Fixed 60/40,2016,0,10
+Medical emergency,RANDOM,3.0,True,1.0000000000000002,-2.220446049250313e-16,1663829.848973212,-3.694444414777314e-10,10.0,True,near_retiree,Fixed 60/40,2016,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,3581013.299712745,-7.951446833659992e-10,3.0,False,near_retiree,Fixed 60/40,2016,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16143254.38692687,0.0,5.0,False,near_retiree,Fixed 60/40,2016,1,10
+Child marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2166666.6666666665,4.810966440042345e-10,2.0,True,near_retiree,Fixed 60/40,2016,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1039869.8128559802,0.0,1.0,True,near_retiree,Fixed 60/40,2016,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3581013.299712745,3.975723416829996e-10,3.0,False,near_retiree,Fixed 60/40,2016,1,10
+Retirement,RETIREMENT,3.0,True,0.7900333161169811,0.20996668388301887,21081251.398232013,4426360.448191031,5.0,False,near_retiree,SP: prior-mean returns,2008,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,near_retiree,SP: prior-mean returns,2008,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,SP: prior-mean returns,2008,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,4051094.744265816,-8.995237320043739e-10,3.0,False,near_retiree,SP: prior-mean returns,2008,0,10
+Retirement,RETIREMENT,3.0,True,0.7900333161169811,0.20996668388301887,21081251.398232013,4426360.448191031,5.0,False,near_retiree,SP: prior-mean returns,2008,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,near_retiree,SP: prior-mean returns,2008,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,SP: prior-mean returns,2008,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,4051094.744265816,-8.995237320043739e-10,3.0,False,near_retiree,SP: prior-mean returns,2008,1,10
+Retirement,RETIREMENT,3.0,True,0.826433046079453,0.173566953920547,21123646.889497712,3666367.046303355,5.0,False,near_retiree,SP: prior-mean returns,2009,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2499999.9999999995,0.0,2.0,True,near_retiree,SP: prior-mean returns,2009,0,10
+Medical emergency,RANDOM,3.0,True,1.0000000000000002,-2.220446049250313e-16,1504318.0880632491,-3.340257155455826e-10,4.0,True,near_retiree,SP: prior-mean returns,2009,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,4074324.4675401743,0.0,3.0,False,near_retiree,SP: prior-mean returns,2009,0,10
+Retirement,RETIREMENT,3.0,True,0.8854933487010336,0.11450665129896642,21123646.889497712,2418798.0685382113,5.0,False,near_retiree,SP: prior-mean returns,2009,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2499999.9999999995,0.0,2.0,True,near_retiree,SP: prior-mean returns,2009,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,SP: prior-mean returns,2009,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,4074324.4675401743,0.0,3.0,False,near_retiree,SP: prior-mean returns,2009,1,10
+Retirement,RETIREMENT,3.0,True,0.8519542725328708,0.14804572746712918,19356199.16401678,2865602.586235502,5.0,False,near_retiree,SP: prior-mean returns,2010,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,near_retiree,SP: prior-mean returns,2010,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,SP: prior-mean returns,2010,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3928925.117428326,0.0,3.0,False,near_retiree,SP: prior-mean returns,2010,0,10
+Retirement,RETIREMENT,3.0,True,0.843094397489153,0.15690560251084695,19356199.16401678,3037096.092150005,5.0,False,near_retiree,SP: prior-mean returns,2010,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,near_retiree,SP: prior-mean returns,2010,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1088235.3574365664,0.0,1.0,True,near_retiree,SP: prior-mean returns,2010,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3928925.117428326,0.0,3.0,False,near_retiree,SP: prior-mean returns,2010,1,10
+Retirement,RETIREMENT,3.0,True,0.7252527279103808,0.27474727208961924,18645040.336789582,5122673.970533853,5.0,False,near_retiree,SP: prior-mean returns,2011,0,10
+Child marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2406908.9409011994,5.344411448729323e-10,2.0,True,near_retiree,SP: prior-mean returns,2011,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1203454.4704505997,0.0,2.0,True,near_retiree,SP: prior-mean returns,2011,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,4070648.786504221,4.5193280079394395e-10,3.0,False,near_retiree,SP: prior-mean returns,2011,0,10
+Retirement,RETIREMENT,3.0,True,0.7811061504879637,0.21889384951203628,18645040.336789582,4081284.653627065,5.0,False,near_retiree,SP: prior-mean returns,2011,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2406908.9409011994,0.0,2.0,True,near_retiree,SP: prior-mean returns,2011,1,10
+Medical emergency,RANDOM,3.0,True,1.0000000000000002,-2.220446049250313e-16,1677264.4764525995,-3.7242752802870694e-10,8.0,True,near_retiree,SP: prior-mean returns,2011,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,4070648.786504221,-9.038656015878879e-10,3.0,False,near_retiree,SP: prior-mean returns,2011,1,10
+Retirement,RETIREMENT,3.0,True,0.8407404147075904,0.15925958529240958,17828224.09557963,2839315.575962156,5.0,False,near_retiree,SP: prior-mean returns,2012,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2397998.7930948804,0.0,2.0,True,near_retiree,SP: prior-mean returns,2012,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1349462.0816180103,0.0,5.0,True,near_retiree,SP: prior-mean returns,2012,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3925342.4522803356,0.0,3.0,False,near_retiree,SP: prior-mean returns,2012,0,10
+Retirement,RETIREMENT,3.0,True,0.8407404147075904,0.15925958529240958,17828224.09557963,2839315.575962156,5.0,False,near_retiree,SP: prior-mean returns,2012,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2397998.7930948804,0.0,2.0,True,near_retiree,SP: prior-mean returns,2012,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1349462.0816180103,0.0,5.0,True,near_retiree,SP: prior-mean returns,2012,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3925342.4522803356,0.0,3.0,False,near_retiree,SP: prior-mean returns,2012,1,10
+Retirement,RETIREMENT,3.0,True,0.9245264108527822,0.0754735891472178,16784011.521953,1266749.5898500506,5.0,False,near_retiree,SP: prior-mean returns,2013,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2278672.985781991,0.0,2.0,True,near_retiree,SP: prior-mean returns,2013,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1218303.1458531935,0.0,4.0,True,near_retiree,SP: prior-mean returns,2013,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3732071.7131474116,0.0,3.0,False,near_retiree,SP: prior-mean returns,2013,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16784011.521953,0.0,5.0,False,near_retiree,SP: prior-mean returns,2013,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2278672.985781991,0.0,2.0,True,near_retiree,SP: prior-mean returns,2013,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1757864.632983794,0.0,10.0,True,near_retiree,SP: prior-mean returns,2013,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3732071.7131474116,0.0,3.0,False,near_retiree,SP: prior-mean returns,2013,1,10
+Retirement,RETIREMENT,3.0,True,0.9836832700630996,0.016316729936900365,15948380.22526332,260225.4130666238,5.0,False,near_retiree,SP: prior-mean returns,2014,0,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2206654.9912434327,-4.899758357364964e-10,2.0,True,near_retiree,SP: prior-mean returns,2014,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,SP: prior-mean returns,2014,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3474381.6254416956,0.0,3.0,False,near_retiree,SP: prior-mean returns,2014,0,10
+Retirement,RETIREMENT,3.0,True,0.9836832700630996,0.016316729936900365,15948380.22526332,260225.4130666238,5.0,False,near_retiree,SP: prior-mean returns,2014,1,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2206654.9912434327,-4.899758357364964e-10,2.0,True,near_retiree,SP: prior-mean returns,2014,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,SP: prior-mean returns,2014,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3474381.6254416956,0.0,3.0,False,near_retiree,SP: prior-mean returns,2014,1,10
+Retirement,RETIREMENT,3.0,True,0.8066022873308687,0.1933977126691313,16037250.725781437,3101567.6078674956,5.0,False,near_retiree,SP: prior-mean returns,2015,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2178036.605657238,0.0,2.0,True,near_retiree,SP: prior-mean returns,2015,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1305055.6983718942,0.0,5.0,True,near_retiree,SP: prior-mean returns,2015,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3591905.5649241144,3.987816260457982e-10,3.0,False,near_retiree,SP: prior-mean returns,2015,0,10
+Retirement,RETIREMENT,3.0,True,0.8879788100707602,0.11202118992923982,16037250.725781437,1796511.9094956014,5.0,False,near_retiree,SP: prior-mean returns,2015,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2178036.605657238,0.0,2.0,True,near_retiree,SP: prior-mean returns,2015,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1385604.1131105402,0.0,6.0,True,near_retiree,SP: prior-mean returns,2015,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3591905.5649241144,3.987816260457982e-10,3.0,False,near_retiree,SP: prior-mean returns,2015,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16143254.38692687,0.0,5.0,False,near_retiree,SP: prior-mean returns,2016,0,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2166666.6666666665,-4.810966440042345e-10,2.0,True,near_retiree,SP: prior-mean returns,2016,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1663829.848973212,0.0,10.0,True,near_retiree,SP: prior-mean returns,2016,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3581013.299712745,0.0,3.0,False,near_retiree,SP: prior-mean returns,2016,0,10
+Retirement,RETIREMENT,3.0,True,0.9962892629274794,0.0037107370725205646,16143254.38692687,59903.37252469978,5.0,False,near_retiree,SP: prior-mean returns,2016,1,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2166666.6666666665,-4.810966440042345e-10,2.0,True,near_retiree,SP: prior-mean returns,2016,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1039869.8128559802,0.0,1.0,True,near_retiree,SP: prior-mean returns,2016,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3581013.299712745,3.975723416829996e-10,3.0,False,near_retiree,SP: prior-mean returns,2016,1,10
+Retirement,RETIREMENT,3.0,True,0.7979494148557118,0.2020505851442882,21081251.398232013,4259479.180586622,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2008,0,10
+Child marriage,FIXED,2.0,True,0.9999998999999999,1.0000000005838672e-07,2481751.5908253063,0.24817515922743197,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2008,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"SP: goals first, then growth (2%)",2008,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999998999999998,1.0000000016940902e-07,4051094.744265816,0.4051094751128736,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2008,0,10
+Retirement,RETIREMENT,3.0,True,0.7979489160308015,0.20205108396919846,21081251.398232013,4259489.696439959,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2008,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2008,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"SP: goals first, then growth (2%)",2008,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999998999999998,1.0000000016940902e-07,4051094.744265816,0.4051094751128736,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2008,1,10
+Retirement,RETIREMENT,3.0,True,0.9301065826389558,0.06989341736104415,21123646.889497712,1476403.8682349857,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2009,0,10
+Child marriage,FIXED,2.0,True,0.9999999,9.999999994736442e-08,2499999.9999999995,0.24999999986841098,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2009,0,10
+Medical emergency,RANDOM,3.0,True,0.9999999,9.999999994736442e-08,1504318.0880632491,0.15043180872714426,4.0,True,near_retiree,"SP: goals first, then growth (2%)",2009,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999,9.999999994736442e-08,4074324.4675401743,0.40743244653956295,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2009,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21123646.889497712,0.0,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2009,1,10
+Child marriage,FIXED,2.0,True,0.9999999,9.999999994736442e-08,2499999.9999999995,0.24999999986841098,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2009,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"SP: goals first, then growth (2%)",2009,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999,9.999999994736442e-08,4074324.4675401743,0.40743244653956295,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2009,1,10
+Retirement,RETIREMENT,3.0,True,0.8311245467601567,0.16887545323984332,19356199.16401678,3268786.90682401,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2010,0,10
+Child marriage,FIXED,2.0,True,0.9999998999999998,1.0000000016940902e-07,2364706.103064603,0.23647061070706285,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2010,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"SP: goals first, then growth (2%)",2010,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999000000002,9.999999983634211e-08,3928925.117428326,0.39289251109983303,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2010,0,10
+Retirement,RETIREMENT,3.0,True,0.8130514699779379,0.18694853002206213,19356199.16401678,3618612.980527205,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2010,1,10
+Child marriage,FIXED,2.0,True,0.9999998999999999,1.0000000005838672e-07,2364706.103064603,0.23647061044452775,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2010,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1088235.3574365664,0.0,1.0,True,near_retiree,"SP: goals first, then growth (2%)",2010,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999998999999999,1.0000000005838672e-07,3928925.117428326,0.39289251197222963,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2010,1,10
+Retirement,RETIREMENT,3.0,True,0.6973077712608843,0.3026922287391157,18645040.336789582,5643708.814473552,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2011,0,10
+Child marriage,FIXED,2.0,True,0.9999999,9.999999994736442e-08,2406908.9409011994,0.24069089396343088,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2011,0,10
+Medical emergency,RANDOM,3.0,True,0.9999999,9.999999994736442e-08,1203454.4704505997,0.12034544698171544,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2011,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999,9.999999994736442e-08,4070648.786504221,0.4070648784361611,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2011,0,10
+Retirement,RETIREMENT,3.0,True,0.7765518663905451,0.22344813360945492,18645040.336789582,4166199.464328635,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2011,1,10
+Child marriage,FIXED,2.0,True,0.9999998999999998,1.0000000016940902e-07,2406908.9409011994,0.240690894497872,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2011,1,10
+Medical emergency,RANDOM,3.0,True,0.9999999,9.999999994736442e-08,1677264.4764525995,0.16772644755697616,8.0,True,near_retiree,"SP: goals first, then growth (2%)",2011,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999,9.999999994736442e-08,4070648.786504221,0.4070648784361611,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2011,1,10
+Retirement,RETIREMENT,3.0,True,0.8442944698722413,0.15570553012775867,17828224.09557963,2775953.0840387074,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2012,0,10
+Child marriage,FIXED,2.0,True,0.9999999000000002,9.999999983634211e-08,2397998.7930948804,0.23979987891703664,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2012,0,10
+Medical emergency,RANDOM,3.0,True,0.9999999000000002,9.999999983634211e-08,1349462.0816180103,0.1349462079409509,5.0,True,near_retiree,"SP: goals first, then growth (2%)",2012,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999,9.999999994736442e-08,3925342.4522803356,0.39253424502142087,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2012,0,10
+Retirement,RETIREMENT,3.0,True,0.8442944698722413,0.15570553012775867,17828224.09557963,2775953.0840387074,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2012,1,10
+Child marriage,FIXED,2.0,True,0.9999999000000002,9.999999983634211e-08,2397998.7930948804,0.23979987891703664,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2012,1,10
+Medical emergency,RANDOM,3.0,True,0.9999999000000002,9.999999983634211e-08,1349462.0816180103,0.1349462079409509,5.0,True,near_retiree,"SP: goals first, then growth (2%)",2012,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999,9.999999994736442e-08,3925342.4522803356,0.39253424502142087,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2012,1,10
+Retirement,RETIREMENT,3.0,True,0.9384650595201424,0.061534940479857636,16784011.521953,1032803.1500166227,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2013,0,10
+Child marriage,FIXED,2.0,True,0.9999999000000002,9.999999983634211e-08,2278672.985781991,0.2278672982052763,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2013,0,10
+Medical emergency,RANDOM,3.0,True,0.9999998999999999,1.0000000005838672e-07,1218303.1458531935,0.12183031465645207,4.0,True,near_retiree,"SP: goals first, then growth (2%)",2013,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999998999999999,1.0000000005838672e-07,3732071.7131474116,0.3732071715326446,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2013,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16784011.521953,0.0,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2013,1,10
+Child marriage,FIXED,2.0,True,0.9999999000000002,9.999999983634211e-08,2278672.985781991,0.2278672982052763,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2013,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1757864.632983794,0.0,10.0,True,near_retiree,"SP: goals first, then growth (2%)",2013,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999998999999999,1.0000000005838672e-07,3732071.7131474116,0.3732071715326446,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2013,1,10
+Retirement,RETIREMENT,3.0,True,0.9801419868919873,0.019858013108012718,15948380.22526332,316703.1435648498,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2014,0,10
+Child marriage,FIXED,2.0,True,0.9999999,9.999999994736442e-08,2206654.9912434327,0.2206654990081947,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2014,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"SP: goals first, then growth (2%)",2014,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999,9.999999994736442e-08,3474381.6254416956,0.34743816236129343,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2014,0,10
+Retirement,RETIREMENT,3.0,True,0.9801419868919873,0.019858013108012718,15948380.22526332,316703.1435648498,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2014,1,10
+Child marriage,FIXED,2.0,True,0.9999999,9.999999994736442e-08,2206654.9912434327,0.2206654990081947,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2014,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"SP: goals first, then growth (2%)",2014,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999,9.999999994736442e-08,3474381.6254416956,0.34743816236129343,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2014,1,10
+Retirement,RETIREMENT,3.0,True,0.8205691492477771,0.17943085075222287,16037250.725781437,2877577.541453667,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2015,0,10
+Child marriage,FIXED,2.0,True,0.9999999000000002,9.999999983634211e-08,2178036.605657238,0.21780366020927094,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2015,0,10
+Medical emergency,RANDOM,3.0,True,0.9999999,9.999999994736442e-08,1305055.6983718942,0.13050556976849706,5.0,True,near_retiree,"SP: goals first, then growth (2%)",2015,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999998999999999,1.0000000005838672e-07,3591905.5649241144,0.359190556702131,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2015,0,10
+Retirement,RETIREMENT,3.0,True,0.9019456638500163,0.09805433614998371,16037250.725781437,1572521.9735873432,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2015,1,10
+Child marriage,FIXED,2.0,True,0.9999999000000002,9.999999983634211e-08,2178036.605657238,0.21780366020927094,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2015,1,10
+Medical emergency,RANDOM,3.0,True,0.9999999,9.999999994736442e-08,1385604.1131105402,0.13856041123812193,6.0,True,near_retiree,"SP: goals first, then growth (2%)",2015,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999998999999999,1.0000000005838672e-07,3591905.5649241144,0.359190556702131,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2015,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16143254.38692687,0.0,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2016,0,10
+Child marriage,FIXED,2.0,True,0.9999999000000002,9.999999983634211e-08,2166666.6666666665,0.21666666631207457,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2016,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1663829.848973212,0.0,10.0,True,near_retiree,"SP: goals first, then growth (2%)",2016,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999000000002,9.999999983634211e-08,3581013.299712745,0.35810132938521344,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2016,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16143254.38692687,0.0,5.0,False,near_retiree,"SP: goals first, then growth (2%)",2016,1,10
+Child marriage,FIXED,2.0,True,0.9999999000000002,9.999999983634211e-08,2166666.6666666665,0.21666666631207457,2.0,True,near_retiree,"SP: goals first, then growth (2%)",2016,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1039869.8128559802,0.0,1.0,True,near_retiree,"SP: goals first, then growth (2%)",2016,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999,9.999999994736442e-08,3581013.299712745,0.35810132978278575,3.0,False,near_retiree,"SP: goals first, then growth (2%)",2016,1,10

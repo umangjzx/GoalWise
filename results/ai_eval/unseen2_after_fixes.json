@@ -1,0 +1,234 @@
+{
+ "cases": [
+  {
+   "right": 4,
+   "expected": 4,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: words",
+   "seconds": 15.6,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: yearly",
+   "seconds": 15.9,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 4,
+   "expected": 4,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: L and cr",
+   "seconds": 16.3,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: absolute year",
+   "seconds": 19.4,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: house not investable",
+   "seconds": 12.8,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: two education goals",
+   "seconds": 20.3,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 4,
+   "expected": 4,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: retire in N years",
+   "seconds": 12.0,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: step up percent",
+   "seconds": 15.1,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 3,
+   "expected": 3,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: goal without amount",
+   "seconds": 14.9,
+   "valid": false,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: spouse age",
+   "seconds": 12.0,
+   "valid": true,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 3,
+   "expected": 3,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: salary vs invest",
+   "seconds": 11.8,
+   "valid": false,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 6,
+   "expected": 6,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: three goals",
+   "seconds": 24.8,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: crore retirement",
+   "seconds": 13.3,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 1,
+   "expected": 1,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: nothing",
+   "seconds": 15.0,
+   "valid": false,
+   "flagged": 9,
+   "error": null
+  },
+  {
+   "right": 2,
+   "expected": 2,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: only age",
+   "seconds": 9.6,
+   "valid": false,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 2,
+   "expected": 4,
+   "invented": 0,
+   "problems": [
+    "surplus: got 360000, wanted 960000",
+    "goal ('marriage', 2800000, 9) not found"
+   ],
+   "case": "u2: monthly and lump",
+   "seconds": 15.9,
+   "valid": false,
+   "flagged": 3,
+   "error": null
+  },
+  {
+   "right": 4,
+   "expected": 4,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: emi distractor",
+   "seconds": 12.0,
+   "valid": true,
+   "flagged": 1,
+   "error": null
+  },
+  {
+   "right": 4,
+   "expected": 4,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: hinglish 3",
+   "seconds": 15.9,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 4,
+   "expected": 5,
+   "invented": 1,
+   "problems": [
+    "goal ('medical', 600000, 1) not found",
+    "extra goal ('medical', 600000, None)"
+   ],
+   "case": "u2: next year",
+   "seconds": 15.4,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  },
+  {
+   "right": 5,
+   "expected": 5,
+   "invented": 0,
+   "problems": [],
+   "case": "u2: long ramble",
+   "seconds": 17.7,
+   "valid": true,
+   "flagged": 0,
+   "error": null
+  }
+ ],
+ "accuracy": 0.964,
+ "invented": 1,
+ "failures": 0,
+ "seconds_median": 15.4
+}

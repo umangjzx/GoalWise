@@ -1,0 +1,97 @@
++ ... | Out-Null; python scripts/stage4_report.py *> results\stage4\console ...
+ 
+Backtest: starts 2008..2016, 10-year windows, 10 event draws, data to FY2025; re-optimisation tree [4, 3, 3]
+main: 450 paths in 326 s; optimiser failures: 0
+
+== Strategy comparison (all starts and draws) ==
+                     strategy  paths  score  hp_all_funded  weighted_shortfall  terminal_real_mean  terminal_real_median  terminal_real_p05  turnover    tax_paid  equity  debt  gold  cvar_weighted_shortfall
+                  Fixed 60/40     90  0.987          1.000               0.013       5,962,240.302         6,227,337.773      3,763,040.132     0.007 221,832.501   0.600 0.400 0.000                    0.059
+               Age glide path     90  0.987          1.000               0.013       5,741,347.634         5,998,293.449      3,821,024.889     0.009 243,608.834   0.455 0.545 0.000                    0.058
+           Per-goal SIP plans     90  0.558          0.000               0.442       2,713,614.782         2,729,316.480      2,311,124.551     0.062 419,668.997   0.194 0.806 0.000                    0.538
+Per-goal SIP (annual re-plan)     90  0.779          0.000               0.221       5,088,823.940         4,943,279.909      4,616,915.685     0.058 518,538.846   0.205 0.795 0.000                    0.316
+                   Rolling SP     90  0.957          1.000               0.043       6,018,432.318         5,584,667.373      4,364,314.584     0.119 137,229.946   0.453 0.049 0.498                    0.110
+
+== Per-goal funding: success rate / mean funded / CVaR90 of shortfall ==
+                     strategy              goal       type  priority  paths  success_rate  mean_funded  cvar_shortfall  mean_shortfall_rupees
+                  Fixed 60/40   Child education      FIXED     3.000     90         1.000        1.000           0.000                  0.000
+                  Fixed 60/40 Home down payment   FLEXIBLE     2.000     90         1.000        1.000           0.000                 -0.000
+                  Fixed 60/40 Medical emergency     RANDOM     2.500     47         1.000        1.000           0.000                 -0.000
+                  Fixed 60/40    Child marriage      FIXED     1.500     90         1.000        1.000           0.000                  0.000
+                  Fixed 60/40 Retirement corpus RETIREMENT     3.000     90         0.667        0.950           0.234            468,837.201
+               Age glide path   Child education      FIXED     3.000     90         1.000        1.000           0.000                  0.000
+               Age glide path Home down payment   FLEXIBLE     2.000     90         1.000        1.000           0.000                 -0.000
+               Age glide path Medical emergency     RANDOM     2.500     47         1.000        1.000           0.000                  0.000
+               Age glide path    Child marriage      FIXED     1.500     90         1.000        1.000           0.000                 -0.000
+               Age glide path Retirement corpus RETIREMENT     3.000     90         0.667        0.947           0.231            499,281.485
+           Per-goal SIP plans   Child education      FIXED     3.000     90         0.000        0.524           0.548          1,206,299.047
+           Per-goal SIP plans Home down payment   FLEXIBLE     2.000     90         0.000        0.516           0.544          1,779,569.071
+           Per-goal SIP plans Medical emergency     RANDOM     2.500     47         0.000        0.518           0.598            340,942.152
+           Per-goal SIP plans    Child marriage      FIXED     1.500     90         0.000        0.494           0.610          1,183,389.310
+           Per-goal SIP plans Retirement corpus RETIREMENT     3.000     90         0.000        0.494           0.597          4,317,669.969
+Per-goal SIP (annual re-plan)   Child education      FIXED     3.000     90         0.000        0.584           0.486          1,054,639.546
+Per-goal SIP (annual re-plan) Home down payment   FLEXIBLE     2.000     90         0.000        0.639           0.443          1,333,996.544
+Per-goal SIP (annual re-plan) Medical emergency     RANDOM     2.500     47         0.000        0.668           0.643            217,797.010
+Per-goal SIP (annual re-plan)    Child marriage      FIXED     1.500     90         0.000        0.939           0.147            149,177.444
+Per-goal SIP (annual re-plan) Retirement corpus RETIREMENT     3.000     90         0.000        0.947           0.095            448,456.280
+                   Rolling SP   Child education      FIXED     3.000     90         1.000        1.000           0.000                 -0.000
+                   Rolling SP Home down payment   FLEXIBLE     2.000     90         0.289        0.769           0.571            897,374.400
+                   Rolling SP Medical emergency     RANDOM     2.500     47         1.000        1.000           0.000                 -0.000
+                   Rolling SP    Child marriage      FIXED     1.500     90         1.000        1.000           0.000                 -0.000
+                   Rolling SP Retirement corpus RETIREMENT     3.000     90         0.767        0.983           0.132            169,955.399
+
+== Priority-weighted funding score by start year ==
+strategy  Fixed 60/40  Age glide path  Per-goal SIP plans  Per-goal SIP (annual re-plan)  Rolling SP
+start                                                                                               
+2008            0.966           0.960               0.514                          0.758       0.895
+2009            0.972           0.965               0.548                          0.773       0.914
+2010            0.948           0.955               0.521                          0.760       0.952
+2011            1.000           1.000               0.528                          0.751       0.918
+2012            1.000           1.000               0.542                          0.761       0.947
+2013            1.000           1.000               0.598                          0.803       1.000
+2014            1.000           1.000               0.615                          0.809       0.992
+2015            1.000           1.000               0.579                          0.793       0.998
+2016            1.000           1.000               0.577                          0.801       1.000
+
+== Rolling SP vs baselines on identical paths (score difference; SE across start years) ==
+  strategy                        versus  mean_diff  win_rate  tie_rate  se_across_starts  starts
+Rolling SP                   Fixed 60/40     -0.030     0.056     0.289             0.012       9
+Rolling SP                Age glide path     -0.029     0.056     0.289             0.011       9
+Rolling SP            Per-goal SIP plans      0.399     1.000     0.000             0.007       9
+Rolling SP Per-goal SIP (annual re-plan)      0.178     1.000     0.000             0.008       9
+
+== Stress tests: plans starting just before the 2008 crash (FY2007) and the 2020 crash (FY2019) (73 s) ==
+                     strategy  start  score  hp_all_funded  terminal_real    min_wealth
+                  Fixed 60/40   2007  0.971          1.000  4,401,320.958 1,193,790.965
+                  Fixed 60/40   2019  1.000          1.000  3,604,563.725 1,900,000.000
+               Age glide path   2007  0.964          1.000  4,295,999.517 1,106,848.420
+               Age glide path   2019  1.000          1.000  3,471,386.615 1,887,108.327
+           Per-goal SIP plans   2007  0.539          0.000  2,475,332.434 1,900,000.000
+           Per-goal SIP plans   2019  0.636          0.000  2,329,804.552 1,900,000.000
+Per-goal SIP (annual re-plan)   2007  0.763          0.000  5,419,218.985 1,900,000.000
+Per-goal SIP (annual re-plan)   2019  0.768          0.000  3,738,567.358 1,900,000.000
+                   Rolling SP   2007  0.912          1.000  3,911,056.599 1,900,000.000
+                   Rolling SP   2019  1.000          1.000  4,826,453.060 1,900,000.000
+
+== Sensitivity of the rolling SP (914 s; 5 draws per start) ==
+               strategy  paths  score  hp_all_funded  weighted_shortfall  terminal_real_mean  terminal_real_median  terminal_real_p05  turnover    tax_paid  equity  debt  gold  cvar_weighted_shortfall
+SP: default (reference)     45  0.957          1.000               0.043       5,969,132.442         5,573,041.107      4,364,314.584     0.122 136,408.288   0.452 0.049 0.500                    0.108
+    SP: CVaR limit 0.00     45  0.957          1.000               0.043       5,969,078.255         5,573,041.107      4,364,030.680     0.121 135,582.533   0.452 0.049 0.499                    0.108
+    SP: CVaR limit 0.05     45  0.953          1.000               0.047       5,993,802.648         5,688,993.459      4,364,314.584     0.129 135,341.195   0.445 0.053 0.502                    0.108
+    SP: CVaR limit 0.50     45  0.957          1.000               0.043       5,969,132.442         5,573,041.107      4,364,314.584     0.122 136,408.288   0.452 0.049 0.500                    0.108
+    SP: CVaR level 0.95     45  0.956          1.000               0.044       6,039,719.972         5,688,993.459      4,364,314.584     0.123 139,415.081   0.458 0.043 0.499                    0.108
+   SP: equal priorities     45  0.978          1.000               0.022       5,451,999.494         5,413,071.169      3,695,240.731     0.124 148,730.892   0.524 0.038 0.439                    0.068
+         SP: single CPI     45  0.957          1.000               0.043       6,080,595.794         6,018,880.099      4,314,518.977     0.138 150,345.486   0.451 0.061 0.488                    0.108
+ SP: prior-mean returns     45  0.992          1.000               0.008       6,249,471.271         5,531,630.864      4,596,951.566     0.130 312,307.016   0.780 0.116 0.104                    0.035
+
+Funding success by goal for each variant:
+               strategy  Child education  Child marriage  Home down payment  Medical emergency  Retirement corpus
+    SP: CVaR level 0.95            1.000           1.000              0.289              1.000              0.800
+    SP: CVaR limit 0.00            1.000           1.000              0.289              1.000              0.733
+    SP: CVaR limit 0.05            1.000           1.000              0.289              1.000              0.733
+    SP: CVaR limit 0.50            1.000           1.000              0.289              1.000              0.733
+SP: default (reference)            1.000           1.000              0.289              1.000              0.733
+   SP: equal priorities            1.000           1.000              0.867              1.000              0.511
+ SP: prior-mean returns            1.000           1.000              0.733              1.000              0.800
+         SP: single CPI            1.000           1.000              0.244              1.000              0.800
+
+Tables and figures written to C:\Users\UMANG JAISWAL N\OneDrive\Desktop\Sem-8\Minor-Project\goalwise\results\stage4 (total 1314 s)

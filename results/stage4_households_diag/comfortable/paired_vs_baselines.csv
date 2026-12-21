@@ -1,0 +1,5 @@
+strategy,versus,mean_diff,win_rate,tie_rate,se_across_starts,starts
+"SP: long-run, wealth 5",Fixed 60/40,-0.001029551861741133,0.0,0.8888888888888888,0.0010295518617411384,9
+"SP: long-run, wealth 5","SP: long-run, wealth 50",0.26085045559462905,1.0,0.0,0.0010543063101329405,9
+"SP: long-run, wealth 5","SP: long-run, no CVaR limit",-0.0010543063101329513,0.0,0.8888888888888888,0.0010543063101329513,9
+"SP: long-run, wealth 5","SP: long-run, wealth 50, no CVaR limit",0.4751361698803431,1.0,0.0,0.0010543063101329487,9

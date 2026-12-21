@@ -1,0 +1,676 @@
+goal,type,priority,needed,funded,shortfall_frac,amount_due,shortfall_rupees,paid_year,high_priority,group,strategy,start,draw,K
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2008,0,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1080291.9318042176,-2.3987299520116637e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2008,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2008,1,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1080291.9318042176,-2.3987299520116637e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2008,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2008,2,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1080291.9318042176,-2.3987299520116637e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2008,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2008,3,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1080291.9318042176,-2.3987299520116637e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2008,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2008,4,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1080291.9318042176,-2.3987299520116637e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,903953.6907530928,-2.007180401337944e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2008,4,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,4588893.39844294,-1.0189390217003469e-09,7.0,True,career_break_and_home_loan,Fixed 60/40,2009,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2009,0,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,4588893.39844294,-1.0189390217003469e-09,7.0,True,career_break_and_home_loan,Fixed 60/40,2009,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2009,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,4588893.39844294,-1.0189390217003469e-09,7.0,True,career_break_and_home_loan,Fixed 60/40,2009,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2009,2,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,4588893.39844294,-1.0189390217003469e-09,7.0,True,career_break_and_home_loan,Fixed 60/40,2009,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2009,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2009,4,10
+Car,FLEXIBLE,1.0,True,0.9999999999999998,2.220446049250313e-16,1086486.5246773798,2.4124847112835907e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,679054.0779233624,0.0,3.0,True,career_break_and_home_loan,Fixed 60/40,2009,4,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2010,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2010,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2010,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2010,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2010,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,767182.8677024806,0.0,6.0,True,career_break_and_home_loan,Fixed 60/40,2010,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2010,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2010,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,767182.8677024806,0.0,6.0,True,career_break_and_home_loan,Fixed 60/40,2010,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2010,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2010,4,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,797770.3050640929,-1.771405922088782e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2010,4,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,4044301.321370043,-8.980152891013932e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2011,0,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1042157.3499560832,-2.314054170407161e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,601727.2352252998,0.0,2.0,True,career_break_and_home_loan,Fixed 60/40,2011,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2011,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,838632.2382262998,0.0,8.0,True,career_break_and_home_loan,Fixed 60/40,2011,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,4044301.321370043,-8.980152891013932e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2011,2,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1042157.3499560832,-2.314054170407161e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,601727.2352252998,0.0,2.0,True,career_break_and_home_loan,Fixed 60/40,2011,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2011,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2011,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,838632.2382262998,0.0,8.0,True,career_break_and_home_loan,Fixed 60/40,2011,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2011,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2011,4,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,770371.4746497405,-1.710568297341154e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2011,4,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4001943.6593324733,4.4430499938435656e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2012,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2012,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4001943.6593324733,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2012,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,674731.0408090051,0.0,5.0,True,career_break_and_home_loan,Fixed 60/40,2012,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,4001943.6593324733,-8.886099987687131e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2012,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,553828.5303667028,0.0,1.0,True,career_break_and_home_loan,Fixed 60/40,2012,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4001943.6593324733,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2012,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2012,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,616127.640550946,0.0,3.0,True,career_break_and_home_loan,Fixed 60/40,2012,3,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4001943.6593324733,4.4430499938435656e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2012,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,709048.3472664272,0.0,6.0,True,career_break_and_home_loan,Fixed 60/40,2012,4,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2013,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2013,0,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2013,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,878932.316491897,0.0,10.0,True,career_break_and_home_loan,Fixed 60/40,2013,1,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2013,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,696854.1468064822,0.0,6.0,True,career_break_and_home_loan,Fixed 60/40,2013,2,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2013,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2013,3,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2013,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2013,4,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2014,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2014,0,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2014,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2014,1,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2014,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2014,2,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2014,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2014,3,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2014,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2014,4,10
+Child education,FIXED,3.0,True,1.0,0.0,3455453.788509576,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2015,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,652527.8491859471,0.0,5.0,True,career_break_and_home_loan,Fixed 60/40,2015,0,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3455453.788509576,3.8363243565315576e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2015,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,692802.0565552701,0.0,6.0,True,career_break_and_home_loan,Fixed 60/40,2015,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3455453.788509576,-7.672648713063115e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2015,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2015,2,10
+Child education,FIXED,3.0,True,1.0,0.0,3455453.788509576,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2015,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,626392.4592973436,0.0,4.0,True,career_break_and_home_loan,Fixed 60/40,2015,3,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3455453.788509576,3.8363243565315576e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2015,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Fixed 60/40,2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,575407.026563839,0.0,3.0,True,career_break_and_home_loan,Fixed 60/40,2015,4,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3447596.532702915,-7.655202100449265e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2016,0,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,891428.5714285712,-1.9793690496174215e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831914.924486606,0.0,10.0,True,career_break_and_home_loan,Fixed 60/40,2016,0,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2016,1,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,False,career_break_and_home_loan,Fixed 60/40,2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,519934.9064279901,0.0,1.0,True,career_break_and_home_loan,Fixed 60/40,2016,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3447596.532702915,-7.655202100449265e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2016,2,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,891428.5714285712,-1.9793690496174215e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,750203.4174125304,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2016,2,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Fixed 60/40,2016,3,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,False,career_break_and_home_loan,Fixed 60/40,2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,519934.9064279901,0.0,1.0,True,career_break_and_home_loan,Fixed 60/40,2016,3,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3447596.532702915,-7.655202100449265e-10,7.0,True,career_break_and_home_loan,Fixed 60/40,2016,4,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,891428.5714285712,-1.9793690496174215e-10,3.0,False,career_break_and_home_loan,Fixed 60/40,2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Fixed 60/40,2016,4,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Age glide path,2008,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Age glide path,2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2008,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Age glide path,2008,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Age glide path,2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2008,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Age glide path,2008,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Age glide path,2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2008,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Age glide path,2008,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Age glide path,2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2008,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Age glide path,2008,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Age glide path,2008,4,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999999,1.1102230246251565e-16,903953.6907530928,1.003590200668972e-10,7.0,True,career_break_and_home_loan,Age glide path,2008,4,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Age glide path,2009,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Age glide path,2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2009,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Age glide path,2009,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Age glide path,2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2009,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Age glide path,2009,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Age glide path,2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2009,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Age glide path,2009,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Age glide path,2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2009,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Age glide path,2009,4,10
+Car,FLEXIBLE,1.0,True,0.9999999999999998,2.220446049250313e-16,1086486.5246773798,2.4124847112835907e-10,3.0,False,career_break_and_home_loan,Age glide path,2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,679054.0779233624,0.0,3.0,True,career_break_and_home_loan,Age glide path,2009,4,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Age glide path,2010,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Age glide path,2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2010,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Age glide path,2010,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Age glide path,2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2010,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Age glide path,2010,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Age glide path,2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,767182.8677024806,0.0,6.0,True,career_break_and_home_loan,Age glide path,2010,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Age glide path,2010,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Age glide path,2010,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,767182.8677024806,0.0,6.0,True,career_break_and_home_loan,Age glide path,2010,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Age glide path,2010,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,False,career_break_and_home_loan,Age glide path,2010,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,797770.3050640929,0.0,7.0,True,career_break_and_home_loan,Age glide path,2010,4,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4044301.321370043,4.490076445506966e-10,7.0,True,career_break_and_home_loan,Age glide path,2011,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,False,career_break_and_home_loan,Age glide path,2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,601727.2352252998,0.0,2.0,True,career_break_and_home_loan,Age glide path,2011,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Age glide path,2011,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,False,career_break_and_home_loan,Age glide path,2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,838632.2382262998,0.0,8.0,True,career_break_and_home_loan,Age glide path,2011,1,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4044301.321370043,4.490076445506966e-10,7.0,True,career_break_and_home_loan,Age glide path,2011,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,False,career_break_and_home_loan,Age glide path,2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,601727.2352252998,0.0,2.0,True,career_break_and_home_loan,Age glide path,2011,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Age glide path,2011,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,False,career_break_and_home_loan,Age glide path,2011,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,838632.2382262998,0.0,8.0,True,career_break_and_home_loan,Age glide path,2011,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Age glide path,2011,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,False,career_break_and_home_loan,Age glide path,2011,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,770371.4746497405,0.0,7.0,True,career_break_and_home_loan,Age glide path,2011,4,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4001943.6593324733,4.4430499938435656e-10,7.0,True,career_break_and_home_loan,Age glide path,2012,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Age glide path,2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2012,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4001943.6593324733,0.0,7.0,True,career_break_and_home_loan,Age glide path,2012,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Age glide path,2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,674731.0408090051,0.0,5.0,True,career_break_and_home_loan,Age glide path,2012,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4001943.6593324733,0.0,7.0,True,career_break_and_home_loan,Age glide path,2012,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Age glide path,2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,553828.5303667028,0.0,1.0,True,career_break_and_home_loan,Age glide path,2012,2,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4001943.6593324733,4.4430499938435656e-10,7.0,True,career_break_and_home_loan,Age glide path,2012,3,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1009595.2887215572,-2.241751870183511e-10,3.0,False,career_break_and_home_loan,Age glide path,2012,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,616127.640550946,-1.368078185295265e-10,3.0,True,career_break_and_home_loan,Age glide path,2012,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4001943.6593324733,0.0,7.0,True,career_break_and_home_loan,Age glide path,2012,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Age glide path,2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,709048.3472664272,0.0,6.0,True,career_break_and_home_loan,Age glide path,2012,4,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3752403.8461538455,4.166005147691993e-10,7.0,True,career_break_and_home_loan,Age glide path,2013,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Age glide path,2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2013,0,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3752403.8461538455,4.166005147691993e-10,7.0,True,career_break_and_home_loan,Age glide path,2013,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Age glide path,2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,878932.316491897,0.0,10.0,True,career_break_and_home_loan,Age glide path,2013,1,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Age glide path,2013,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Age glide path,2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,696854.1468064822,0.0,6.0,True,career_break_and_home_loan,Age glide path,2013,2,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3752403.8461538455,4.166005147691993e-10,7.0,True,career_break_and_home_loan,Age glide path,2013,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Age glide path,2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2013,3,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3752403.8461538455,4.166005147691993e-10,7.0,True,career_break_and_home_loan,Age glide path,2013,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,955450.2369668247,0.0,3.0,False,career_break_and_home_loan,Age glide path,2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2013,4,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Age glide path,2014,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Age glide path,2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2014,0,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Age glide path,2014,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Age glide path,2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2014,1,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Age glide path,2014,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Age glide path,2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2014,2,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Age glide path,2014,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Age glide path,2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2014,3,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Age glide path,2014,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,916987.7408056041,0.0,3.0,False,career_break_and_home_loan,Age glide path,2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2014,4,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3455453.788509576,3.8363243565315576e-10,7.0,True,career_break_and_home_loan,Age glide path,2015,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Age glide path,2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,652527.8491859471,0.0,5.0,True,career_break_and_home_loan,Age glide path,2015,0,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3455453.788509576,3.8363243565315576e-10,7.0,True,career_break_and_home_loan,Age glide path,2015,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Age glide path,2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,692802.0565552701,0.0,6.0,True,career_break_and_home_loan,Age glide path,2015,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3455453.788509576,-7.672648713063115e-10,7.0,True,career_break_and_home_loan,Age glide path,2015,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Age glide path,2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2015,2,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3455453.788509576,3.8363243565315576e-10,7.0,True,career_break_and_home_loan,Age glide path,2015,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Age glide path,2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,626392.4592973436,0.0,4.0,True,career_break_and_home_loan,Age glide path,2015,3,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3455453.788509576,3.8363243565315576e-10,7.0,True,career_break_and_home_loan,Age glide path,2015,4,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,908485.8569051581,1.0086219158824218e-10,3.0,False,career_break_and_home_loan,Age glide path,2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,575407.026563839,0.0,3.0,True,career_break_and_home_loan,Age glide path,2015,4,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Age glide path,2016,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,891428.5714285712,0.0,3.0,False,career_break_and_home_loan,Age glide path,2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831914.924486606,0.0,10.0,True,career_break_and_home_loan,Age glide path,2016,0,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Age glide path,2016,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,891428.5714285712,0.0,3.0,False,career_break_and_home_loan,Age glide path,2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,519934.9064279901,0.0,1.0,True,career_break_and_home_loan,Age glide path,2016,1,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Age glide path,2016,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,891428.5714285712,0.0,3.0,False,career_break_and_home_loan,Age glide path,2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,750203.4174125304,0.0,7.0,True,career_break_and_home_loan,Age glide path,2016,2,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Age glide path,2016,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,891428.5714285712,0.0,3.0,False,career_break_and_home_loan,Age glide path,2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,519934.9064279901,0.0,1.0,True,career_break_and_home_loan,Age glide path,2016,3,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Age glide path,2016,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,891428.5714285712,0.0,3.0,False,career_break_and_home_loan,Age glide path,2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Age glide path,2016,4,10
+Child education,FIXED,3.0,True,0.6164700997825263,0.3835299002174737,4691702.727826087,1799408.2790531882,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2008,0,10
+Car,FLEXIBLE,1.0,True,0.6703646545294258,0.32963534547057416,1300082.1547215004,428553.03021175024,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2008,0,10
+Child education,FIXED,3.0,True,0.6164700997825263,0.3835299002174737,4691702.727826087,1799408.2790531882,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2008,1,10
+Car,FLEXIBLE,1.0,True,0.6703646545294258,0.32963534547057416,1300082.1547215004,428553.03021175024,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2008,1,10
+Child education,FIXED,3.0,True,0.6164700997825263,0.3835299002174737,4691702.727826087,1799408.2790531882,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2008,2,10
+Car,FLEXIBLE,1.0,True,0.6703646545294258,0.32963534547057416,1300082.1547215004,428553.03021175024,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2008,2,10
+Child education,FIXED,3.0,True,0.6164700997825263,0.3835299002174737,4691702.727826087,1799408.2790531882,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2008,3,10
+Car,FLEXIBLE,1.0,True,0.6703646545294258,0.32963534547057416,1300082.1547215004,428553.03021175024,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2008,3,10
+Child education,FIXED,3.0,True,0.6164700997825263,0.3835299002174737,4691702.727826087,1799408.2790531882,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2008,4,10
+Car,FLEXIBLE,1.0,True,0.6703646545294258,0.32963534547057416,1300082.1547215004,428553.03021175024,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2008,4,10
+Medical emergency,RANDOM,2.5,True,0.693264952867157,0.30673504713284305,903953.6907530928,277274.2779390573,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2008,4,10
+Child education,FIXED,3.0,True,0.7569585731795969,0.24304142682040308,4588893.39844294,1115291.1990843005,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2009,0,10
+Car,FLEXIBLE,1.0,True,0.7754077584597207,0.22459224154027935,1302696.6874451037,292575.56908039254,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2009,0,10
+Child education,FIXED,3.0,True,0.7569585731795969,0.24304142682040308,4588893.39844294,1115291.1990843005,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2009,1,10
+Car,FLEXIBLE,1.0,True,0.7754077584597207,0.22459224154027935,1302696.6874451037,292575.56908039254,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2009,1,10
+Child education,FIXED,3.0,True,0.7569585731795969,0.24304142682040308,4588893.39844294,1115291.1990843005,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2009,2,10
+Car,FLEXIBLE,1.0,True,0.7754077584597207,0.22459224154027935,1302696.6874451037,292575.56908039254,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2009,2,10
+Child education,FIXED,3.0,True,0.7569585731795969,0.24304142682040308,4588893.39844294,1115291.1990843005,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2009,3,10
+Car,FLEXIBLE,1.0,True,0.7754077584597207,0.22459224154027935,1302696.6874451037,292575.56908039254,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2009,3,10
+Child education,FIXED,3.0,True,0.7569585731795969,0.24304142682040308,4588893.39844294,1115291.1990843005,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2009,4,10
+Car,FLEXIBLE,1.0,True,0.7754077584597207,0.22459224154027935,1302696.6874451037,292575.56908039254,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2009,4,10
+Medical emergency,RANDOM,2.5,True,0.8221673766916407,0.17783262330835925,679054.0779233624,120757.96804535053,3.0,True,career_break_and_home_loan,Per-goal SIP plans,2009,4,10
+Child education,FIXED,3.0,True,0.7653665111055142,0.23463348889448576,4212261.063396715,988337.5094391678,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2010,0,10
+Car,FLEXIBLE,1.0,True,0.805920937743481,0.19407906225651905,1193698.0704325684,231671.80212696912,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2010,0,10
+Child education,FIXED,3.0,True,0.7653665111055142,0.23463348889448576,4212261.063396715,988337.5094391678,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2010,1,10
+Car,FLEXIBLE,1.0,True,0.805920937743481,0.19407906225651905,1193698.0704325684,231671.80212696912,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2010,1,10
+Child education,FIXED,3.0,True,0.7653665111055142,0.23463348889448576,4212261.063396715,988337.5094391678,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2010,2,10
+Car,FLEXIBLE,1.0,True,0.805920937743481,0.19407906225651905,1193698.0704325684,231671.80212696912,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2010,2,10
+Medical emergency,RANDOM,2.5,True,0.8328043137915319,0.16719568620846814,767182.8677024806,128269.66601289668,6.0,True,career_break_and_home_loan,Per-goal SIP plans,2010,2,10
+Child education,FIXED,3.0,True,0.7653665111055142,0.23463348889448576,4212261.063396715,988337.5094391678,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2010,3,10
+Car,FLEXIBLE,1.0,True,0.805920937743481,0.19407906225651905,1193698.0704325684,231671.80212696912,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2010,3,10
+Medical emergency,RANDOM,2.5,True,0.8328043137915319,0.16719568620846814,767182.8677024806,128269.66601289668,6.0,True,career_break_and_home_loan,Per-goal SIP plans,2010,3,10
+Child education,FIXED,3.0,True,0.7653665111055142,0.23463348889448576,4212261.063396715,988337.5094391678,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2010,4,10
+Car,FLEXIBLE,1.0,True,0.805920937743481,0.19407906225651905,1193698.0704325684,231671.80212696912,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2010,4,10
+Medical emergency,RANDOM,2.5,True,0.8651992741426201,0.1348007258573799,797770.3050640929,107540.01619010311,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2010,4,10
+Child education,FIXED,3.0,True,0.7355873875712202,0.2644126124287798,4044301.321370043,1069364.2778326191,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,0,10
+Car,FLEXIBLE,1.0,True,0.8134473044910567,0.18655269550894327,1149840.85897081,214505.9116473233,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2011,0,10
+Medical emergency,RANDOM,2.5,True,0.8013675875103731,0.19863241248962693,601727.2352252998,119522.53239351453,2.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,0,10
+Child education,FIXED,3.0,True,0.7355873875712202,0.2644126124287798,4044301.321370043,1069364.2778326191,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,1,10
+Car,FLEXIBLE,1.0,True,0.8134473044910567,0.18655269550894327,1149840.85897081,214505.9116473233,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2011,1,10
+Medical emergency,RANDOM,2.5,True,0.8305174014669647,0.16948259853303527,838632.2382262998,142133.57094816875,8.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,1,10
+Child education,FIXED,3.0,True,0.7355873875712202,0.2644126124287798,4044301.321370043,1069364.2778326191,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,2,10
+Car,FLEXIBLE,1.0,True,0.8134473044910567,0.18655269550894327,1149840.85897081,214505.9116473233,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2011,2,10
+Medical emergency,RANDOM,2.5,True,0.8013675875103731,0.19863241248962693,601727.2352252998,119522.53239351453,2.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,2,10
+Child education,FIXED,3.0,True,0.7355873875712202,0.2644126124287798,4044301.321370043,1069364.2778326191,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,3,10
+Car,FLEXIBLE,1.0,True,0.8134473044910567,0.18655269550894327,1149840.85897081,214505.9116473233,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2011,3,10
+Medical emergency,RANDOM,2.5,True,0.8305174014669647,0.16948259853303527,838632.2382262998,142133.57094816875,8.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,3,10
+Child education,FIXED,3.0,True,0.7355873875712202,0.2644126124287798,4044301.321370043,1069364.2778326191,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,4,10
+Car,FLEXIBLE,1.0,True,0.8134473044910567,0.18655269550894327,1149840.85897081,214505.9116473233,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2011,4,10
+Medical emergency,RANDOM,2.5,True,0.8581457421342144,0.14185425786578565,770371.4746497405,109280.47381740985,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2011,4,10
+Child education,FIXED,3.0,True,0.7796579495603145,0.22034205043968547,4001943.6593324733,881796.4716414153,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2012,0,10
+Car,FLEXIBLE,1.0,True,0.8839274128640644,0.1160725871359356,1099467.74786732,127618.06596748038,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2012,0,10
+Child education,FIXED,3.0,True,0.7796579495603145,0.22034205043968547,4001943.6593324733,881796.4716414153,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2012,1,10
+Car,FLEXIBLE,1.0,True,0.8839274128640644,0.1160725871359356,1099467.74786732,127618.06596748038,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2012,1,10
+Medical emergency,RANDOM,2.5,True,0.9002195162966234,0.09978048370337655,674731.0408090051,67324.98962160524,5.0,True,career_break_and_home_loan,Per-goal SIP plans,2012,1,10
+Child education,FIXED,3.0,True,0.7921495949391397,0.20785040506086028,4001943.6593324733,831805.610622996,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2012,2,10
+Car,FLEXIBLE,1.0,True,0.9168546182117078,0.08314538178829223,1099467.74786732,91415.66566034213,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2012,2,10
+Medical emergency,RANDOM,2.5,True,0.7310463414862378,0.2689536585137622,553828.5303667028,148954.20943142497,1.0,True,career_break_and_home_loan,Per-goal SIP plans,2012,2,10
+Child education,FIXED,3.0,True,0.7796579495603145,0.22034205043968547,4001943.6593324733,881796.4716414153,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2012,3,10
+Car,FLEXIBLE,1.0,True,0.8839274128640644,0.1160725871359356,1099467.74786732,127618.06596748038,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2012,3,10
+Medical emergency,RANDOM,2.5,True,0.8629333987579157,0.13706660124208425,616127.640550946,84450.52162162274,3.0,True,career_break_and_home_loan,Per-goal SIP plans,2012,3,10
+Child education,FIXED,3.0,True,0.7796579495603145,0.22034205043968547,4001943.6593324733,881796.4716414153,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2012,4,10
+Car,FLEXIBLE,1.0,True,0.8839274128640644,0.1160725871359356,1099467.74786732,127618.06596748038,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2012,4,10
+Medical emergency,RANDOM,2.5,True,0.8969591870527578,0.10304081294724221,709048.3472664272,73060.91812123117,6.0,True,career_break_and_home_loan,Per-goal SIP plans,2012,4,10
+Child education,FIXED,3.0,True,0.8536424435925879,0.1463575564074121,3752403.8461538455,549192.6575768515,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2013,0,10
+Car,FLEXIBLE,1.0,True,0.9356860531250718,0.0643139468749282,1035071.0900473935,66569.50709708208,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2013,0,10
+Child education,FIXED,3.0,True,0.8536424435925879,0.1463575564074121,3752403.8461538455,549192.6575768515,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2013,1,10
+Car,FLEXIBLE,1.0,True,0.9356860531250718,0.0643139468749282,1035071.0900473935,66569.50709708208,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2013,1,10
+Medical emergency,RANDOM,2.5,True,0.8986231067896252,0.1013768932103748,878932.316491897,89103.42758814638,10.0,True,career_break_and_home_loan,Per-goal SIP plans,2013,1,10
+Child education,FIXED,3.0,True,0.8536424435925879,0.1463575564074121,3752403.8461538455,549192.6575768515,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2013,2,10
+Car,FLEXIBLE,1.0,True,0.9356860531250718,0.0643139468749282,1035071.0900473935,66569.50709708208,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2013,2,10
+Medical emergency,RANDOM,2.5,True,0.9134445289519164,0.08655547104808359,696854.1468064822,60316.53892864546,6.0,True,career_break_and_home_loan,Per-goal SIP plans,2013,2,10
+Child education,FIXED,3.0,True,0.8536424435925879,0.1463575564074121,3752403.8461538455,549192.6575768515,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2013,3,10
+Car,FLEXIBLE,1.0,True,0.9356860531250718,0.0643139468749282,1035071.0900473935,66569.50709708208,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2013,3,10
+Child education,FIXED,3.0,True,0.8536424435925879,0.1463575564074121,3752403.8461538455,549192.6575768515,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2013,4,10
+Car,FLEXIBLE,1.0,True,0.9356860531250718,0.0643139468749282,1035071.0900473935,66569.50709708208,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2013,4,10
+Child education,FIXED,3.0,True,0.9051075017567001,0.09489249824329993,3575892.857142856,339325.40666465723,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2014,0,10
+Car,FLEXIBLE,1.0,True,0.9807869761435876,0.019213023856412437,983537.6532399298,18896.732395378673,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2014,0,10
+Child education,FIXED,3.0,True,0.9051075017567001,0.09489249824329993,3575892.857142856,339325.40666465723,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2014,1,10
+Car,FLEXIBLE,1.0,True,0.9807869761435876,0.019213023856412437,983537.6532399298,18896.732395378673,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2014,1,10
+Child education,FIXED,3.0,True,0.9051075017567001,0.09489249824329993,3575892.857142856,339325.40666465723,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2014,2,10
+Car,FLEXIBLE,1.0,True,0.9807869761435876,0.019213023856412437,983537.6532399298,18896.732395378673,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2014,2,10
+Child education,FIXED,3.0,True,0.9051075017567001,0.09489249824329993,3575892.857142856,339325.40666465723,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2014,3,10
+Car,FLEXIBLE,1.0,True,0.9807869761435876,0.019213023856412437,983537.6532399298,18896.732395378673,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2014,3,10
+Child education,FIXED,3.0,True,0.9051075017567001,0.09489249824329993,3575892.857142856,339325.40666465723,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2014,4,10
+Car,FLEXIBLE,1.0,True,0.9807869761435876,0.019213023856412437,983537.6532399298,18896.732395378673,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2014,4,10
+Child education,FIXED,3.0,True,0.7877358560019245,0.21226414399807547,3455453.788509576,733468.9405428921,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2015,0,10
+Car,FLEXIBLE,1.0,True,0.9159876030199843,0.08401239698001572,989018.302828619,83089.79827773935,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2015,0,10
+Medical emergency,RANDOM,2.5,True,0.8677105751894915,0.13228942481050854,652527.8491859471,86322.53384164721,5.0,True,career_break_and_home_loan,Per-goal SIP plans,2015,0,10
+Child education,FIXED,3.0,True,0.7877358560019245,0.21226414399807547,3455453.788509576,733468.9405428921,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2015,1,10
+Car,FLEXIBLE,1.0,True,0.9159876030199843,0.08401239698001572,989018.302828619,83089.79827773935,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2015,1,10
+Medical emergency,RANDOM,2.5,True,0.8720113529438681,0.1279886470561319,692802.0565552701,88670.79789621479,6.0,True,career_break_and_home_loan,Per-goal SIP plans,2015,1,10
+Child education,FIXED,3.0,True,0.7877358560019245,0.21226414399807547,3455453.788509576,733468.9405428921,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2015,2,10
+Car,FLEXIBLE,1.0,True,0.9159876030199843,0.08401239698001572,989018.302828619,83089.79827773935,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2015,2,10
+Child education,FIXED,3.0,True,0.7877358560019245,0.21226414399807547,3455453.788509576,733468.9405428921,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2015,3,10
+Car,FLEXIBLE,1.0,True,0.9159876030199843,0.08401239698001572,989018.302828619,83089.79827773935,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2015,3,10
+Medical emergency,RANDOM,2.5,True,0.8457512736915613,0.15424872630843867,626392.4592973436,96620.23901582576,4.0,True,career_break_and_home_loan,Per-goal SIP plans,2015,3,10
+Child education,FIXED,3.0,True,0.7877358560019245,0.21226414399807547,3455453.788509576,733468.9405428921,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2015,4,10
+Car,FLEXIBLE,1.0,True,0.9159876030199843,0.08401239698001572,989018.302828619,83089.79827773935,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2015,4,10
+Medical emergency,RANDOM,2.5,True,0.8774086755590218,0.1225913244409782,575407.026563839,70539.90947910615,3.0,True,career_break_and_home_loan,Per-goal SIP plans,2015,4,10
+Child education,FIXED,3.0,True,0.9275271591498917,0.0724728408501083,3447596.532702915,249857.11482996354,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2016,0,10
+Car,FLEXIBLE,1.0,True,0.9520890615110515,0.04791093848894845,995555.5555555554,47698.00098455312,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2016,0,10
+Medical emergency,RANDOM,2.5,True,0.9093981584761606,0.09060184152383943,831914.924486606,75373.02414965232,10.0,True,career_break_and_home_loan,Per-goal SIP plans,2016,0,10
+Child education,FIXED,3.0,True,0.9420306944967387,0.05796930550326129,3447596.532702915,199854.77665623964,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2016,1,10
+Car,FLEXIBLE,1.0,True,0.9871749526441194,0.012825047355880637,995555.5555555554,12768.047145410053,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2016,1,10
+Medical emergency,RANDOM,2.5,True,0.7959580781394211,0.2040419218605789,519934.9064279901,106088.51754996736,1.0,True,career_break_and_home_loan,Per-goal SIP plans,2016,1,10
+Child education,FIXED,3.0,True,0.9275271591498917,0.0724728408501083,3447596.532702915,249857.11482996354,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2016,2,10
+Car,FLEXIBLE,1.0,True,0.9520890615110515,0.04791093848894845,995555.5555555554,47698.00098455312,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2016,2,10
+Medical emergency,RANDOM,2.5,True,0.8510902746222441,0.14890972537775593,750203.4174125304,111712.5848643539,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2016,2,10
+Child education,FIXED,3.0,True,0.9420306944967387,0.05796930550326129,3447596.532702915,199854.77665623964,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2016,3,10
+Car,FLEXIBLE,1.0,True,0.9871749526441194,0.012825047355880637,995555.5555555554,12768.047145410053,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2016,3,10
+Medical emergency,RANDOM,2.5,True,0.7959580781394211,0.2040419218605789,519934.9064279901,106088.51754996736,1.0,True,career_break_and_home_loan,Per-goal SIP plans,2016,3,10
+Child education,FIXED,3.0,True,0.9275271591498917,0.0724728408501083,3447596.532702915,249857.11482996354,7.0,True,career_break_and_home_loan,Per-goal SIP plans,2016,4,10
+Car,FLEXIBLE,1.0,True,0.9520890615110515,0.04791093848894845,995555.5555555554,47698.00098455312,5.0,False,career_break_and_home_loan,Per-goal SIP plans,2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP plans,2016,4,10
+Child education,FIXED,3.0,True,0.9588028105913582,0.04119718940864181,4691702.727826087,193284.96592729274,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,0,10
+Car,FLEXIBLE,1.0,True,0.7308011715822746,0.26919882841772536,1300082.1547215004,349980.5928978198,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,0,10
+Child education,FIXED,3.0,True,0.9588028105913582,0.04119718940864181,4691702.727826087,193284.96592729274,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,1,10
+Car,FLEXIBLE,1.0,True,0.7308011715822746,0.26919882841772536,1300082.1547215004,349980.5928978198,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,1,10
+Child education,FIXED,3.0,True,0.9588028105913582,0.04119718940864181,4691702.727826087,193284.96592729274,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,2,10
+Car,FLEXIBLE,1.0,True,0.7308011715822746,0.26919882841772536,1300082.1547215004,349980.5928978198,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,2,10
+Child education,FIXED,3.0,True,0.9588028105913582,0.04119718940864181,4691702.727826087,193284.96592729274,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,3,10
+Car,FLEXIBLE,1.0,True,0.7308011715822746,0.26919882841772536,1300082.1547215004,349980.5928978198,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,3,10
+Child education,FIXED,3.0,True,0.9588028105913582,0.04119718940864181,4691702.727826087,193284.96592729274,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,4,10
+Car,FLEXIBLE,1.0,True,0.7308011715822746,0.26919882841772536,1300082.1547215004,349980.5928978198,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,4,10
+Medical emergency,RANDOM,2.5,True,0.9106884437008375,0.08931155629916254,903953.6907530928,80733.51094353061,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2008,4,10
+Child education,FIXED,3.0,True,0.938497500565205,0.06150249943479502,4588893.39844294,282228.4136440715,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,0,10
+Car,FLEXIBLE,1.0,True,0.8047449609555508,0.19525503904444919,1302696.6874451037,254358.09257016834,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,0,10
+Child education,FIXED,3.0,True,0.938497500565205,0.06150249943479502,4588893.39844294,282228.4136440715,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,1,10
+Car,FLEXIBLE,1.0,True,0.8047449609555508,0.19525503904444919,1302696.6874451037,254358.09257016834,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,1,10
+Child education,FIXED,3.0,True,0.938497500565205,0.06150249943479502,4588893.39844294,282228.4136440715,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,2,10
+Car,FLEXIBLE,1.0,True,0.8047449609555508,0.19525503904444919,1302696.6874451037,254358.09257016834,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,2,10
+Child education,FIXED,3.0,True,0.938497500565205,0.06150249943479502,4588893.39844294,282228.4136440715,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,3,10
+Car,FLEXIBLE,1.0,True,0.8047449609555508,0.19525503904444919,1302696.6874451037,254358.09257016834,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,3,10
+Child education,FIXED,3.0,True,0.938497500565205,0.06150249943479502,4588893.39844294,282228.4136440715,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,4,10
+Car,FLEXIBLE,1.0,True,0.8047449609555508,0.19525503904444919,1302696.6874451037,254358.09257016834,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,4,10
+Medical emergency,RANDOM,2.5,True,0.7468856817456694,0.2531143182543306,679054.0779233624,171878.30999139496,3.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2009,4,10
+Child education,FIXED,3.0,True,0.9573574226834703,0.04264257731652965,4212261.063396715,179621.66807330181,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,0,10
+Car,FLEXIBLE,1.0,True,0.8401808691338749,0.1598191308661251,1193698.0704325684,190775.78813310366,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,0,10
+Child education,FIXED,3.0,True,0.9573574226834703,0.04264257731652965,4212261.063396715,179621.66807330181,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,1,10
+Car,FLEXIBLE,1.0,True,0.8401808691338749,0.1598191308661251,1193698.0704325684,190775.78813310366,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,1,10
+Child education,FIXED,3.0,True,0.9573574226834703,0.04264257731652965,4212261.063396715,179621.66807330181,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,2,10
+Car,FLEXIBLE,1.0,True,0.8401808691338749,0.1598191308661251,1193698.0704325684,190775.78813310366,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,2,10
+Medical emergency,RANDOM,2.5,True,0.8519626068914498,0.14803739310855024,767182.8677024806,113571.75177221702,6.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,2,10
+Child education,FIXED,3.0,True,0.9573574226834703,0.04264257731652965,4212261.063396715,179621.66807330181,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,3,10
+Car,FLEXIBLE,1.0,True,0.8401808691338749,0.1598191308661251,1193698.0704325684,190775.78813310366,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,3,10
+Medical emergency,RANDOM,2.5,True,0.8519626068914498,0.14803739310855024,767182.8677024806,113571.75177221702,6.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,3,10
+Child education,FIXED,3.0,True,0.9573574226834703,0.04264257731652965,4212261.063396715,179621.66807330181,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,4,10
+Car,FLEXIBLE,1.0,True,0.8401808691338749,0.1598191308661251,1193698.0704325684,190775.78813310366,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,4,10
+Medical emergency,RANDOM,2.5,True,0.9092318227331176,0.09076817726688235,797770.3050640929,72412.1564683124,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2010,4,10
+Child education,FIXED,3.0,True,0.9327940181817764,0.06720598181822357,4044301.321370043,271801.2410714127,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,0,10
+Car,FLEXIBLE,1.0,True,0.8596105886737759,0.14038941132622407,1149840.85897081,161425.48130975183,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,0,10
+Medical emergency,RANDOM,2.5,True,0.6915025617027016,0.30849743829729837,601727.2352252998,185631.31062072088,2.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,0,10
+Child education,FIXED,3.0,True,0.9332231489796589,0.06677685102034114,4044301.321370043,270065.70681849617,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,1,10
+Car,FLEXIBLE,1.0,True,0.8596105886737759,0.14038941132622407,1149840.85897081,161425.48130975183,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,1,10
+Medical emergency,RANDOM,2.5,True,0.9036366384824701,0.09636336151752989,838632.2382262998,80813.42155245617,8.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,1,10
+Child education,FIXED,3.0,True,0.9327940181817764,0.06720598181822357,4044301.321370043,271801.2410714127,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,2,10
+Car,FLEXIBLE,1.0,True,0.8596105886737759,0.14038941132622407,1149840.85897081,161425.48130975183,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,2,10
+Medical emergency,RANDOM,2.5,True,0.6915025617027016,0.30849743829729837,601727.2352252998,185631.31062072088,2.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,2,10
+Child education,FIXED,3.0,True,0.9332231489796589,0.06677685102034114,4044301.321370043,270065.70681849617,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,3,10
+Car,FLEXIBLE,1.0,True,0.8596105886737759,0.14038941132622407,1149840.85897081,161425.48130975183,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,3,10
+Medical emergency,RANDOM,2.5,True,0.9036366384824701,0.09636336151752989,838632.2382262998,80813.42155245617,8.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,3,10
+Child education,FIXED,3.0,True,0.9332231489796589,0.06677685102034114,4044301.321370043,270065.70681849617,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,4,10
+Car,FLEXIBLE,1.0,True,0.8596105886737759,0.14038941132622407,1149840.85897081,161425.48130975183,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,4,10
+Medical emergency,RANDOM,2.5,True,0.9084394641082194,0.09156053589178059,770371.4746497405,70535.6250546715,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2011,4,10
+Child education,FIXED,3.0,True,0.9152797148692321,0.0847202851307679,4001943.6593324733,339045.8078959158,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,0,10
+Car,FLEXIBLE,1.0,True,0.9335405887949084,0.06645941120509158,1099467.74786732,73069.97916225017,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,0,10
+Child education,FIXED,3.0,True,0.9152797148692321,0.0847202851307679,4001943.6593324733,339045.8078959158,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,1,10
+Car,FLEXIBLE,1.0,True,0.9335405887949084,0.06645941120509158,1099467.74786732,73069.97916225017,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,1,10
+Medical emergency,RANDOM,2.5,True,0.8860009077386264,0.11399909226137361,674731.0408090051,76918.72617279843,5.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,1,10
+Child education,FIXED,3.0,True,0.9150816312196179,0.08491836878038206,4001943.6593324733,339838.5275015066,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,2,10
+Car,FLEXIBLE,1.0,True,0.9459341576288012,0.054065842371198825,1099467.74786732,59443.6499484115,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,2,10
+Medical emergency,RANDOM,2.5,True,0.6752432701479028,0.32475672985209725,553828.5303667028,179859.54242068334,1.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,2,10
+Child education,FIXED,3.0,True,0.9152797148692321,0.0847202851307679,4001943.6593324733,339045.8078959158,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,3,10
+Car,FLEXIBLE,1.0,True,0.9335405887949084,0.06645941120509158,1099467.74786732,73069.97916225017,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,3,10
+Medical emergency,RANDOM,2.5,True,0.8285452389067979,0.17145476109320212,616127.640550946,105638.01741358076,3.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,3,10
+Child education,FIXED,3.0,True,0.9152797148692321,0.0847202851307679,4001943.6593324733,339045.8078959158,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,4,10
+Car,FLEXIBLE,1.0,True,0.9335405887949084,0.06645941120509158,1099467.74786732,73069.97916225017,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,4,10
+Medical emergency,RANDOM,2.5,True,0.8978552306403464,0.10214476935965355,709048.3472664272,72425.57989637274,6.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2012,4,10
+Child education,FIXED,3.0,True,0.9656482099353536,0.03435179006464639,3752403.8461538455,128901.78916084858,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,0,10
+Car,FLEXIBLE,1.0,True,0.9569313625252617,0.043068637474738325,1035071.0900473935,44579.10153783342,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,0,10
+Child education,FIXED,3.0,True,0.9656482099353536,0.03435179006464639,3752403.8461538455,128901.78916084858,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,1,10
+Car,FLEXIBLE,1.0,True,0.9569313625252617,0.043068637474738325,1035071.0900473935,44579.10153783342,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,1,10
+Medical emergency,RANDOM,2.5,True,0.9589978231244657,0.04100217687553431,878932.316491897,36038.13830242387,10.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,1,10
+Child education,FIXED,3.0,True,0.9656482099353536,0.03435179006464639,3752403.8461538455,128901.78916084858,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,2,10
+Car,FLEXIBLE,1.0,True,0.9569313625252617,0.043068637474738325,1035071.0900473935,44579.10153783342,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,2,10
+Medical emergency,RANDOM,2.5,True,0.8741067784361048,0.12589322156389515,696854.1468064822,87729.21350162759,6.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,2,10
+Child education,FIXED,3.0,True,0.9656482099353536,0.03435179006464639,3752403.8461538455,128901.78916084858,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,3,10
+Car,FLEXIBLE,1.0,True,0.9569313625252617,0.043068637474738325,1035071.0900473935,44579.10153783342,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,3,10
+Child education,FIXED,3.0,True,0.9656482099353536,0.03435179006464639,3752403.8461538455,128901.78916084858,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,4,10
+Car,FLEXIBLE,1.0,True,0.9569313625252617,0.043068637474738325,1035071.0900473935,44579.10153783342,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2013,4,10
+Child education,FIXED,3.0,True,0.9703139060647634,0.02968609393523658,3575892.857142856,106154.29125948434,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,0,10
+Car,FLEXIBLE,1.0,True,0.9610381373329688,0.038961862667031166,983537.6532399298,38320.45897338827,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,0,10
+Child education,FIXED,3.0,True,0.9703139060647634,0.02968609393523658,3575892.857142856,106154.29125948434,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,1,10
+Car,FLEXIBLE,1.0,True,0.9610381373329688,0.038961862667031166,983537.6532399298,38320.45897338827,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,1,10
+Child education,FIXED,3.0,True,0.9703139060647634,0.02968609393523658,3575892.857142856,106154.29125948434,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,2,10
+Car,FLEXIBLE,1.0,True,0.9610381373329688,0.038961862667031166,983537.6532399298,38320.45897338827,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,2,10
+Child education,FIXED,3.0,True,0.9703139060647634,0.02968609393523658,3575892.857142856,106154.29125948434,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,3,10
+Car,FLEXIBLE,1.0,True,0.9610381373329688,0.038961862667031166,983537.6532399298,38320.45897338827,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,3,10
+Child education,FIXED,3.0,True,0.9703139060647634,0.02968609393523658,3575892.857142856,106154.29125948434,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,4,10
+Car,FLEXIBLE,1.0,True,0.9610381373329688,0.038961862667031166,983537.6532399298,38320.45897338827,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2014,4,10
+Child education,FIXED,3.0,True,0.9311302703370868,0.06886972966291316,3455453.788509576,237976.16827734362,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,0,10
+Car,FLEXIBLE,1.0,True,0.9332759237358609,0.06672407626413912,989018.302828619,65991.33266456622,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,0,10
+Medical emergency,RANDOM,2.5,True,0.8219958921805803,0.17800410781941967,652527.8491859471,116152.63762166935,5.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,0,10
+Child education,FIXED,3.0,True,0.9311302703370868,0.06886972966291316,3455453.788509576,237976.16827734362,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,1,10
+Car,FLEXIBLE,1.0,True,0.9332759237358609,0.06672407626413912,989018.302828619,65991.33266456622,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,1,10
+Medical emergency,RANDOM,2.5,True,0.964350555569303,0.03564944443069695,692802.0565552701,24698.00841663967,6.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,1,10
+Child education,FIXED,3.0,True,0.9311302703370868,0.06886972966291316,3455453.788509576,237976.16827734362,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,2,10
+Car,FLEXIBLE,1.0,True,0.9332759237358609,0.06672407626413912,989018.302828619,65991.33266456622,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,2,10
+Child education,FIXED,3.0,True,0.9311302703370868,0.06886972966291316,3455453.788509576,237976.16827734362,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,3,10
+Car,FLEXIBLE,1.0,True,0.9332759237358609,0.06672407626413912,989018.302828619,65991.33266456622,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,3,10
+Medical emergency,RANDOM,2.5,True,0.8395383203415187,0.16046167965848135,626392.4592973436,100511.98614425867,4.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,3,10
+Child education,FIXED,3.0,True,0.9311302703370868,0.06886972966291316,3455453.788509576,237976.16827734362,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,4,10
+Car,FLEXIBLE,1.0,True,0.9332759237358609,0.06672407626413912,989018.302828619,65991.33266456622,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,4,10
+Medical emergency,RANDOM,2.5,True,0.8184560497533243,0.1815439502466757,575407.026563839,104461.6646020932,3.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2015,4,10
+Child education,FIXED,3.0,True,0.9335534804869374,0.06644651951306257,3447596.532702915,229080.7902834111,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,0,10
+Car,FLEXIBLE,1.0,True,0.946758485377541,0.05324151462245896,995555.5555555554,53004.88566858136,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831914.924486606,0.0,10.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,0,10
+Child education,FIXED,3.0,True,0.933357581231042,0.06664241876895804,3447596.532702915,229756.1718787954,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,1,10
+Car,FLEXIBLE,1.0,True,0.9593719021652029,0.04062809783479715,995555.5555555554,40447.52851108694,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,1,10
+Medical emergency,RANDOM,2.5,True,0.7085496761095889,0.29145032389041114,519934.9064279901,151535.19688036834,1.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,1,10
+Child education,FIXED,3.0,True,0.9335534804869374,0.06644651951306257,3447596.532702915,229080.7902834111,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,2,10
+Car,FLEXIBLE,1.0,True,0.946758485377541,0.05324151462245896,995555.5555555554,53004.88566858136,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,2,10
+Medical emergency,RANDOM,2.5,True,0.9192258087632196,0.08077419123678042,750203.4174125304,60597.07430456594,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,2,10
+Child education,FIXED,3.0,True,0.933357581231042,0.06664241876895804,3447596.532702915,229756.1718787954,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,3,10
+Car,FLEXIBLE,1.0,True,0.9593719021652029,0.04062809783479715,995555.5555555554,40447.52851108694,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,3,10
+Medical emergency,RANDOM,2.5,True,0.7085496761095889,0.29145032389041114,519934.9064279901,151535.19688036834,1.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,3,10
+Child education,FIXED,3.0,True,0.9335534804869374,0.06644651951306257,3447596.532702915,229080.7902834111,7.0,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,4,10
+Car,FLEXIBLE,1.0,True,0.946758485377541,0.05324151462245896,995555.5555555554,53004.88566858136,5.0,False,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Per-goal SIP (annual re-plan),2016,4,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2008,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2008,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2008,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2008,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2008,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2008,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2008,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2008,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4691702.727826087,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2008,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,903953.6907530928,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2008,4,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2009,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2009,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2009,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2009,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2009,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2009,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4588893.39844294,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2009,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2009,3,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,4588893.39844294,1.0189390217003469e-09,7.0,True,career_break_and_home_loan,Rolling SP,2009,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,679054.0779233624,0.0,3.0,True,career_break_and_home_loan,Rolling SP,2009,4,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2010,0,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1047713.3646475537,1.1631955006392066e-10,3.0,False,career_break_and_home_loan,Rolling SP,2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2010,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2010,1,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1047713.3646475537,1.1631955006392066e-10,3.0,False,career_break_and_home_loan,Rolling SP,2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2010,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2010,2,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1047713.3646475537,1.1631955006392066e-10,3.0,False,career_break_and_home_loan,Rolling SP,2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,767182.8677024806,0.0,6.0,True,career_break_and_home_loan,Rolling SP,2010,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2010,3,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1047713.3646475537,1.1631955006392066e-10,3.0,False,career_break_and_home_loan,Rolling SP,2010,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,767182.8677024806,0.0,6.0,True,career_break_and_home_loan,Rolling SP,2010,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4212261.063396715,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2010,4,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1047713.3646475537,1.1631955006392066e-10,3.0,False,career_break_and_home_loan,Rolling SP,2010,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,797770.3050640929,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2010,4,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2011,0,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1042157.3499560832,1.1570270852035805e-10,3.0,False,career_break_and_home_loan,Rolling SP,2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,601727.2352252998,0.0,2.0,True,career_break_and_home_loan,Rolling SP,2011,0,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2011,1,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1042157.3499560832,1.1570270852035805e-10,3.0,False,career_break_and_home_loan,Rolling SP,2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,838632.2382262998,0.0,8.0,True,career_break_and_home_loan,Rolling SP,2011,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2011,2,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1042157.3499560832,1.1570270852035805e-10,3.0,False,career_break_and_home_loan,Rolling SP,2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,601727.2352252998,0.0,2.0,True,career_break_and_home_loan,Rolling SP,2011,2,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2011,3,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1042157.3499560832,1.1570270852035805e-10,3.0,False,career_break_and_home_loan,Rolling SP,2011,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,838632.2382262998,0.0,8.0,True,career_break_and_home_loan,Rolling SP,2011,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4044301.321370043,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2011,4,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1042157.3499560832,1.1570270852035805e-10,3.0,False,career_break_and_home_loan,Rolling SP,2011,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,770371.4746497405,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2011,4,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4001943.6593324733,4.4430499938435656e-10,7.0,True,career_break_and_home_loan,Rolling SP,2012,0,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1009595.2887215572,-2.241751870183511e-10,3.0,False,career_break_and_home_loan,Rolling SP,2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2012,0,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4001943.6593324733,4.4430499938435656e-10,7.0,True,career_break_and_home_loan,Rolling SP,2012,1,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1009595.2887215572,-2.241751870183511e-10,3.0,False,career_break_and_home_loan,Rolling SP,2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,674731.0408090051,0.0,5.0,True,career_break_and_home_loan,Rolling SP,2012,1,10
+Child education,FIXED,3.0,True,1.0,0.0,4001943.6593324733,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2012,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,553828.5303667028,0.0,1.0,True,career_break_and_home_loan,Rolling SP,2012,2,10
+Child education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4001943.6593324733,4.4430499938435656e-10,7.0,True,career_break_and_home_loan,Rolling SP,2012,3,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,1009595.2887215572,1.1208759350917555e-10,3.0,False,career_break_and_home_loan,Rolling SP,2012,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,616127.640550946,-1.368078185295265e-10,3.0,True,career_break_and_home_loan,Rolling SP,2012,3,10
+Child education,FIXED,3.0,True,1.0,0.0,4001943.6593324733,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2012,4,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,1009595.2887215572,-2.241751870183511e-10,3.0,False,career_break_and_home_loan,Rolling SP,2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,709048.3472664272,0.0,6.0,True,career_break_and_home_loan,Rolling SP,2012,4,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2013,0,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,955450.2369668247,1.0607628519641307e-10,3.0,False,career_break_and_home_loan,Rolling SP,2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2013,0,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2013,1,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,955450.2369668247,1.0607628519641307e-10,3.0,False,career_break_and_home_loan,Rolling SP,2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,878932.316491897,0.0,10.0,True,career_break_and_home_loan,Rolling SP,2013,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3752403.8461538455,-8.332010295383986e-10,7.0,True,career_break_and_home_loan,Rolling SP,2013,2,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,955450.2369668247,1.0607628519641307e-10,3.0,False,career_break_and_home_loan,Rolling SP,2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,696854.1468064822,0.0,6.0,True,career_break_and_home_loan,Rolling SP,2013,2,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2013,3,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,955450.2369668247,1.0607628519641307e-10,3.0,False,career_break_and_home_loan,Rolling SP,2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2013,3,10
+Child education,FIXED,3.0,True,1.0,0.0,3752403.8461538455,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2013,4,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,955450.2369668247,1.0607628519641307e-10,3.0,False,career_break_and_home_loan,Rolling SP,2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2013,4,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2014,0,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,916987.7408056041,1.0180609031413869e-10,3.0,False,career_break_and_home_loan,Rolling SP,2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2014,0,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2014,1,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,916987.7408056041,1.0180609031413869e-10,3.0,False,career_break_and_home_loan,Rolling SP,2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2014,1,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2014,2,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,916987.7408056041,1.0180609031413869e-10,3.0,False,career_break_and_home_loan,Rolling SP,2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2014,2,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2014,3,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,916987.7408056041,1.0180609031413869e-10,3.0,False,career_break_and_home_loan,Rolling SP,2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2014,3,10
+Child education,FIXED,3.0,True,1.0,0.0,3575892.857142856,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2014,4,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,916987.7408056041,1.0180609031413869e-10,3.0,False,career_break_and_home_loan,Rolling SP,2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2014,4,10
+Child education,FIXED,3.0,True,1.0,0.0,3455453.788509576,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2015,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,652527.8491859471,0.0,5.0,True,career_break_and_home_loan,Rolling SP,2015,0,10
+Child education,FIXED,3.0,True,1.0,0.0,3455453.788509576,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2015,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,692802.0565552701,0.0,6.0,True,career_break_and_home_loan,Rolling SP,2015,1,10
+Child education,FIXED,3.0,True,1.0,0.0,3455453.788509576,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2015,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2015,2,10
+Child education,FIXED,3.0,True,1.0,0.0,3455453.788509576,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2015,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,626392.4592973436,0.0,4.0,True,career_break_and_home_loan,Rolling SP,2015,3,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3455453.788509576,-7.672648713063115e-10,7.0,True,career_break_and_home_loan,Rolling SP,2015,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,908485.8569051581,0.0,3.0,False,career_break_and_home_loan,Rolling SP,2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,575407.026563839,0.0,3.0,True,career_break_and_home_loan,Rolling SP,2015,4,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2016,0,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,False,career_break_and_home_loan,Rolling SP,2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831914.924486606,0.0,10.0,True,career_break_and_home_loan,Rolling SP,2016,0,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3447596.532702915,-7.655202100449265e-10,7.0,True,career_break_and_home_loan,Rolling SP,2016,1,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,False,career_break_and_home_loan,Rolling SP,2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,519934.9064279901,0.0,1.0,True,career_break_and_home_loan,Rolling SP,2016,1,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2016,2,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,False,career_break_and_home_loan,Rolling SP,2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,750203.4174125304,-1.6657862143277367e-10,7.0,True,career_break_and_home_loan,Rolling SP,2016,2,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3447596.532702915,-7.655202100449265e-10,7.0,True,career_break_and_home_loan,Rolling SP,2016,3,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,False,career_break_and_home_loan,Rolling SP,2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,519934.9064279901,0.0,1.0,True,career_break_and_home_loan,Rolling SP,2016,3,10
+Child education,FIXED,3.0,True,1.0,0.0,3447596.532702915,0.0,7.0,True,career_break_and_home_loan,Rolling SP,2016,4,10
+Car,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,False,career_break_and_home_loan,Rolling SP,2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,career_break_and_home_loan,Rolling SP,2016,4,10

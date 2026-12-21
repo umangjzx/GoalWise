@@ -1,0 +1,21 @@
+strategy,goal,type,priority,paths,success_rate,mean_funded,cvar_shortfall,mean_shortfall_rupees
+Fixed 60/40,Education,FIXED,3.0,45,1.0,1.0,1.1102230246251565e-16,-4.969680367202807e-11
+Fixed 60/40,Home,FLEXIBLE,2.0,45,1.0,1.0,1.8503717077085943e-16,1.2246552626594708e-10
+Fixed 60/40,Medical emergency,RANDOM,2.5,24,1.0,1.0,0.0,0.0
+Fixed 60/40,Retirement,RETIREMENT,3.0,45,0.9555555555555556,0.9999133594306286,0.0008664056937136445,2119.0278460422055
+"SP: long-run, wealth 5",Education,FIXED,3.0,45,1.0,1.0,1.1102230246251565e-16,7.65589981676849e-11
+"SP: long-run, wealth 5",Home,FLEXIBLE,2.0,45,1.0,1.0,1.1102230246251565e-16,-6.079319601084123e-10
+"SP: long-run, wealth 5",Medical emergency,RANDOM,2.5,24,1.0,1.0,2.4980018054066027e-16,2.1117018841602728e-11
+"SP: long-run, wealth 5",Retirement,RETIREMENT,3.0,45,0.8888888888888888,0.9963099279145348,0.03593829410304791,90250.6246177607
+"SP: long-run, wealth 50",Education,FIXED,3.0,45,0.0,0.7499999999999999,0.2500000000000002,946377.9887346958
+"SP: long-run, wealth 50",Home,FLEXIBLE,2.0,45,0.0,0.0,1.0,8101321.919138561
+"SP: long-run, wealth 50",Medical emergency,RANDOM,2.5,24,1.0,1.0,4.6259292692714864e-17,3.4201954632381627e-12
+"SP: long-run, wealth 50",Retirement,RETIREMENT,3.0,45,1.0,1.0,0.0,0.0
+"SP: long-run, no CVaR limit",Education,FIXED,3.0,45,1.0,1.0,1.1102230246251565e-16,1.8270471416162284e-10
+"SP: long-run, no CVaR limit",Home,FLEXIBLE,2.0,45,1.0,1.0,1.1102230246251565e-16,-1.2908550212001638e-10
+"SP: long-run, no CVaR limit",Medical emergency,RANDOM,2.5,24,1.0,1.0,0.0,-6.840390926476325e-12
+"SP: long-run, no CVaR limit",Retirement,RETIREMENT,3.0,45,1.0,1.0,0.0,0.0
+"SP: long-run, wealth 50, no CVaR limit",Education,FIXED,3.0,45,0.0,0.0,1.0,3785511.954938782
+"SP: long-run, wealth 50, no CVaR limit",Home,FLEXIBLE,2.0,45,0.0,0.0,1.0,8101321.919138561
+"SP: long-run, wealth 50, no CVaR limit",Medical emergency,RANDOM,2.5,24,1.0,1.0,0.0,0.0
+"SP: long-run, wealth 50, no CVaR limit",Retirement,RETIREMENT,3.0,45,1.0,1.0,0.0,0.0

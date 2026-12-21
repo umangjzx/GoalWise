@@ -1,0 +1,16 @@
+# One command for the whole tool:  docker compose up --build   then open http://localhost:3000
+services:
+  api:
+    build: { context: ., dockerfile: Dockerfile.api }
+    environment:
+      GOALWISE_RATE_PER_MIN: "20"   # plans per minute per client address
+      GOALWISE_MAX_ACTIVE: "25"     # plans queued or running at once; above this the API answers 503
+      GOALWISE_WORKERS: "2"         # plans solved at the same time, each in its own process (a few hundred MB each)
+      # Optional AI assistant (docs/ai-eval.md): off unless you run Ollama yourself and set its address, e.g. on the Docker host:
+      # GOALWISE_OLLAMA_URL: "http://host.docker.internal:11434"
+    restart: unless-stopped
+  web:
+    build: { context: ./web, args: { BACKEND_URL: "http://api:8000" } }
+    ports: ["3000:3000"]
+    depends_on: [api]
+    restart: unless-stopped

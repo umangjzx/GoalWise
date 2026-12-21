@@ -1,0 +1,384 @@
+{
+ "intake": {
+  "cases": [
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "baseline",
+    "seconds": 79.2,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "young, wedding",
+    "seconds": 17.8,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 8,
+    "expected": 8,
+    "invented": 0,
+    "problems": [],
+    "case": "two kids, growth",
+    "seconds": 27.4,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "crore, one goal",
+    "seconds": 19.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 1,
+    "expected": 1,
+    "invented": 0,
+    "problems": [],
+    "case": "says nothing",
+    "seconds": 14.5,
+    "valid": false,
+    "flagged": 3,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "calendar year",
+    "seconds": 17.8,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "number words",
+    "seconds": 17.6,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "medical reserve",
+    "seconds": 23.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 4,
+    "invented": 0,
+    "problems": [
+     "wealth: got 40000, wanted 0"
+    ],
+    "case": "loan distractor",
+    "seconds": 18.7,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "yearly, gold",
+    "seconds": 20.7,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "hinglish",
+    "seconds": 19.1,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "salary distractors",
+    "seconds": 24.2,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 5,
+    "invented": 0,
+    "problems": [
+     "surplus: got 600000, wanted 240000",
+     "wealth: got 20000, wanted 0"
+    ],
+    "case": "short",
+    "seconds": 13.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "near retirement",
+    "seconds": 19.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   }
+  ],
+  "accuracy": 0.957,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 19.3
+ },
+ "fresh": {
+  "cases": [
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: abroad master's",
+    "seconds": 21.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: car and wedding",
+    "seconds": 25.2,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 6,
+    "invented": 1,
+    "problems": [
+     "goal ('medical', 800000, None) not found",
+     "extra goal ('medical', 500000, None)"
+    ],
+    "case": "fresh: couple, medical",
+    "seconds": 21.3,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 6,
+    "invented": 0,
+    "problems": [
+     "goal ('education', 600000, 1) not found"
+    ],
+    "case": "fresh: fees and flat",
+    "seconds": 23.3,
+    "valid": true,
+    "flagged": 2,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 3,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: unsure surplus",
+    "seconds": 18.3,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: words and home",
+    "seconds": 18.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   }
+  ],
+  "accuracy": 0.933,
+  "invented": 1,
+  "failures": 0,
+  "seconds_median": 21.4
+ },
+ "heldout": {
+  "cases": [
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: stocks and gold",
+    "seconds": 19.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 5,
+    "invented": 0,
+    "problems": [
+     "wealth: got 200000, wanted 0",
+     "goal ('other', 600000, 1) not found"
+    ],
+    "case": "held: trip and flat",
+    "seconds": 23.6,
+    "valid": true,
+    "flagged": 2,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 7,
+    "invented": 0,
+    "problems": [
+     "wealth: got 2700000, wanted 1500000"
+    ],
+    "case": "held: growth and pension",
+    "seconds": 21.9,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 5,
+    "invented": 0,
+    "problems": [
+     "wealth: got 12000000, wanted 6000000"
+    ],
+    "case": "held: fd saver",
+    "seconds": 19.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: spouse age",
+    "seconds": 20.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 2,
+    "expected": 2,
+    "invented": 0,
+    "problems": [],
+    "case": "held: vague",
+    "seconds": 11.4,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   }
+  ],
+  "accuracy": 0.862,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 20.0
+ },
+ "explain": {
+  "rows": [
+   {
+    "plan": 0,
+    "language": "en",
+    "passed": true,
+    "note": null,
+    "seconds": 38.0
+   },
+   {
+    "plan": 0,
+    "language": "hi",
+    "passed": true,
+    "note": null,
+    "seconds": 85.7
+   },
+   {
+    "plan": 1,
+    "language": "en",
+    "passed": true,
+    "note": null,
+    "seconds": 30.7
+   },
+   {
+    "plan": 1,
+    "language": "hi",
+    "passed": true,
+    "note": null,
+    "seconds": 55.3
+   },
+   {
+    "plan": 2,
+    "language": "en",
+    "passed": true,
+    "note": null,
+    "seconds": 23.8
+   },
+   {
+    "plan": 2,
+    "language": "hi",
+    "passed": true,
+    "note": null,
+    "seconds": 45.9
+   }
+  ],
+  "english_pass": 3,
+  "hindi_pass": 3,
+  "plans": 3,
+  "english_seconds": 30.8,
+  "hindi_texts": [
+   "परियोजना में 5 लक्ष्य हैं जिनमें से एक 90% से अधिक संभावना में पूरा होता है। बच्चे का शिक्षण लक्ष्य 1 (प्राथमिकता 3) 60% संभावना में पूरा होता है जो 90% से कम है। बच्चे का शिक्षण लक्ष्य 2 (प्राथमिकता 3) 54% संभावना में पूरा होता है जो 90% से कम है। आर्थिक आपदा (प्राथमिकता 2.5) 100% संभावना में पूरा है। जल्दी से अवतरण (प्राथमिकता 2.5) 0% संभावना में पूरा होता है जो 90% से कम है। घर की संशोधन (प्राथमिकता 1.5) 74% संभावना में पूरा होता है जो 90% से कम है। यह वर्ष परियोजना ₹6 लाख को काम पर रखेगी: 58% अंकित, 0% चर्चा और 42% धातु। यदि बाजार खराब रहते हैं, तो जल्दी से अ\n\nThese figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice.",
+   "रिटर्निंग उपलब्ध राशि 8 लाख रुपये में निवेशित की गई है: 29% अक्श, 22% डिट्च, 50% गोल्ड. रिटर्निंग की योजना में तीन लक्ष्य 90% से अधिक फाइबर में भरे हैं, लेकिन रिटर्निंग लक्ष्य केवल 53% फाइबर में भरा है. चालुक्य और रोग आपदा लक्ष्य भरे हैं. इस वर्ष के निवेश में यदि बाजार खराब रहे, तो रिटर्निंग लक्ष्य पहले छोड़ दिया जाएगा.\n\nThese figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice.",
+   "4 लाख रूपये का योगदान 0% अक्शरियों, 99% डिट्च और 1% गोल्ड में है। घर की इमारत की इनाम (प्राथमिकता 2.5) 100% फर्मेंटेड है। आरोग्य की योजना (प्राथमिकता 2.5) 100% फर्मेंटेड है। विवाह (प्राथमिकता 2) 98% फर्मेंटेड है। कार (प्राथमिकता 1) 100% फर्मेंटेड है। 36 सिमुलेटेड फर्टुइटिव्स हैं।\n\nThese figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice."
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+series,level,check,message
+equity:101525,warn,large_move,"3 daily moves above 10%: 2008-10-24, 2009-05-19, 2020-03-23"
+debt:101758,info,clean,"4995 observations, 2006-04-02 to 2026-12-04"
+gold:107693,warn,large_move,"2 daily moves above 10%: 2008-09-18, 2026-02-02"
+monthly_returns,info,clean,no missing or extreme months
+cpi,warn,large_move,housing: month-on-month change above 5% on 2013-06-30

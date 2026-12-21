@@ -1,0 +1,7 @@
+household,versus,mean_diff,se_across_starts,win_rate,starts
+near_retiree,Fixed 60/40,0.001806452397397123,0.006142023019007996,0.4444444444444444,9
+near_retiree,"SP: goals first, then growth (2%)",-0.003634187121665997,0.004317063754472675,0.4444444444444444,9
+mid_career_tight,Fixed 60/40,0.0022000231505581477,0.004350043880770564,0.5,9
+mid_career_tight,"SP: goals first, then growth (2%)",-0.002896956145493537,0.0008115492551921554,0.1111111111111111,9
+comfortable,Fixed 60/40,0.0,0.0,0.0,9
+comfortable,"SP: goals first, then growth (2%)",2.169312166936758e-08,1.7498355246010804e-09,1.0,9

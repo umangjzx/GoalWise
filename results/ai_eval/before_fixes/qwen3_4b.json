@@ -1,0 +1,379 @@
+{
+ "intake": {
+  "cases": [
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "baseline",
+    "seconds": 30.7,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "young, wedding",
+    "seconds": 13.6,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 8,
+    "expected": 8,
+    "invented": 0,
+    "problems": [],
+    "case": "two kids, growth",
+    "seconds": 19.8,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "crore, one goal",
+    "seconds": 14.8,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 1,
+    "expected": 1,
+    "invented": 0,
+    "problems": [],
+    "case": "says nothing",
+    "seconds": 11.6,
+    "valid": false,
+    "flagged": 3,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "calendar year",
+    "seconds": 13.5,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "number words",
+    "seconds": 13.2,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 6,
+    "invented": 0,
+    "problems": [
+     "wealth: got 500000, wanted 0"
+    ],
+    "case": "medical reserve",
+    "seconds": 18.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 4,
+    "invented": 0,
+    "problems": [
+     "wealth: got 40000, wanted 0"
+    ],
+    "case": "loan distractor",
+    "seconds": 14.0,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "yearly, gold",
+    "seconds": 15.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "hinglish",
+    "seconds": 14.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "salary distractors",
+    "seconds": 18.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 5,
+    "invented": 0,
+    "problems": [
+     "surplus: got 600000, wanted 240000",
+     "wealth: got 20000, wanted 0"
+    ],
+    "case": "short",
+    "seconds": 9.8,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "near retirement",
+    "seconds": 15.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   }
+  ],
+  "accuracy": 0.942,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 14.8
+ },
+ "explain": {
+  "rows": [
+   {
+    "plan": 0,
+    "language": "en",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (7). The plain summary is shown instead.",
+    "seconds": 53.5
+   },
+   {
+    "plan": 0,
+    "language": "hi",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (7). The plain summary is shown instead.",
+    "seconds": 53.9
+   },
+   {
+    "plan": 1,
+    "language": "en",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (7, 9). The plain summary is shown instead.",
+    "seconds": 51.4
+   },
+   {
+    "plan": 1,
+    "language": "hi",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (7). The plain summary is shown instead.",
+    "seconds": 51.6
+   },
+   {
+    "plan": 2,
+    "language": "en",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (100000, 3, 7). The plain summary is shown instead.",
+    "seconds": 49.1
+   },
+   {
+    "plan": 2,
+    "language": "hi",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (7). The plain summary is shown instead.",
+    "seconds": 53.7
+   }
+  ],
+  "english_pass": 0,
+  "hindi_pass": 0,
+  "plans": 3,
+  "english_seconds": 51.3,
+  "hindi_texts": [
+   "The plan looks at 5 goals across 36 simulated futures of markets and inflation. 1 of them is fully funded in at least 90% of those futures. Education child 1 (priority 3): fully funded in 60% of futures, which is below the 90% line. In the other 40% of futures it falls short. Education child 2 (priority 3): fully funded in 54% of futures, which is below the 90% line. In the other 46% of futures it falls short. Medical emergency (a possible event, priority 2.5): if it happens, it is fully covered in 100% of futures. Early retirement (priority 2.5): fully funded in 0% of futures, which is below the 90% line. In the other 100% of futures it falls short. Home renovation (priority 1.5): fully funded in 74% of futures, which is below the 90% line. In the other 26% of futures it falls short. This year the plan puts ₹6 lakh to work: 58% in equity, 0% in debt and 42% in gold. Treat this as a range, not an exact answer. If markets go badly, Early retirement is the goal the plan lets slip first. Only 36 simulated futures: with so few, the suggested asset split can change noticeably if the random seed changes. Use at least 100 futures (for example 6, 5, 4) for a steadier answer. Early retirement: the corpus this goal aims for is an average. If you retired with exactly that, the money would run out before death in 23% of simulated lives; about 123% of it gives 90% confidence. These figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice.",
+   "The plan looks at 4 goals across 36 simulated futures of markets and inflation. 3 of them are fully funded in at least 90% of those futures. Retirement (priority 3): fully funded in 53% of futures, which is below the 90% line. In the other 47% of futures it falls short. Medical emergency (a possible event, priority 3): if it happens, it is fully covered in 100% of futures. Child marriage (priority 2): fully funded in 100% of futures, which is on track. Home upgrade (priority 1): fully funded in 100% of futures, which is on track. This year the plan puts ₹8 lakh to work: 29% in equity, 22% in debt and 50% in gold. Treat this as a range, not an exact answer. If markets go badly, Retirement is the goal the plan lets slip first. Only 36 simulated futures: with so few, the suggested asset split can change noticeably if the random seed changes. Use at least 100 futures (for example 6, 5, 4) for a steadier answer. Retirement: the corpus this goal aims for is an average. If you retired with exactly that, the money would run out before death in 31% of simulated lives; about 133% of it gives 90% confidence. These figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice.",
+   "The plan looks at 4 goals across 36 simulated futures of markets and inflation. 4 of them are fully funded in at least 90% of those futures. Home down payment (priority 2.5): fully funded in 100% of futures, which is on track. Medical emergency (a possible event, priority 2.5): if it happens, it is fully covered in 100% of futures. Wedding (priority 2): fully funded in 98% of futures, which is on track. In the other 2% of futures it falls short. Car (priority 1): fully funded in 100% of futures, which is on track. This year the plan puts ₹4 lakh to work: 0% in equity, 99% in debt and 1% in gold. Treat this as a range, not an exact answer. If markets go badly, Wedding is the goal the plan lets slip first. Only 36 simulated futures: with so few, the suggested asset split can change noticeably if the random seed changes. Use at least 100 futures (for example 6, 5, 4) for a steadier answer. These figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice."
+  ]
+ },
+ "fresh": {
+  "cases": [
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: abroad master's",
+    "seconds": 15.8,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: car and wedding",
+    "seconds": 18.5,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: couple, medical",
+    "seconds": 15.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 6,
+    "invented": 0,
+    "problems": [
+     "goal ('education', 600000, 1) not found"
+    ],
+    "case": "fresh: fees and flat",
+    "seconds": 18.2,
+    "valid": true,
+    "flagged": 2,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 3,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: unsure surplus",
+    "seconds": 14.4,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: words and home",
+    "seconds": 15.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   }
+  ],
+  "accuracy": 0.967,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 15.8
+ },
+ "heldout": {
+  "cases": [
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: stocks and gold",
+    "seconds": 16.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 5,
+    "invented": 0,
+    "problems": [
+     "wealth: got 200000, wanted 0",
+     "goal ('other', 600000, 1) not found"
+    ],
+    "case": "held: trip and flat",
+    "seconds": 19.4,
+    "valid": true,
+    "flagged": 2,
+    "error": null
+   },
+   {
+    "right": 7,
+    "expected": 7,
+    "invented": 0,
+    "problems": [],
+    "case": "held: growth and pension",
+    "seconds": 17.0,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: fd saver",
+    "seconds": 16.2,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: spouse age",
+    "seconds": 15.7,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 2,
+    "expected": 2,
+    "invented": 0,
+    "problems": [],
+    "case": "held: vague",
+    "seconds": 9.3,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   }
+  ],
+  "accuracy": 0.931,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 16.4
+ }
+}

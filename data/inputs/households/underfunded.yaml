@@ -1,0 +1,18 @@
+# Age 36, little money against a large home goal and education: not everything can be funded, so priorities decide.
+household:
+  age: 36
+  surplus: 300000
+  step_up: 0.05
+  initial_wealth: {equity: 0, debt: 500000, gold: 0}
+  initial_basis:  {equity: 0, debt: 500000, gold: 0}
+
+model:
+  alpha: 0.90
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+
+goals:
+  - {name: "Home", type: FLEXIBLE, year: 4, max_postpone: 2, postpone_penalty: 0.10, target: 4000000, inflation: housing, priority: 2.0}
+  - {name: "Education", type: FIXED, year: 5, target: 2500000, inflation: education, priority: 3.0, high_priority: true}
+  - {name: "Medical emergency", type: RANDOM, annual_prob: 0.05, target: 500000, inflation: health, priority: 2.5, high_priority: true}

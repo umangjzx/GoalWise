@@ -1,0 +1,361 @@
+goal,type,priority,needed,funded,shortfall_frac,amount_due,shortfall_rupees,paid_year,high_priority,group,strategy,start,draw,K
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,Fixed 60/40,2008,0,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,Fixed 60/40,2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2008,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,Fixed 60/40,2008,0,10
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,Fixed 60/40,2008,1,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,Fixed 60/40,2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2008,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,Fixed 60/40,2008,1,10
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,Fixed 60/40,2008,2,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,Fixed 60/40,2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2008,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,Fixed 60/40,2008,2,10
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,Fixed 60/40,2008,3,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,Fixed 60/40,2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2008,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,Fixed 60/40,2008,3,10
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,Fixed 60/40,2008,4,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,Fixed 60/40,2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1084744.4289037113,0.0,7.0,True,comfortable,Fixed 60/40,2008,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,Fixed 60/40,2008,4,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,Fixed 60/40,2009,0,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,Fixed 60/40,2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2009,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,Fixed 60/40,2009,0,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,Fixed 60/40,2009,1,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,Fixed 60/40,2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2009,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,Fixed 60/40,2009,1,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,Fixed 60/40,2009,2,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,Fixed 60/40,2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2009,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,Fixed 60/40,2009,2,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,Fixed 60/40,2009,3,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,Fixed 60/40,2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2009,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,Fixed 60/40,2009,3,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,Fixed 60/40,2009,4,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,Fixed 60/40,2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,814864.8935080349,0.0,3.0,True,comfortable,Fixed 60/40,2009,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,Fixed 60/40,2009,4,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3928925.117428326,-8.723966254794049e-10,3.0,True,comfortable,Fixed 60/40,2010,0,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7735234.377938238,8.587835307259082e-10,5.0,False,comfortable,Fixed 60/40,2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2010,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,Fixed 60/40,2010,0,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3928925.117428326,-8.723966254794049e-10,3.0,True,comfortable,Fixed 60/40,2010,1,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7735234.377938238,8.587835307259082e-10,5.0,False,comfortable,Fixed 60/40,2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2010,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,Fixed 60/40,2010,1,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3928925.117428326,-8.723966254794049e-10,3.0,True,comfortable,Fixed 60/40,2010,2,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7735234.377938238,8.587835307259082e-10,5.0,False,comfortable,Fixed 60/40,2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,920619.4412429768,0.0,6.0,True,comfortable,Fixed 60/40,2010,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,Fixed 60/40,2010,2,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3928925.117428326,-8.723966254794049e-10,3.0,True,comfortable,Fixed 60/40,2010,3,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7735234.377938238,8.587835307259082e-10,5.0,False,comfortable,Fixed 60/40,2010,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,920619.4412429768,0.0,6.0,True,comfortable,Fixed 60/40,2010,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,Fixed 60/40,2010,3,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3928925.117428326,-8.723966254794049e-10,3.0,True,comfortable,Fixed 60/40,2010,4,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7735234.377938238,8.587835307259082e-10,5.0,False,comfortable,Fixed 60/40,2010,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,957324.3660769115,0.0,7.0,True,comfortable,Fixed 60/40,2010,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,Fixed 60/40,2010,4,10
+Education,FIXED,3.0,True,1.0,0.0,3888083.6737634754,0.0,3.0,True,comfortable,Fixed 60/40,2011,0,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7485630.645382466,0.0,5.0,False,comfortable,Fixed 60/40,2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,722072.6822703597,0.0,2.0,True,comfortable,Fixed 60/40,2011,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,Fixed 60/40,2011,0,10
+Education,FIXED,3.0,True,1.0,0.0,3888083.6737634754,0.0,3.0,True,comfortable,Fixed 60/40,2011,1,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7485630.645382466,0.0,5.0,False,comfortable,Fixed 60/40,2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1006358.6858715597,0.0,8.0,True,comfortable,Fixed 60/40,2011,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,Fixed 60/40,2011,1,10
+Education,FIXED,3.0,True,1.0,0.0,3888083.6737634754,0.0,3.0,True,comfortable,Fixed 60/40,2011,2,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7485630.645382466,0.0,5.0,False,comfortable,Fixed 60/40,2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,722072.6822703597,0.0,2.0,True,comfortable,Fixed 60/40,2011,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,Fixed 60/40,2011,2,10
+Education,FIXED,3.0,True,1.0,0.0,3888083.6737634754,0.0,3.0,True,comfortable,Fixed 60/40,2011,3,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7485630.645382466,0.0,5.0,False,comfortable,Fixed 60/40,2011,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1006358.6858715597,0.0,8.0,True,comfortable,Fixed 60/40,2011,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,Fixed 60/40,2011,3,10
+Education,FIXED,3.0,True,1.0,0.0,3888083.6737634754,0.0,3.0,True,comfortable,Fixed 60/40,2011,4,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7485630.645382466,0.0,5.0,False,comfortable,Fixed 60/40,2011,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,924445.7695796887,0.0,7.0,True,comfortable,Fixed 60/40,2011,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,Fixed 60/40,2011,4,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,Fixed 60/40,2012,0,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7231764.973214618,-1.6057743963881195e-09,5.0,False,comfortable,Fixed 60/40,2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2012,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,Fixed 60/40,2012,0,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,Fixed 60/40,2012,1,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7231764.973214618,-1.6057743963881195e-09,5.0,False,comfortable,Fixed 60/40,2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,809677.2489708061,0.0,5.0,True,comfortable,Fixed 60/40,2012,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,Fixed 60/40,2012,1,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,Fixed 60/40,2012,2,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7231764.973214618,8.028871981940597e-10,5.0,False,comfortable,Fixed 60/40,2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,664594.2364400434,0.0,1.0,True,comfortable,Fixed 60/40,2012,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,Fixed 60/40,2012,2,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,Fixed 60/40,2012,3,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7231764.973214618,8.028871981940597e-10,5.0,False,comfortable,Fixed 60/40,2012,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,739353.1686611352,0.0,3.0,True,comfortable,Fixed 60/40,2012,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,Fixed 60/40,2012,3,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,Fixed 60/40,2012,4,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7231764.973214618,-1.6057743963881195e-09,5.0,False,comfortable,Fixed 60/40,2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,850858.0167197128,0.0,6.0,True,comfortable,Fixed 60/40,2012,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,Fixed 60/40,2012,4,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,Fixed 60/40,2013,0,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,Fixed 60/40,2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2013,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,Fixed 60/40,2013,0,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,Fixed 60/40,2013,1,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,Fixed 60/40,2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1054718.7797902764,0.0,10.0,True,comfortable,Fixed 60/40,2013,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,Fixed 60/40,2013,1,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,Fixed 60/40,2013,2,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,Fixed 60/40,2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,836224.9761677787,0.0,6.0,True,comfortable,Fixed 60/40,2013,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,Fixed 60/40,2013,2,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,Fixed 60/40,2013,3,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,Fixed 60/40,2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2013,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,Fixed 60/40,2013,3,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,Fixed 60/40,2013,4,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,Fixed 60/40,2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2013,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,Fixed 60/40,2013,4,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3583928.5714285714,3.978960018611945e-10,3.0,True,comfortable,Fixed 60/40,2014,0,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,Fixed 60/40,2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2014,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,Fixed 60/40,2014,0,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3583928.5714285714,3.978960018611945e-10,3.0,True,comfortable,Fixed 60/40,2014,1,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,Fixed 60/40,2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2014,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,Fixed 60/40,2014,1,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3583928.5714285714,3.978960018611945e-10,3.0,True,comfortable,Fixed 60/40,2014,2,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,Fixed 60/40,2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2014,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,Fixed 60/40,2014,2,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3583928.5714285714,3.978960018611945e-10,3.0,True,comfortable,Fixed 60/40,2014,3,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,Fixed 60/40,2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2014,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,Fixed 60/40,2014,3,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3583928.5714285714,3.978960018611945e-10,3.0,True,comfortable,Fixed 60/40,2014,4,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,Fixed 60/40,2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2014,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,Fixed 60/40,2014,4,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,Fixed 60/40,2015,0,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,6513490.725126476,-1.446285474743564e-09,5.0,False,comfortable,Fixed 60/40,2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,783033.4190231365,0.0,5.0,True,comfortable,Fixed 60/40,2015,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,Fixed 60/40,2015,0,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,Fixed 60/40,2015,1,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6513490.725126476,7.23142737371782e-10,5.0,False,comfortable,Fixed 60/40,2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831362.467866324,0.0,6.0,True,comfortable,Fixed 60/40,2015,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,Fixed 60/40,2015,1,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,Fixed 60/40,2015,2,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6513490.725126476,7.23142737371782e-10,5.0,False,comfortable,Fixed 60/40,2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2015,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,Fixed 60/40,2015,2,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,Fixed 60/40,2015,3,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6513490.725126476,7.23142737371782e-10,5.0,False,comfortable,Fixed 60/40,2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,751670.9511568124,0.0,4.0,True,comfortable,Fixed 60/40,2015,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,Fixed 60/40,2015,3,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,Fixed 60/40,2015,4,10
+Home,FLEXIBLE,2.0,True,0.9999999999999996,4.440892098500626e-16,6513490.725126476,2.892570949487128e-09,5.0,False,comfortable,Fixed 60/40,2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,690488.4318766068,0.0,3.0,True,comfortable,Fixed 60/40,2015,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,Fixed 60/40,2015,4,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,Fixed 60/40,2016,0,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,6401120.896717375,0.0,5.0,False,comfortable,Fixed 60/40,2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,998297.9093839271,0.0,10.0,True,comfortable,Fixed 60/40,2016,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,Fixed 60/40,2016,0,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,Fixed 60/40,2016,1,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,6401120.896717375,-1.4213343605889717e-09,5.0,False,comfortable,Fixed 60/40,2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,623921.8877135882,0.0,1.0,True,comfortable,Fixed 60/40,2016,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,Fixed 60/40,2016,1,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,Fixed 60/40,2016,2,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,6401120.896717375,0.0,5.0,False,comfortable,Fixed 60/40,2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,900244.1008950365,0.0,7.0,True,comfortable,Fixed 60/40,2016,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,Fixed 60/40,2016,2,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,Fixed 60/40,2016,3,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,6401120.896717375,-1.4213343605889717e-09,5.0,False,comfortable,Fixed 60/40,2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,623921.8877135882,0.0,1.0,True,comfortable,Fixed 60/40,2016,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,Fixed 60/40,2016,3,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,Fixed 60/40,2016,4,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,6401120.896717375,0.0,5.0,False,comfortable,Fixed 60/40,2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,Fixed 60/40,2016,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,Fixed 60/40,2016,4,10
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,SP: blended returns (50%),2008,0,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,SP: blended returns (50%),2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2008,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,SP: blended returns (50%),2008,0,10
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,SP: blended returns (50%),2008,1,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,SP: blended returns (50%),2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2008,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,SP: blended returns (50%),2008,1,10
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,SP: blended returns (50%),2008,2,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,SP: blended returns (50%),2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2008,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,SP: blended returns (50%),2008,2,10
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,SP: blended returns (50%),2008,3,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,SP: blended returns (50%),2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2008,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,SP: blended returns (50%),2008,3,10
+Education,FIXED,3.0,True,1.0,0.0,4051094.744265816,0.0,3.0,True,comfortable,SP: blended returns (50%),2008,4,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8125513.467009377,0.0,5.0,False,comfortable,SP: blended returns (50%),2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1084744.4289037113,0.0,7.0,True,comfortable,SP: blended returns (50%),2008,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,27604837.795340955,0.0,10.0,False,comfortable,SP: blended returns (50%),2008,4,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,SP: blended returns (50%),2009,0,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,SP: blended returns (50%),2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2009,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,SP: blended returns (50%),2009,0,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,SP: blended returns (50%),2009,1,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,SP: blended returns (50%),2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2009,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,SP: blended returns (50%),2009,1,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,SP: blended returns (50%),2009,2,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,SP: blended returns (50%),2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2009,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,SP: blended returns (50%),2009,2,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,SP: blended returns (50%),2009,3,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,SP: blended returns (50%),2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2009,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,SP: blended returns (50%),2009,3,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,4074324.4675401743,4.5234088336567327e-10,3.0,True,comfortable,SP: blended returns (50%),2009,4,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,8480518.305217126,0.0,5.0,False,comfortable,SP: blended returns (50%),2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,814864.8935080349,-1.809363533462693e-10,3.0,True,comfortable,SP: blended returns (50%),2009,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,26283217.166322574,0.0,10.0,False,comfortable,SP: blended returns (50%),2009,4,10
+Education,FIXED,3.0,True,1.0,0.0,3928925.117428326,0.0,3.0,True,comfortable,SP: blended returns (50%),2010,0,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7735234.377938238,-1.7175670614518164e-09,5.0,False,comfortable,SP: blended returns (50%),2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2010,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,SP: blended returns (50%),2010,0,10
+Education,FIXED,3.0,True,1.0,0.0,3928925.117428326,0.0,3.0,True,comfortable,SP: blended returns (50%),2010,1,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7735234.377938238,-1.7175670614518164e-09,5.0,False,comfortable,SP: blended returns (50%),2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2010,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,SP: blended returns (50%),2010,1,10
+Education,FIXED,3.0,True,1.0,0.0,3928925.117428326,0.0,3.0,True,comfortable,SP: blended returns (50%),2010,2,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7735234.377938238,-1.7175670614518164e-09,5.0,False,comfortable,SP: blended returns (50%),2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,920619.4412429768,0.0,6.0,True,comfortable,SP: blended returns (50%),2010,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,SP: blended returns (50%),2010,2,10
+Education,FIXED,3.0,True,1.0,0.0,3928925.117428326,0.0,3.0,True,comfortable,SP: blended returns (50%),2010,3,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7735234.377938238,-1.7175670614518164e-09,5.0,False,comfortable,SP: blended returns (50%),2010,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,920619.4412429768,0.0,6.0,True,comfortable,SP: blended returns (50%),2010,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,SP: blended returns (50%),2010,3,10
+Education,FIXED,3.0,True,1.0,0.0,3928925.117428326,0.0,3.0,True,comfortable,SP: blended returns (50%),2010,4,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7735234.377938238,-1.7175670614518164e-09,5.0,False,comfortable,SP: blended returns (50%),2010,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,957324.3660769115,0.0,7.0,True,comfortable,SP: blended returns (50%),2010,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,24218265.968192518,0.0,10.0,False,comfortable,SP: blended returns (50%),2010,4,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3888083.6737634754,-8.633280032562752e-10,3.0,True,comfortable,SP: blended returns (50%),2011,0,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7485630.645382466,-1.6621438992686568e-09,5.0,False,comfortable,SP: blended returns (50%),2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,722072.6822703597,0.0,2.0,True,comfortable,SP: blended returns (50%),2011,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,SP: blended returns (50%),2011,0,10
+Education,FIXED,3.0,True,1.0,0.0,3888083.6737634754,0.0,3.0,True,comfortable,SP: blended returns (50%),2011,1,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7485630.645382466,-1.6621438992686568e-09,5.0,False,comfortable,SP: blended returns (50%),2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1006358.6858715597,0.0,8.0,True,comfortable,SP: blended returns (50%),2011,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,SP: blended returns (50%),2011,1,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3888083.6737634754,-8.633280032562752e-10,3.0,True,comfortable,SP: blended returns (50%),2011,2,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7485630.645382466,-1.6621438992686568e-09,5.0,False,comfortable,SP: blended returns (50%),2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,722072.6822703597,0.0,2.0,True,comfortable,SP: blended returns (50%),2011,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,SP: blended returns (50%),2011,2,10
+Education,FIXED,3.0,True,1.0,0.0,3888083.6737634754,0.0,3.0,True,comfortable,SP: blended returns (50%),2011,3,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7485630.645382466,-1.6621438992686568e-09,5.0,False,comfortable,SP: blended returns (50%),2011,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1006358.6858715597,0.0,8.0,True,comfortable,SP: blended returns (50%),2011,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,SP: blended returns (50%),2011,3,10
+Education,FIXED,3.0,True,1.0,0.0,3888083.6737634754,0.0,3.0,True,comfortable,SP: blended returns (50%),2011,4,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,7485630.645382466,-1.6621438992686568e-09,5.0,False,comfortable,SP: blended returns (50%),2011,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,924445.7695796887,0.0,7.0,True,comfortable,SP: blended returns (50%),2011,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23482669.24033835,0.0,10.0,False,comfortable,SP: blended returns (50%),2011,4,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,SP: blended returns (50%),2012,0,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7231764.973214618,8.028871981940597e-10,5.0,False,comfortable,SP: blended returns (50%),2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2012,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,SP: blended returns (50%),2012,0,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,SP: blended returns (50%),2012,1,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7231764.973214618,0.0,5.0,False,comfortable,SP: blended returns (50%),2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,809677.2489708061,0.0,5.0,True,comfortable,SP: blended returns (50%),2012,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,SP: blended returns (50%),2012,1,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,SP: blended returns (50%),2012,2,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7231764.973214618,8.028871981940597e-10,5.0,False,comfortable,SP: blended returns (50%),2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,664594.2364400434,0.0,1.0,True,comfortable,SP: blended returns (50%),2012,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,SP: blended returns (50%),2012,2,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,SP: blended returns (50%),2012,3,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7231764.973214618,8.028871981940597e-10,5.0,False,comfortable,SP: blended returns (50%),2012,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,739353.1686611352,-1.6416938223543182e-10,3.0,True,comfortable,SP: blended returns (50%),2012,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,SP: blended returns (50%),2012,3,10
+Education,FIXED,3.0,True,1.0,0.0,3837392.6825215966,0.0,3.0,True,comfortable,SP: blended returns (50%),2012,4,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,7231764.973214618,8.028871981940597e-10,5.0,False,comfortable,SP: blended returns (50%),2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,850858.0167197128,0.0,6.0,True,comfortable,SP: blended returns (50%),2012,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,23115863.4835442,0.0,10.0,False,comfortable,SP: blended returns (50%),2012,4,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,SP: blended returns (50%),2013,0,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,SP: blended returns (50%),2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2013,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,SP: blended returns (50%),2013,0,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,SP: blended returns (50%),2013,1,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,SP: blended returns (50%),2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1054718.7797902764,0.0,10.0,True,comfortable,SP: blended returns (50%),2013,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,SP: blended returns (50%),2013,1,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,SP: blended returns (50%),2013,2,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,SP: blended returns (50%),2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,836224.9761677787,0.0,6.0,True,comfortable,SP: blended returns (50%),2013,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,SP: blended returns (50%),2013,2,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,SP: blended returns (50%),2013,3,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,SP: blended returns (50%),2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2013,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,SP: blended returns (50%),2013,3,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3660576.9230769235,-8.128113566823022e-10,3.0,True,comfortable,SP: blended returns (50%),2013,4,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,7071713.147410357,0.0,5.0,False,comfortable,SP: blended returns (50%),2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2013,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,22051363.87285579,0.0,10.0,False,comfortable,SP: blended returns (50%),2013,4,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3583928.5714285714,-7.95792003722389e-10,3.0,True,comfortable,SP: blended returns (50%),2014,0,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,SP: blended returns (50%),2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2014,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,SP: blended returns (50%),2014,0,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3583928.5714285714,-7.95792003722389e-10,3.0,True,comfortable,SP: blended returns (50%),2014,1,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,SP: blended returns (50%),2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2014,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,SP: blended returns (50%),2014,1,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3583928.5714285714,-7.95792003722389e-10,3.0,True,comfortable,SP: blended returns (50%),2014,2,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,SP: blended returns (50%),2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2014,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,SP: blended returns (50%),2014,2,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3583928.5714285714,-7.95792003722389e-10,3.0,True,comfortable,SP: blended returns (50%),2014,3,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,SP: blended returns (50%),2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2014,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,SP: blended returns (50%),2014,3,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3583928.5714285714,-7.95792003722389e-10,3.0,True,comfortable,SP: blended returns (50%),2014,4,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6585226.165107801,7.311069710866703e-10,5.0,False,comfortable,SP: blended returns (50%),2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2014,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21360125.670546107,0.0,10.0,False,comfortable,SP: blended returns (50%),2014,4,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,SP: blended returns (50%),2015,0,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,6513490.725126476,-1.446285474743564e-09,5.0,False,comfortable,SP: blended returns (50%),2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,783033.4190231365,0.0,5.0,True,comfortable,SP: blended returns (50%),2015,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,SP: blended returns (50%),2015,0,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,SP: blended returns (50%),2015,1,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6513490.725126476,7.23142737371782e-10,5.0,False,comfortable,SP: blended returns (50%),2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831362.467866324,0.0,6.0,True,comfortable,SP: blended returns (50%),2015,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,SP: blended returns (50%),2015,1,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,SP: blended returns (50%),2015,2,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6513490.725126476,7.23142737371782e-10,5.0,False,comfortable,SP: blended returns (50%),2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2015,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,SP: blended returns (50%),2015,2,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,SP: blended returns (50%),2015,3,10
+Home,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,6513490.725126476,7.23142737371782e-10,5.0,False,comfortable,SP: blended returns (50%),2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,751670.9511568124,0.0,4.0,True,comfortable,SP: blended returns (50%),2015,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,SP: blended returns (50%),2015,3,10
+Education,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3492089.9250624483,3.8769986388658675e-10,3.0,True,comfortable,SP: blended returns (50%),2015,4,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,6513490.725126476,-1.446285474743564e-09,5.0,False,comfortable,SP: blended returns (50%),2015,4,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,690488.4318766068,1.5331923106134555e-10,3.0,True,comfortable,SP: blended returns (50%),2015,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21024722.59842703,0.0,10.0,False,comfortable,SP: blended returns (50%),2015,4,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,SP: blended returns (50%),2016,0,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,6401120.896717375,-1.4213343605889717e-09,5.0,False,comfortable,SP: blended returns (50%),2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,998297.9093839271,0.0,10.0,True,comfortable,SP: blended returns (50%),2016,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,SP: blended returns (50%),2016,0,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,SP: blended returns (50%),2016,1,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,6401120.896717375,0.0,5.0,False,comfortable,SP: blended returns (50%),2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,623921.8877135882,0.0,1.0,True,comfortable,SP: blended returns (50%),2016,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,SP: blended returns (50%),2016,1,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,SP: blended returns (50%),2016,2,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,6401120.896717375,-1.4213343605889717e-09,5.0,False,comfortable,SP: blended returns (50%),2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,900244.1008950365,0.0,7.0,True,comfortable,SP: blended returns (50%),2016,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,SP: blended returns (50%),2016,2,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,SP: blended returns (50%),2016,3,10
+Home,FLEXIBLE,2.0,True,1.0,0.0,6401120.896717375,0.0,5.0,False,comfortable,SP: blended returns (50%),2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,623921.8877135882,0.0,1.0,True,comfortable,SP: blended returns (50%),2016,3,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,SP: blended returns (50%),2016,3,10
+Education,FIXED,3.0,True,1.0,0.0,3553191.4893617015,0.0,3.0,True,comfortable,SP: blended returns (50%),2016,4,10
+Home,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,6401120.896717375,-1.4213343605889717e-09,5.0,False,comfortable,SP: blended returns (50%),2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,comfortable,SP: blended returns (50%),2016,4,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,20739395.141637158,0.0,10.0,False,comfortable,SP: blended returns (50%),2016,4,10

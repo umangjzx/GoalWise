@@ -1,0 +1,207 @@
+Debt proxy volatility restored: noise sd 0.0065 added to 68 proxy-era months
+Joint monthly sample: 2000-09-30 .. 2026-10-31  (314 months), series: ['equity', 'debt', 'gold', 'infl_general', 'infl_education', 'infl_health', 'infl_housing']
+
+== Regime model selection ==
+      data  K       loglik  n_params         AIC         BIC         durations            stationary  max_abs_corr_state_vs_debt_proxy_era  fit_seconds
+      raw  1 -2911.211954        35 5892.423909 6023.652663 [1000000000000.0]                 [1.0]                              0.000000          0.7
+      raw  2 -2567.295367        73 5280.590734 5554.296422      [27.5, 23.1]        [0.543, 0.457]                              0.531190          4.0
+      raw  3 -2415.548581       113 5057.097162 5480.778569 [29.9, 45.6, 2.6] [0.596, 0.349, 0.055]                              0.578886         15.8
+augmented  1 -2909.975338        35 5889.950676 6021.179431 [1000000000000.0]                 [1.0]                              0.000000          0.8
+augmented  2 -2613.801656        73 5373.603311 5647.308999      [23.6, 20.1]          [0.54, 0.46]                              0.509423          6.4
+augmented  3 -2474.346739       113 5174.693478 5598.374886 [29.9, 2.0, 18.1] [0.551, 0.059, 0.391]                              0.519820         28.7
+
+== Regime parameters (annualised) ==
+  state  stationary_share  expected_months  equity_ann_mean  equity_ann_vol  debt_ann_mean  debt_ann_vol  gold_ann_mean  gold_ann_vol  infl_general_ann_mean  infl_general_ann_vol  infl_education_ann_mean  infl_education_ann_vol  infl_health_ann_mean  infl_health_ann_vol  infl_housing_ann_mean  infl_housing_ann_vol
+     0              0.54           23.613            0.127           0.138          0.083         0.027          0.125         0.171                  0.049                 0.021                    0.048                   0.013                 0.045                0.008                  0.045                 0.016
+     1              0.46           20.075            0.158           0.264          0.080         0.018          0.179         0.163                  0.072                 0.027                    0.081                   0.032                 0.075                0.036                  0.077                 0.040
+transition matrix (monthly):
+ [[0.958 0.042]
+ [0.05  0.95 ]] 
+last filtered state: 0 [0.998 0.002]
+
+== Annual moments: historical (overlapping 12-month windows) vs simulated ==
+                                          mean    std   skew  ex_kurt    q05    q95
+source                   series                                                    
+historical               equity          0.157  0.248  0.435    0.847 -0.184  0.604
+                         debt            0.082  0.027  0.690    0.795  0.040  0.138
+                         gold            0.157  0.178  0.967    1.805 -0.096  0.488
+                         infl_general    0.061  0.028  0.963    0.818  0.027  0.115
+                         infl_education  0.065  0.029  0.376   -0.185  0.023  0.112
+                         infl_health     0.060  0.032  0.760    0.508  0.014  0.127
+                         infl_housing    0.063  0.037  1.010    0.291  0.020  0.143
+bootstrap                equity          0.144  0.251  0.440    0.632 -0.232  0.606
+                         debt            0.081  0.027  0.717    0.849  0.040  0.138
+                         gold            0.150  0.181  0.957    1.725 -0.102  0.489
+                         infl_general    0.060  0.028  0.987    0.887  0.027  0.115
+                         infl_education  0.064  0.029  0.407   -0.221  0.022  0.112
+                         infl_health     0.060  0.032  0.719    0.462  0.014  0.127
+                         infl_housing    0.061  0.037  1.025    0.325  0.018  0.144
+regime                   equity          0.139  0.237  0.782    1.884 -0.206  0.562
+                         debt            0.082  0.025  0.137    0.335  0.042  0.123
+                         gold            0.150  0.193  0.449    0.321 -0.141  0.491
+                         infl_general    0.060  0.027  0.260    0.139  0.017  0.107
+                         infl_education  0.063  0.029  0.807    0.944  0.025  0.118
+                         infl_health     0.059  0.029  0.984    1.644  0.022  0.117
+                         infl_housing    0.060  0.034  0.765    1.091  0.013  0.126
+historical_fund_era_only equity          0.122  0.212  0.144    1.676 -0.187  0.517
+                         debt            0.081  0.028  0.721    1.034  0.040  0.128
+                         gold            0.155  0.188  0.906    1.588 -0.103  0.484
+                         infl_general    0.065  0.030  0.676    0.231  0.024  0.117
+                         infl_education  0.065  0.028  0.642   -0.004  0.030  0.116
+                         infl_health     0.068  0.030  0.878    0.562  0.032  0.134
+                         infl_housing    0.066  0.038  1.049    0.117  0.027  0.145
+
+                             bootstrap  regime
+max |corr diff| vs history       0.06   0.206
+
+== Tree structure (branching [5, 4, 3, 3, 3]) ==
+  stage  branching  nodes
+     1          5      5
+     2          4     20
+     3          3     60
+     4          3    180
+     5          3    540 
+leaves: 540
+
+== Arbitrage check per stage (nodes with >=2 children) ==
+     plan generator          variant  stage  branching  parents  arbitrage  share  dominance_share  max_gain  under_determined
+5-4-3-3-3 bootstrap        unmatched      1          5        1          1  1.000            1.000     0.189             False
+5-4-3-3-3 bootstrap        unmatched      2          4        5          5  1.000            0.800     0.446             False
+5-4-3-3-3 bootstrap        unmatched      3          3       20         15  0.750            0.550     0.411             False
+5-4-3-3-3 bootstrap        unmatched      4          3       60         44  0.733            0.567     0.496             False
+5-4-3-3-3 bootstrap        unmatched      5          3      180        141  0.783            0.567     0.515             False
+5-4-3-3-3 bootstrap          matched      1          5        1          0  0.000            0.000    -0.000             False
+5-4-3-3-3 bootstrap          matched      2          4        5          0  0.000            0.000    -0.000             False
+5-4-3-3-3 bootstrap          matched      3          3       20          0  0.000            0.000    -0.000             False
+5-4-3-3-3 bootstrap          matched      4          3       60          0  0.000            0.000    -0.000             False
+5-4-3-3-3 bootstrap          matched      5          3      180          0  0.000            0.000    -0.000             False
+5-4-3-3-3 bootstrap matched+repaired      1          5        1          0  0.000            0.000    -0.000             False
+5-4-3-3-3 bootstrap matched+repaired      2          4        5          0  0.000            0.000    -0.000             False
+5-4-3-3-3 bootstrap matched+repaired      3          3       20          0  0.000            0.000    -0.000             False
+5-4-3-3-3 bootstrap matched+repaired      4          3       60          0  0.000            0.000    -0.000             False
+5-4-3-3-3 bootstrap matched+repaired      5          3      180          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime        unmatched      1          5        1          1  1.000            0.000     0.129             False
+5-4-3-3-3    regime        unmatched      2          4        5          3  0.600            0.400     0.238             False
+5-4-3-3-3    regime        unmatched      3          3       20         15  0.750            0.650     0.458             False
+5-4-3-3-3    regime        unmatched      4          3       60         50  0.833            0.583     0.671             False
+5-4-3-3-3    regime        unmatched      5          3      180        143  0.794            0.506     0.945             False
+5-4-3-3-3    regime          matched      1          5        1          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime          matched      2          4        5          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime          matched      3          3       20          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime          matched      4          3       60          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime          matched      5          3      180          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime matched+repaired      1          5        1          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime matched+repaired      2          4        5          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime matched+repaired      3          3       20          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime matched+repaired      4          3       60          0  0.000            0.000    -0.000             False
+5-4-3-3-3    regime matched+repaired      5          3      180          0  0.000            0.000    -0.000             False
+5-4-3-2-2 bootstrap        unmatched      1          5        1          1  1.000            1.000     0.189             False
+5-4-3-2-2 bootstrap        unmatched      2          4        5          5  1.000            0.800     0.446             False
+5-4-3-2-2 bootstrap        unmatched      3          3       20         15  0.750            0.550     0.411             False
+5-4-3-2-2 bootstrap        unmatched      4          2       60         60  1.000            0.817     0.602              True
+5-4-3-2-2 bootstrap        unmatched      5          2      120        120  1.000            0.800     0.651              True
+5-4-3-2-2 bootstrap          matched      1          5        1          0  0.000            0.000    -0.000             False
+5-4-3-2-2 bootstrap          matched      2          4        5          0  0.000            0.000    -0.000             False
+5-4-3-2-2 bootstrap          matched      3          3       20          0  0.000            0.000    -0.000             False
+5-4-3-2-2 bootstrap          matched      4          2       60         60  1.000            1.000     0.067              True
+5-4-3-2-2 bootstrap          matched      5          2      120        120  1.000            1.000     0.067              True
+5-4-3-2-2 bootstrap matched+repaired      1          5        1          0  0.000            0.000    -0.000             False
+5-4-3-2-2 bootstrap matched+repaired      2          4        5          0  0.000            0.000    -0.000             False
+5-4-3-2-2 bootstrap matched+repaired      3          3       20          0  0.000            0.000    -0.000             False
+5-4-3-2-2 bootstrap matched+repaired      4          2       60          0  0.000            0.000    -0.000              True
+5-4-3-2-2 bootstrap matched+repaired      5          2      120          0  0.000            0.000    -0.000              True
+5-4-3-2-2    regime        unmatched      1          5        1          1  1.000            0.000     0.129             False
+5-4-3-2-2    regime        unmatched      2          4        5          3  0.600            0.400     0.238             False
+5-4-3-2-2    regime        unmatched      3          3       20         15  0.750            0.650     0.458             False
+5-4-3-2-2    regime        unmatched      4          2       60         60  1.000            0.917     0.510              True
+5-4-3-2-2    regime        unmatched      5          2      120        120  1.000            0.808     0.702              True
+5-4-3-2-2    regime          matched      1          5        1          0  0.000            0.000    -0.000             False
+5-4-3-2-2    regime          matched      2          4        5          0  0.000            0.000    -0.000             False
+5-4-3-2-2    regime          matched      3          3       20          0  0.000            0.000    -0.000             False
+5-4-3-2-2    regime          matched      4          2       60         60  1.000            0.517     0.088              True
+5-4-3-2-2    regime          matched      5          2      120        120  1.000            0.492     0.088              True
+5-4-3-2-2    regime matched+repaired      1          5        1          0  0.000            0.000    -0.000             False
+5-4-3-2-2    regime matched+repaired      2          4        5          0  0.000            0.000    -0.000             False
+5-4-3-2-2    regime matched+repaired      3          3       20          0  0.000            0.000    -0.000             False
+5-4-3-2-2    regime matched+repaired      4          2       60          0  0.000            0.000    -0.000              True
+5-4-3-2-2    regime matched+repaired      5          2      120          0  0.000            0.000     0.000              True
+
+== Conditional moment errors per stage ==
+     plan generator          variant  stage  branching  max_mean_err  mean_cov_err  worst_cov_err
+5-4-3-3-3 bootstrap        unmatched      1          5        0.1010        1.4111         1.4111
+5-4-3-3-3 bootstrap        unmatched      2          4        0.3243        0.6672         0.9669
+5-4-3-3-3 bootstrap        unmatched      3          3        0.3413        0.8895         2.4275
+5-4-3-3-3 bootstrap        unmatched      4          3        0.3595        0.9196         4.3566
+5-4-3-3-3 bootstrap        unmatched      5          3        0.4158        0.8611         3.2199
+5-4-3-3-3 bootstrap          matched      1          5        0.0000        0.0089         0.0089
+5-4-3-3-3 bootstrap          matched      2          4        0.0000        0.0138         0.0138
+5-4-3-3-3 bootstrap          matched      3          3        0.0000        0.0413         0.0413
+5-4-3-3-3 bootstrap          matched      4          3        0.0000        0.0413         0.0413
+5-4-3-3-3 bootstrap          matched      5          3        0.0000        0.0413         0.0413
+5-4-3-3-3 bootstrap matched+repaired      1          5        0.0415        0.0259         0.0259
+5-4-3-3-3 bootstrap matched+repaired      2          4        0.0416        0.0329         0.0376
+5-4-3-3-3 bootstrap matched+repaired      3          3        0.0416        0.0508         0.0542
+5-4-3-3-3 bootstrap matched+repaired      4          3        0.0416        0.0509         0.0543
+5-4-3-3-3 bootstrap matched+repaired      5          3        0.0416        0.0507         0.0543
+5-4-3-3-3    regime        unmatched      1          5        0.1790        0.9291         0.9291
+5-4-3-3-3    regime        unmatched      2          4        0.2228        0.8256         1.1879
+5-4-3-3-3    regime        unmatched      3          3        0.3906        0.9117         1.8085
+5-4-3-3-3    regime        unmatched      4          3        0.4603        0.9029         3.0155
+5-4-3-3-3    regime        unmatched      5          3        0.8558        0.8890        11.0741
+5-4-3-3-3    regime          matched      1          5        0.0000        0.0093         0.0093
+5-4-3-3-3    regime          matched      2          4        0.0000        0.0141         0.0158
+5-4-3-3-3    regime          matched      3          3        0.0000        0.0326         0.0368
+5-4-3-3-3    regime          matched      4          3        0.0000        0.0331         0.0368
+5-4-3-3-3    regime          matched      5          3        0.0000        0.0331         0.0368
+5-4-3-3-3    regime matched+repaired      1          5        0.0291        0.0226         0.0226
+5-4-3-3-3    regime matched+repaired      2          4        0.0455        0.0286         0.0314
+5-4-3-3-3    regime matched+repaired      3          3        0.0456        0.0404         0.0470
+5-4-3-3-3    regime matched+repaired      4          3        0.0456        0.0411         0.0470
+5-4-3-3-3    regime matched+repaired      5          3        0.0456        0.0410         0.0470
+5-4-3-2-2 bootstrap        unmatched      1          5        0.1010        1.4111         1.4111
+5-4-3-2-2 bootstrap        unmatched      2          4        0.3243        0.6672         0.9669
+5-4-3-2-2 bootstrap        unmatched      3          3        0.3413        0.8895         2.4275
+5-4-3-2-2 bootstrap        unmatched      4          2        0.5237        1.0354         6.8761
+5-4-3-2-2 bootstrap        unmatched      5          2        0.5161        0.9762         3.7208
+5-4-3-2-2 bootstrap          matched      1          5        0.0000        0.0089         0.0089
+5-4-3-2-2 bootstrap          matched      2          4        0.0000        0.0138         0.0138
+5-4-3-2-2 bootstrap          matched      3          3        0.0000        0.0413         0.0413
+5-4-3-2-2 bootstrap          matched      4          2        0.0000        0.4380         0.4380
+5-4-3-2-2 bootstrap          matched      5          2        0.0000        0.4380         0.4380
+5-4-3-2-2 bootstrap matched+repaired      1          5        0.0415        0.0259         0.0259
+5-4-3-2-2 bootstrap matched+repaired      2          4        0.0416        0.0329         0.0376
+5-4-3-2-2 bootstrap matched+repaired      3          3        0.0416        0.0508         0.0542
+5-4-3-2-2 bootstrap matched+repaired      4          2        0.0415        0.4386         0.4386
+5-4-3-2-2 bootstrap matched+repaired      5          2        0.0415        0.4386         0.4386
+5-4-3-2-2    regime        unmatched      1          5        0.1790        0.9291         0.9291
+5-4-3-2-2    regime        unmatched      2          4        0.2228        0.8256         1.1879
+5-4-3-2-2    regime        unmatched      3          3        0.3906        0.9117         1.8085
+5-4-3-2-2    regime        unmatched      4          2        0.4521        0.8514         1.9512
+5-4-3-2-2    regime        unmatched      5          2        0.5032        0.9060         3.3087
+5-4-3-2-2    regime          matched      1          5        0.0000        0.0093         0.0093
+5-4-3-2-2    regime          matched      2          4        0.0000        0.0141         0.0158
+5-4-3-2-2    regime          matched      3          3        0.0000        0.0326         0.0368
+5-4-3-2-2    regime          matched      4          2        0.0000        0.4970         0.5832
+5-4-3-2-2    regime          matched      5          2        0.0000        0.5012         0.5832
+5-4-3-2-2    regime matched+repaired      1          5        0.0291        0.0226         0.0226
+5-4-3-2-2    regime matched+repaired      2          4        0.0455        0.0286         0.0314
+5-4-3-2-2    regime matched+repaired      3          3        0.0456        0.0404         0.0470
+5-4-3-2-2    regime matched+repaired      4          2        0.0452        0.4974         0.5832
+5-4-3-2-2    regime matched+repaired      5          2        0.0452        0.5015         0.5832
+
+== Mean shift caused by arbitrage repair (repaired - matched, annual rate) ==
+ generator  stage  equity   debt    gold  infl_general  infl_education  infl_health  infl_housing
+bootstrap      1  0.0027 0.0415 -0.0275           0.0             0.0          0.0           0.0
+bootstrap      2  0.0012 0.0340 -0.0347           0.0             0.0          0.0           0.0
+bootstrap      3  0.0009 0.0340 -0.0346           0.0             0.0          0.0           0.0
+bootstrap      4  0.0004 0.0334 -0.0353           0.0             0.0          0.0           0.0
+bootstrap      5  0.0006 0.0340 -0.0347           0.0             0.0          0.0           0.0
+   regime      1 -0.0019 0.0291 -0.0252           0.0             0.0          0.0           0.0
+   regime      2 -0.0006 0.0374 -0.0373           0.0             0.0          0.0           0.0
+   regime      3 -0.0006 0.0353 -0.0340           0.0             0.0          0.0           0.0
+   regime      4 -0.0005 0.0363 -0.0355           0.0             0.0          0.0           0.0
+   regime      5 -0.0006 0.0363 -0.0354           0.0             0.0          0.0           0.0
+
+lowest gross asset return in any tree node: 0.412
+
+Outputs written to C:\Users\UMANG JAISWAL N\OneDrive\Desktop\Sem-8\Minor-Project\goalwise\results\stage2

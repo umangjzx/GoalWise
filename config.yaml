@@ -1,0 +1,98 @@
+# goalwise configuration. Everything that may change between runs lives here.
+
+fy_end_month: 3            # Indian financial year ends 31 March
+plan_type: regular         # regular | direct  (Direct NAVs only start in Jan 2013)
+sample_start: "1997-03"    # earliest month used from any series (post-liberalisation, market-set rates)
+
+paths:
+  raw: data/raw
+  processed: data/processed
+  results: results
+
+# --- Mutual fund NAV series (MFapi.in scheme codes, verified Dec 2026) ----------------
+funds:
+  equity:
+    regular:    {code: 101525, name: "HDFC Nifty 50 Index Fund - Regular - Growth"}      # NAV from Apr 2006
+    direct:     {code: 119063, name: "HDFC Nifty 50 Index Fund - Direct - Growth"}       # from Jan 2013
+    crosscheck: {code: 100822, name: "UTI Nifty 50 Index Fund - Regular - Growth"}       # from Apr 2006
+  debt:
+    regular:    {code: 101758, name: "ICICI Prudential Short Term Fund - Regular - Growth"}  # from Apr 2006
+    direct:     {code: 120754, name: "ICICI Prudential Short Term Fund - Direct - Growth"}   # from Jan 2013
+  gold:
+    regular:    {code: 107693, name: "Quantum Gold ETF"}                                  # from Feb 2008
+    direct:     {code: 118663, name: "Nippon India Gold Savings Fund - Direct - Growth"} # from Jan 2013
+
+# --- Long-history proxies, used ONLY to extend estimation data before a fund exists ----
+# Each source is one of: yahoo (via yfinance), fred (CSV endpoint or API key in
+# env FRED_API_KEY), csv (local file with columns date,value). A `manual_csv` path, if
+# the file exists, takes priority over downloading.
+proxies:
+  equity:
+    series: {source: yahoo, ticker: "^BSESN"}        # BSE Sensex price index, from Jun 1997
+    dividend_yield: 0.013                            # added to the price return (assumption)
+    crosscheck: {source: yahoo, ticker: "^NSEI"}     # Nifty 50 price index, from Sep 2007
+  gold:
+    usd: {source: yahoo, ticker: "GC=F"}             # COMEX gold futures, USD/oz, from Sep 2000
+    fx:  {source: fred, id: DEXINUS}                 # INR per USD (daily), from 1973
+  debt:
+    # Preferred: monthly 10-year G-sec yield (%) in a local CSV (columns: date,value), e.g. from
+    # RBI DBIE. No free automatic source reaches back before 2011, so this file is manual.
+    # Without it we fall back to a carry-only model on the overnight call-money rate.
+    yield_10y: {source: csv, path: data/raw/proxies/india_10y_yield.csv}
+    short_rate: {source: fred, id: IRSTCI01INM156N}  # India overnight rate (%), monthly, from 1968
+
+# --- Inflation ----------------------------------------------------------------------
+cpi:
+  general_long: {source: fred, id: INDCPIALLMINMEI}   # OECD India CPI, all items, 1957 - Mar 2025
+  mospi_csv: data/raw/cpi/mospi_cpi.csv               # date,general,education,health,housing
+  mospi_files: "data/raw/cpi/cpi_*.xlsx"              # eSankhyiki table downloads (Current + Back series), glob
+  cpi_iw_csv: data/raw/cpi/cpi_iw.csv                 # optional pre-2013 extension, same columns
+  fred_api_key_env: FRED_API_KEY
+
+# --- Stage 2: scenario generation ----------------------------------------------------
+scenarios:
+  inflation_series: [general, education, health, housing]
+  subindex_mode: spread            # spread = keep the long sample, fill pre-2013 sub-index months as general + spread; strict = 2013+ only
+  train_start: null                # earliest month for fitting (null = start of the joint sample)
+  block_months: 12                 # bootstrap block length in months (12 = whole historical years)
+  augment_debt_noise: true         # restore the volatility the carry-only debt proxy lacks (see joint.augment_debt_proxy)
+  target_annual_mean: null         # e.g. {equity: 0.11, gold: 0.08} to impose forward-looking returns instead of history
+  prior_annual_mean: {equity: 0.11, debt: 0.07, gold: 0.07}   # long-run assumption used by the app's "blended" return view (an assumption, not data)
+  blend_weight: 0.5                # share of the assumption in the blend; 0 = history only, 1 = assumption only
+  regime: {n_states: 2, n_init: 8, seed: 0}
+  tree:
+    branching: [5, 4, 3, 3, 3]     # children per node at stages 1..T; use >=3 children (3 assets) so nodes can be arbitrage-free
+    compare_branching: [[5, 4, 3, 2, 2]]   # extra plans checked in the Stage 2 report only
+    moment_matching: true
+    arbitrage_repair: false        # project coarse nodes (fewer children than assets) onto arbitrage-free returns
+    seed: 2026
+  n_sim: 50000                     # annual draws used for the moment checks
+
+lifetable:
+  csv: data/raw/lifetable/life_table_srs_2020_24.csv   # ORGI SRS abridged life table 2020-24 (published May 2026), India total; extracted by scripts/extract_srs_lifetable.py. The 2016-20 table is kept beside it (Stage 4 results were produced with it)
+  max_age: 110
+
+# --- Stage 3: optimisation model -----------------------------------------------------
+model:
+  case: data/inputs/example_household.yaml   # household, goals and model parameters of the example case
+  branching: [5, 3, 3, 3]                    # decision-tree horizon = len(branching) years; later goals get terminal credit
+  seed: 2026
+  time_limit: 240                            # seconds per solve
+  mip_gap: 0.01                              # relative MIP gap for the postponement binaries
+  cvar_sweep: [0.0, 0.01, 0.25]             # CVaR limits tried in the report
+
+# --- Stage 4: baselines and rolling backtest -----------------------------------------
+backtest:
+  case: data/inputs/backtest_household.yaml  # household and goals, in start-year rupees, all due within 10 years
+  starts: [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016]   # financial-year start of each plan (Apr of that year)
+  years: 10                                  # plan length; the decision at year k uses data up to March of start + k
+  n_draws: 10                                # random-goal event draws per start (shared by all strategies)
+  stress_starts: [2007, 2019]                # just before the 2008 crash and the 2020 crash (2019 has only 7 years of data left)
+  sens_draws: 5                              # draws per start in the sensitivity runs
+  branching: [6, 5, 4]                       # tree used at every yearly re-optimisation (shortened near the end); [4,3,3] gave seed-dependent plans
+  time_limit: 30
+  mip_gap: 0.02
+  seed: 2026
+  workers: 14
+  prior_means: {equity: 0.11, debt: 0.07, gold: 0.07}   # forward-looking annual means for the 'prior-mean' variant (assumption)
+

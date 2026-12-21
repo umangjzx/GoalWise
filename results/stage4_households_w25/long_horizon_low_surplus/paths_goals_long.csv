@@ -1,0 +1,271 @@
+goal,type,priority,needed,funded,shortfall_frac,amount_due,shortfall_rupees,paid_year,high_priority,group,strategy,start,draw,K
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2008,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,2523145.2244476513,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2008,0,10
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2008,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,2523145.2244476513,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2008,1,10
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2008,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,2523145.2244476513,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2008,2,10
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2008,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,2523145.2244476513,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2008,3,10
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2008,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,2523145.2244476513,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,723162.9526024741,0.0,7.0,True,long_horizon_low_surplus,Fixed 60/40,2008,4,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2009,0,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2402346.080349727,5.334279863044527e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2009,0,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2009,1,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2402346.080349727,5.334279863044527e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2009,1,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2009,2,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2402346.080349727,5.334279863044527e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2009,2,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2009,3,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2402346.080349727,5.334279863044527e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2009,3,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2009,4,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2402346.080349727,5.334279863044527e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,543243.2623386899,0.0,3.0,True,long_horizon_low_surplus,Fixed 60/40,2009,4,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2640691.016425384,-5.863511934712538e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2010,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,2213604.8244544044,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2010,0,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2640691.016425384,-5.863511934712538e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2010,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,2213604.8244544044,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2010,1,10
+Education,FIXED,3.0,True,1.0,0.0,2640691.016425384,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2010,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,2213604.8244544044,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,613746.2941619846,0.0,6.0,True,long_horizon_low_surplus,Fixed 60/40,2010,2,10
+Education,FIXED,3.0,True,1.0,0.0,2640691.016425384,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2010,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,2213604.8244544044,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2010,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,613746.2941619846,0.0,6.0,True,long_horizon_low_surplus,Fixed 60/40,2010,3,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2640691.016425384,5.863511934712538e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2010,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,2213604.8244544044,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2010,4,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,638216.2440512743,1.4171247376710256e-10,7.0,True,long_horizon_low_surplus,Fixed 60/40,2010,4,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2608834.7150296886,-5.792776736134738e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2011,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,2146369.6034121783,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,481381.78818023985,0.0,2.0,True,long_horizon_low_surplus,Fixed 60/40,2011,0,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2608834.7150296886,5.792776736134738e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2011,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,2146369.6034121783,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2011,1,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,670905.7905810397,1.4897101121148276e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2011,1,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2608834.7150296886,-5.792776736134738e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2011,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,2146369.6034121783,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,481381.78818023985,0.0,2.0,True,long_horizon_low_surplus,Fixed 60/40,2011,2,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2608834.7150296886,5.792776736134738e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2011,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,2146369.6034121783,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2011,3,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,670905.7905810397,1.4897101121148276e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2011,3,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2608834.7150296886,5.792776736134738e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2011,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,2146369.6034121783,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2011,4,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,616297.1797197924,1.3684546378729233e-10,7.0,True,long_horizon_low_surplus,Fixed 60/40,2011,4,10
+Education,FIXED,3.0,True,1.0,0.0,2493825.9689492974,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2012,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,2112842.719450148,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2012,0,10
+Education,FIXED,3.0,True,1.0,0.0,2493825.9689492974,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2012,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,2112842.719450148,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,539784.8326472042,0.0,5.0,True,long_horizon_low_surplus,Fixed 60/40,2012,1,10
+Education,FIXED,3.0,True,1.0,0.0,2493825.9689492974,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2012,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,2112842.719450148,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,443062.8242933623,0.0,1.0,True,long_horizon_low_surplus,Fixed 60/40,2012,2,10
+Education,FIXED,3.0,True,1.0,0.0,2493825.9689492974,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2012,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,2112842.719450148,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2012,3,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999999,1.1102230246251565e-16,492902.1124407568,5.47231274118106e-11,3.0,True,long_horizon_low_surplus,Fixed 60/40,2012,3,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2493825.9689492974,-5.537406020271301e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2012,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,2112842.719450148,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,567238.6778131418,0.0,6.0,True,long_horizon_low_surplus,Fixed 60/40,2012,4,10
+Education,FIXED,3.0,True,1.0,0.0,2310576.923076923,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2013,0,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,2015545.0236966822,2.2377044924767133e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2013,0,10
+Education,FIXED,3.0,True,1.0,0.0,2310576.923076923,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2013,1,10
+Marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2015545.0236966822,-4.4754089849534266e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2013,1,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999999,1.1102230246251565e-16,703145.8531935175,7.806487158851433e-11,10.0,True,long_horizon_low_surplus,Fixed 60/40,2013,1,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2310576.923076923,5.130511400335098e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2013,2,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,2015545.0236966822,2.2377044924767133e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,557483.3174451859,0.0,6.0,True,long_horizon_low_surplus,Fixed 60/40,2013,2,10
+Education,FIXED,3.0,True,1.0,0.0,2310576.923076923,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2013,3,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,2015545.0236966822,2.2377044924767133e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2013,3,10
+Education,FIXED,3.0,True,1.0,0.0,2310576.923076923,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2013,4,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,2015545.0236966822,2.2377044924767133e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2013,4,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2223214.285714285,4.936527377351141e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2014,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2014,0,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2223214.285714285,4.936527377351141e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2014,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2014,1,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2223214.285714285,4.936527377351141e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2014,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2014,2,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2223214.285714285,4.936527377351141e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2014,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2014,3,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2223214.285714285,4.936527377351141e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2014,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2014,4,10
+Education,FIXED,3.0,True,1.0,0.0,2185678.6011656956,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2015,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,1921707.6663464801,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,522022.27934875764,-1.1591223078005922e-10,5.0,True,long_horizon_low_surplus,Fixed 60/40,2015,0,10
+Education,FIXED,3.0,True,1.0,0.0,2185678.6011656956,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2015,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,1921707.6663464801,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2015,1,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,554241.6452442161,1.2306636715125132e-10,6.0,True,long_horizon_low_surplus,Fixed 60/40,2015,1,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2185678.6011656956,4.85318141488932e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2015,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,1921707.6663464801,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2015,2,10
+Education,FIXED,3.0,True,1.0,0.0,2185678.6011656956,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2015,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,1921707.6663464801,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,501113.96743787493,-1.1126965292215794e-10,4.0,True,long_horizon_low_surplus,Fixed 60/40,2015,3,10
+Education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2185678.6011656956,-4.85318141488932e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2015,4,10
+Marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1921707.6663464801,-4.2670481955530807e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,460325.6212510712,0.0,3.0,True,long_horizon_low_surplus,Fixed 60/40,2015,4,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2165484.6335697393,4.80834179932219e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2016,0,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,1895628.0851027654,4.2091398924143716e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,665531.9395892848,0.0,10.0,True,long_horizon_low_surplus,Fixed 60/40,2016,0,10
+Education,FIXED,3.0,True,1.0,0.0,2165484.6335697393,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2016,1,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1895628.0851027654,2.1045699462071858e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,415947.9251423921,-9.235899270762895e-11,1.0,True,long_horizon_low_surplus,Fixed 60/40,2016,1,10
+Education,FIXED,3.0,True,1.0,0.0,2165484.6335697393,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2016,2,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1895628.0851027654,2.1045699462071858e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,600162.7339300243,0.0,7.0,True,long_horizon_low_surplus,Fixed 60/40,2016,2,10
+Education,FIXED,3.0,True,1.0,0.0,2165484.6335697393,0.0,8.0,True,long_horizon_low_surplus,Fixed 60/40,2016,3,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1895628.0851027654,2.1045699462071858e-10,10.0,False,long_horizon_low_surplus,Fixed 60/40,2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,415947.9251423921,-9.235899270762895e-11,1.0,True,long_horizon_low_surplus,Fixed 60/40,2016,3,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2165484.6335697393,4.80834179932219e-10,8.0,True,long_horizon_low_surplus,Fixed 60/40,2016,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,1895628.0851027654,0.0,10.0,False,long_horizon_low_surplus,Fixed 60/40,2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,Fixed 60/40,2016,4,10
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,2523145.2244476513,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,0,10
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,2523145.2244476513,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,1,10
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,2523145.2244476513,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,2,10
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,2523145.2244476513,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,3,10
+Education,FIXED,3.0,True,1.0,0.0,2974406.7085485286,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,4,10
+Marriage,FIXED,2.0,True,0.9268852570740188,0.07311474292598119,2523145.2244476513,184479.11445040713,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,723162.9526024741,-1.605744321070355e-10,7.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2008,4,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,2402346.080349727,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,0,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,2402346.080349727,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,1,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,2402346.080349727,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,2,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,2402346.080349727,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,3,10
+Education,FIXED,3.0,True,1.0,0.0,2903044.6180220586,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,2402346.080349727,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,543243.2623386899,0.0,3.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2009,4,10
+Education,FIXED,3.0,True,1.0,0.0,2640691.016425384,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,2213604.8244544044,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,0,10
+Education,FIXED,3.0,True,1.0,0.0,2640691.016425384,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,2213604.8244544044,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,1,10
+Education,FIXED,3.0,True,1.0,0.0,2640691.016425384,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,2213604.8244544044,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,613746.2941619846,0.0,6.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,2,10
+Education,FIXED,3.0,True,1.0,0.0,2640691.016425384,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,2213604.8244544044,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,613746.2941619846,0.0,6.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,3,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2640691.016425384,5.863511934712538e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,4,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2213604.8244544044,4.915190087061215e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,4,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,638216.2440512743,-1.4171247376710256e-10,7.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2010,4,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2608834.7150296886,5.792776736134738e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,0,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2146369.6034121783,4.765897906127533e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,481381.78818023985,0.0,2.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,0,10
+Education,FIXED,3.0,True,1.0,0.0,2608834.7150296886,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,2146369.6034121783,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,1,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,670905.7905810397,1.4897101121148276e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,1,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2608834.7150296886,5.792776736134738e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,2,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2146369.6034121783,4.765897906127533e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,481381.78818023985,0.0,2.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,2,10
+Education,FIXED,3.0,True,1.0,0.0,2608834.7150296886,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,2146369.6034121783,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,3,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,670905.7905810397,1.4897101121148276e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,3,10
+Education,FIXED,3.0,True,1.0,0.0,2608834.7150296886,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,2146369.6034121783,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,4,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,616297.1797197924,1.3684546378729233e-10,7.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2011,4,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2493825.9689492974,5.537406020271301e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,2112842.719450148,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,0,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2493825.9689492974,5.537406020271301e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,1,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2112842.719450148,4.691453269090368e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,539784.8326472042,0.0,5.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,1,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2493825.9689492974,5.537406020271301e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,2,10
+Marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2112842.719450148,4.691453269090368e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,443062.8242933623,0.0,1.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,2,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2493825.9689492974,5.537406020271301e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,3,10
+Marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2112842.719450148,-4.691453269090368e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,3,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999999,1.1102230246251565e-16,492902.1124407568,5.47231274118106e-11,3.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,3,10
+Education,FIXED,3.0,True,1.0,0.0,2493825.9689492974,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,2112842.719450148,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,567238.6778131418,0.0,6.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2012,4,10
+Education,FIXED,3.0,True,1.0,0.0,2310576.923076923,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,0,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,2015545.0236966822,2.2377044924767133e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,0,10
+Education,FIXED,3.0,True,1.0,0.0,2310576.923076923,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,1,10
+Marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2015545.0236966822,-4.4754089849534266e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,703145.8531935175,0.0,10.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,1,10
+Education,FIXED,3.0,True,1.0,0.0,2310576.923076923,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,2015545.0236966822,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,557483.3174451859,0.0,6.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,2,10
+Education,FIXED,3.0,True,1.0,0.0,2310576.923076923,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,3,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,2015545.0236966822,2.2377044924767133e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,3,10
+Education,FIXED,3.0,True,1.0,0.0,2310576.923076923,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,4,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,2015545.0236966822,2.2377044924767133e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2013,4,10
+Education,FIXED,3.0,True,1.0,0.0,2223214.285714285,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,0,10
+Education,FIXED,3.0,True,1.0,0.0,2223214.285714285,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,1,10
+Education,FIXED,3.0,True,1.0,0.0,2223214.285714285,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,2,10
+Education,FIXED,3.0,True,1.0,0.0,2223214.285714285,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,3,10
+Education,FIXED,3.0,True,1.0,0.0,2223214.285714285,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,1952364.2732049036,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2014,4,10
+Education,FIXED,3.0,True,1.0,0.0,2185678.6011656956,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,1921707.6663464801,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,522022.27934875764,0.0,5.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,0,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2185678.6011656956,4.85318141488932e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,1,10
+Marriage,FIXED,2.0,True,1.0,0.0,1921707.6663464801,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,554241.6452442161,0.0,6.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,1,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2185678.6011656956,4.85318141488932e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,2,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1921707.6663464801,2.1335240977765403e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,2,10
+Education,FIXED,3.0,True,1.0,0.0,2185678.6011656956,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,3,10
+Marriage,FIXED,2.0,True,1.0,0.0,1921707.6663464801,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,501113.96743787493,-1.1126965292215794e-10,4.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,3,10
+Education,FIXED,3.0,True,1.0,0.0,2185678.6011656956,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,4,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1921707.6663464801,2.1335240977765403e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,460325.6212510712,0.0,3.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2015,4,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2165484.6335697393,4.80834179932219e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,0,10
+Marriage,FIXED,2.0,True,1.0,0.0,1895628.0851027654,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,665531.9395892848,0.0,10.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,0,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2165484.6335697393,4.80834179932219e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,1,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1895628.0851027654,2.1045699462071858e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,415947.9251423921,-9.235899270762895e-11,1.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,1,10
+Education,FIXED,3.0,True,1.0,0.0,2165484.6335697393,0.0,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,2,10
+Marriage,FIXED,2.0,True,1.0,0.0,1895628.0851027654,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,600162.7339300243,0.0,7.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,2,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2165484.6335697393,4.80834179932219e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,3,10
+Marriage,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1895628.0851027654,2.1045699462071858e-10,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,415947.9251423921,-9.235899270762895e-11,1.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,3,10
+Education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2165484.6335697393,4.80834179932219e-10,8.0,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,4,10
+Marriage,FIXED,2.0,True,1.0,0.0,1895628.0851027654,0.0,10.0,False,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,long_horizon_low_surplus,"SP: long-run, wealth 0.25",2016,4,10

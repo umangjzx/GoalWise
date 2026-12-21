@@ -1,0 +1,361 @@
+goal,type,priority,needed,funded,shortfall_frac,amount_due,shortfall_rupees,paid_year,high_priority,group,strategy,start,draw,K
+Wedding,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,1080291.9318042176,2.3987299520116637e-10,3.0,True,young_saver,Fixed 60/40,2008,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0000000000000002,-2.220446049250313e-16,2748430.650793213,-6.102741980192257e-10,6.0,False,young_saver,Fixed 60/40,2008,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,Fixed 60/40,2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2008,0,10
+Wedding,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,1080291.9318042176,2.3987299520116637e-10,3.0,True,young_saver,Fixed 60/40,2008,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0000000000000002,-2.220446049250313e-16,2748430.650793213,-6.102741980192257e-10,6.0,False,young_saver,Fixed 60/40,2008,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,Fixed 60/40,2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2008,1,10
+Wedding,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,1080291.9318042176,2.3987299520116637e-10,3.0,True,young_saver,Fixed 60/40,2008,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0000000000000002,-2.220446049250313e-16,2748430.650793213,-6.102741980192257e-10,6.0,False,young_saver,Fixed 60/40,2008,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,Fixed 60/40,2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2008,2,10
+Wedding,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,1080291.9318042176,2.3987299520116637e-10,3.0,True,young_saver,Fixed 60/40,2008,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0000000000000002,-2.220446049250313e-16,2748430.650793213,-6.102741980192257e-10,6.0,False,young_saver,Fixed 60/40,2008,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,Fixed 60/40,2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2008,3,10
+Wedding,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,1080291.9318042176,2.3987299520116637e-10,3.0,True,young_saver,Fixed 60/40,2008,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0000000000000002,-2.220446049250313e-16,2748430.650793213,-6.102741980192257e-10,6.0,False,young_saver,Fixed 60/40,2008,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,Fixed 60/40,2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,542372.2144518556,0.0,7.0,True,young_saver,Fixed 60/40,2008,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,Fixed 60/40,2009,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,Fixed 60/40,2009,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,Fixed 60/40,2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2009,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,Fixed 60/40,2009,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,Fixed 60/40,2009,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,Fixed 60/40,2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2009,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,Fixed 60/40,2009,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,Fixed 60/40,2009,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,Fixed 60/40,2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2009,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,Fixed 60/40,2009,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,Fixed 60/40,2009,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,Fixed 60/40,2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2009,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,Fixed 60/40,2009,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,Fixed 60/40,2009,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,Fixed 60/40,2009,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2009,4,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1047713.3646475537,-2.3263910012784131e-10,3.0,True,young_saver,Fixed 60/40,2010,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,Fixed 60/40,2010,0,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,Fixed 60/40,2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2010,0,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1047713.3646475537,-2.3263910012784131e-10,3.0,True,young_saver,Fixed 60/40,2010,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,Fixed 60/40,2010,1,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,Fixed 60/40,2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2010,1,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1047713.3646475537,-2.3263910012784131e-10,3.0,True,young_saver,Fixed 60/40,2010,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,Fixed 60/40,2010,2,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,Fixed 60/40,2010,2,10
+Medical emergency,RANDOM,2.5,True,0.43661274115883547,0.5633872588411646,460309.7206214884,259332.63171888265,6.0,True,young_saver,Fixed 60/40,2010,2,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1047713.3646475537,-2.3263910012784131e-10,3.0,True,young_saver,Fixed 60/40,2010,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,Fixed 60/40,2010,3,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,Fixed 60/40,2010,3,10
+Medical emergency,RANDOM,2.5,True,0.43661274115883547,0.5633872588411646,460309.7206214884,259332.63171888265,6.0,True,young_saver,Fixed 60/40,2010,3,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1047713.3646475537,-2.3263910012784131e-10,3.0,True,young_saver,Fixed 60/40,2010,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,Fixed 60/40,2010,4,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,Fixed 60/40,2010,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,478662.1830384557,0.0,7.0,True,young_saver,Fixed 60/40,2010,4,10
+Wedding,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1042157.3499560832,1.1570270852035805e-10,3.0,True,young_saver,Fixed 60/40,2011,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,Fixed 60/40,2011,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,Fixed 60/40,2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,361036.34113517986,0.0,2.0,True,young_saver,Fixed 60/40,2011,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,True,young_saver,Fixed 60/40,2011,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,Fixed 60/40,2011,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,Fixed 60/40,2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,503179.34293577983,0.0,8.0,True,young_saver,Fixed 60/40,2011,1,10
+Wedding,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1042157.3499560832,1.1570270852035805e-10,3.0,True,young_saver,Fixed 60/40,2011,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,Fixed 60/40,2011,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,Fixed 60/40,2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,361036.34113517986,0.0,2.0,True,young_saver,Fixed 60/40,2011,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,True,young_saver,Fixed 60/40,2011,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,Fixed 60/40,2011,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,Fixed 60/40,2011,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,503179.34293577983,0.0,8.0,True,young_saver,Fixed 60/40,2011,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,True,young_saver,Fixed 60/40,2011,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,Fixed 60/40,2011,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,Fixed 60/40,2011,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,462222.88478984433,0.0,7.0,True,young_saver,Fixed 60/40,2011,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,True,young_saver,Fixed 60/40,2012,0,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2349909.8997631012,5.217848153023177e-10,6.0,False,young_saver,Fixed 60/40,2012,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,Fixed 60/40,2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2012,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,True,young_saver,Fixed 60/40,2012,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2349909.8997631012,0.0,6.0,False,young_saver,Fixed 60/40,2012,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,Fixed 60/40,2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,404838.62448540307,0.0,5.0,True,young_saver,Fixed 60/40,2012,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,True,young_saver,Fixed 60/40,2012,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2349909.8997631012,0.0,6.0,False,young_saver,Fixed 60/40,2012,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,Fixed 60/40,2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,332297.1182200217,0.0,1.0,True,young_saver,Fixed 60/40,2012,2,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1009595.2887215572,-2.241751870183511e-10,3.0,True,young_saver,Fixed 60/40,2012,3,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2349909.8997631012,5.217848153023177e-10,6.0,False,young_saver,Fixed 60/40,2012,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,Fixed 60/40,2012,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,369676.5843305676,0.0,3.0,True,young_saver,Fixed 60/40,2012,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,True,young_saver,Fixed 60/40,2012,4,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2349909.8997631012,5.217848153023177e-10,6.0,False,young_saver,Fixed 60/40,2012,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,Fixed 60/40,2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,425429.0083598564,0.0,6.0,True,young_saver,Fixed 60/40,2012,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,Fixed 60/40,2013,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2227433.0733771017,0.0,6.0,False,young_saver,Fixed 60/40,2013,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,Fixed 60/40,2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2013,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,Fixed 60/40,2013,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2227433.0733771017,0.0,6.0,False,young_saver,Fixed 60/40,2013,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,Fixed 60/40,2013,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2013,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,Fixed 60/40,2013,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2227433.0733771017,0.0,6.0,False,young_saver,Fixed 60/40,2013,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,Fixed 60/40,2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,418112.48808388936,-9.283962223080907e-11,6.0,True,young_saver,Fixed 60/40,2013,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,Fixed 60/40,2013,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2227433.0733771017,0.0,6.0,False,young_saver,Fixed 60/40,2013,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,Fixed 60/40,2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2013,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,Fixed 60/40,2013,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2227433.0733771017,0.0,6.0,False,young_saver,Fixed 60/40,2013,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,Fixed 60/40,2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2013,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,Fixed 60/40,2014,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,Fixed 60/40,2014,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,Fixed 60/40,2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2014,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,Fixed 60/40,2014,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,Fixed 60/40,2014,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,Fixed 60/40,2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2014,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,Fixed 60/40,2014,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,Fixed 60/40,2014,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,Fixed 60/40,2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2014,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,Fixed 60/40,2014,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,Fixed 60/40,2014,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,Fixed 60/40,2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2014,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,Fixed 60/40,2014,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,Fixed 60/40,2014,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,Fixed 60/40,2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2014,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,908485.8569051581,0.0,3.0,True,young_saver,Fixed 60/40,2015,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0000000000000002,-2.220446049250313e-16,2022344.013490726,-4.4905057749805044e-10,6.0,False,young_saver,Fixed 60/40,2015,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,Fixed 60/40,2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,391516.70951156825,0.0,5.0,True,young_saver,Fixed 60/40,2015,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,908485.8569051581,0.0,3.0,True,young_saver,Fixed 60/40,2015,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2022344.013490726,0.0,6.0,False,young_saver,Fixed 60/40,2015,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,Fixed 60/40,2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,415681.233933162,-9.229977536343847e-11,6.0,True,young_saver,Fixed 60/40,2015,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,908485.8569051581,0.0,3.0,True,young_saver,Fixed 60/40,2015,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2022344.013490726,0.0,6.0,False,young_saver,Fixed 60/40,2015,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,Fixed 60/40,2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2015,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,908485.8569051581,0.0,3.0,True,young_saver,Fixed 60/40,2015,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0000000000000002,-2.220446049250313e-16,2022344.013490726,-4.4905057749805044e-10,6.0,False,young_saver,Fixed 60/40,2015,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,Fixed 60/40,2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,375835.4755784062,0.0,4.0,True,young_saver,Fixed 60/40,2015,3,10
+Wedding,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,908485.8569051581,1.0086219158824218e-10,3.0,True,young_saver,Fixed 60/40,2015,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0000000000000002,-2.220446049250313e-16,2022344.013490726,-4.4905057749805044e-10,6.0,False,young_saver,Fixed 60/40,2015,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,Fixed 60/40,2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,345244.2159383034,0.0,3.0,True,young_saver,Fixed 60/40,2015,4,10
+Wedding,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,True,young_saver,Fixed 60/40,2016,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,Fixed 60/40,2016,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,Fixed 60/40,2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,499148.95469196356,0.0,10.0,True,young_saver,Fixed 60/40,2016,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,891428.5714285712,0.0,3.0,True,young_saver,Fixed 60/40,2016,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,Fixed 60/40,2016,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,Fixed 60/40,2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,311960.9438567941,0.0,1.0,True,young_saver,Fixed 60/40,2016,1,10
+Wedding,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,True,young_saver,Fixed 60/40,2016,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,Fixed 60/40,2016,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,Fixed 60/40,2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,450122.05044751824,0.0,7.0,True,young_saver,Fixed 60/40,2016,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,891428.5714285712,0.0,3.0,True,young_saver,Fixed 60/40,2016,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,Fixed 60/40,2016,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,Fixed 60/40,2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,311960.9438567941,0.0,1.0,True,young_saver,Fixed 60/40,2016,3,10
+Wedding,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,891428.5714285712,9.896845248087108e-11,3.0,True,young_saver,Fixed 60/40,2016,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,Fixed 60/40,2016,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,Fixed 60/40,2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,Fixed 60/40,2016,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,True,young_saver,SP: blended returns (50%),2008,0,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2748430.650793213,6.102741980192257e-10,6.0,False,young_saver,SP: blended returns (50%),2008,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,SP: blended returns (50%),2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2008,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,True,young_saver,SP: blended returns (50%),2008,1,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2748430.650793213,6.102741980192257e-10,6.0,False,young_saver,SP: blended returns (50%),2008,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,SP: blended returns (50%),2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2008,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,True,young_saver,SP: blended returns (50%),2008,2,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2748430.650793213,6.102741980192257e-10,6.0,False,young_saver,SP: blended returns (50%),2008,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,SP: blended returns (50%),2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2008,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,True,young_saver,SP: blended returns (50%),2008,3,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2748430.650793213,6.102741980192257e-10,6.0,False,young_saver,SP: blended returns (50%),2008,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,SP: blended returns (50%),2008,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2008,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,1080291.9318042176,0.0,3.0,True,young_saver,SP: blended returns (50%),2008,4,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2748430.650793213,6.102741980192257e-10,6.0,False,young_saver,SP: blended returns (50%),2008,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,880291.9699672334,0.0,4.0,False,young_saver,SP: blended returns (50%),2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,542372.2144518556,0.0,7.0,True,young_saver,SP: blended returns (50%),2008,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,SP: blended returns (50%),2009,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,SP: blended returns (50%),2009,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,SP: blended returns (50%),2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2009,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,SP: blended returns (50%),2009,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,SP: blended returns (50%),2009,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,SP: blended returns (50%),2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2009,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,SP: blended returns (50%),2009,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,SP: blended returns (50%),2009,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,SP: blended returns (50%),2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2009,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,SP: blended returns (50%),2009,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,SP: blended returns (50%),2009,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,SP: blended returns (50%),2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2009,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,young_saver,SP: blended returns (50%),2009,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2665519.7994666537,0.0,6.0,False,young_saver,SP: blended returns (50%),2009,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,902590.8528379495,0.0,4.0,False,young_saver,SP: blended returns (50%),2009,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2009,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,True,young_saver,SP: blended returns (50%),2010,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,SP: blended returns (50%),2010,0,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,SP: blended returns (50%),2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2010,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,True,young_saver,SP: blended returns (50%),2010,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,SP: blended returns (50%),2010,1,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,SP: blended returns (50%),2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2010,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,True,young_saver,SP: blended returns (50%),2010,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,SP: blended returns (50%),2010,2,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,SP: blended returns (50%),2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,460309.7206214884,-1.0220929005854993e-10,6.0,True,young_saver,SP: blended returns (50%),2010,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,True,young_saver,SP: blended returns (50%),2010,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,SP: blended returns (50%),2010,3,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,SP: blended returns (50%),2010,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,460309.7206214884,-1.0220929005854993e-10,6.0,True,young_saver,SP: blended returns (50%),2010,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,1047713.3646475537,0.0,3.0,True,young_saver,SP: blended returns (50%),2010,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2443838.3823047713,0.0,6.0,False,young_saver,SP: blended returns (50%),2010,4,10
+Car,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,850584.3571759524,-1.8886766754454607e-10,4.0,False,young_saver,SP: blended returns (50%),2010,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,478662.1830384557,0.0,7.0,True,young_saver,SP: blended returns (50%),2010,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,True,young_saver,SP: blended returns (50%),2011,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,SP: blended returns (50%),2011,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,SP: blended returns (50%),2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,361036.34113517986,0.0,2.0,True,young_saver,SP: blended returns (50%),2011,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,True,young_saver,SP: blended returns (50%),2011,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,SP: blended returns (50%),2011,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,SP: blended returns (50%),2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,503179.34293577983,0.0,8.0,True,young_saver,SP: blended returns (50%),2011,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,True,young_saver,SP: blended returns (50%),2011,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,SP: blended returns (50%),2011,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,SP: blended returns (50%),2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,361036.34113517986,0.0,2.0,True,young_saver,SP: blended returns (50%),2011,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,True,young_saver,SP: blended returns (50%),2011,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,SP: blended returns (50%),2011,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,SP: blended returns (50%),2011,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,503179.34293577983,0.0,8.0,True,young_saver,SP: blended returns (50%),2011,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,1042157.3499560832,0.0,3.0,True,young_saver,SP: blended returns (50%),2011,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2357164.557909467,0.0,6.0,False,young_saver,SP: blended returns (50%),2011,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,822683.7574303057,0.0,4.0,False,young_saver,SP: blended returns (50%),2011,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,462222.88478984433,0.0,7.0,True,young_saver,SP: blended returns (50%),2011,4,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1009595.2887215572,-2.241751870183511e-10,3.0,True,young_saver,SP: blended returns (50%),2012,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2349909.8997631012,0.0,6.0,False,young_saver,SP: blended returns (50%),2012,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,SP: blended returns (50%),2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2012,0,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1009595.2887215572,-2.241751870183511e-10,3.0,True,young_saver,SP: blended returns (50%),2012,1,10
+Home down payment,FLEXIBLE,2.5,True,0.9527678670529031,0.04723213294709694,2349909.8997631012,110991.25679931004,6.0,False,young_saver,SP: blended returns (50%),2012,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,SP: blended returns (50%),2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,404838.62448540307,0.0,5.0,True,young_saver,SP: blended returns (50%),2012,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,1009595.2887215572,0.0,3.0,True,young_saver,SP: blended returns (50%),2012,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2467231.971037257,0.0,7.0,False,young_saver,SP: blended returns (50%),2012,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,SP: blended returns (50%),2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,332297.1182200217,0.0,1.0,True,young_saver,SP: blended returns (50%),2012,2,10
+Wedding,FIXED,2.0,True,0.9999999999999999,1.1102230246251565e-16,1009595.2887215572,1.1208759350917555e-10,3.0,True,young_saver,SP: blended returns (50%),2012,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2467231.971037257,0.0,7.0,False,young_saver,SP: blended returns (50%),2012,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,SP: blended returns (50%),2012,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,369676.5843305676,0.0,3.0,True,young_saver,SP: blended returns (50%),2012,3,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,1009595.2887215572,-2.241751870183511e-10,3.0,True,young_saver,SP: blended returns (50%),2012,4,10
+Home down payment,FLEXIBLE,2.5,True,0.9405818393536133,0.05941816064638672,2349909.8997631012,139627.32392865847,6.0,False,young_saver,SP: blended returns (50%),2012,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,793733.4008667817,0.0,4.0,False,young_saver,SP: blended returns (50%),2012,4,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999993,6.661338147750939e-16,425429.0083598564,2.8339264825473644e-10,6.0,True,young_saver,SP: blended returns (50%),2012,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,SP: blended returns (50%),2013,0,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2227433.0733771017,4.945894967749668e-10,6.0,False,young_saver,SP: blended returns (50%),2013,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,SP: blended returns (50%),2013,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2013,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,SP: blended returns (50%),2013,1,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2227433.0733771017,4.945894967749668e-10,6.0,False,young_saver,SP: blended returns (50%),2013,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,SP: blended returns (50%),2013,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2013,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,SP: blended returns (50%),2013,2,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2227433.0733771017,4.945894967749668e-10,6.0,False,young_saver,SP: blended returns (50%),2013,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,SP: blended returns (50%),2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,418112.48808388936,-9.283962223080907e-11,6.0,True,young_saver,SP: blended returns (50%),2013,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,SP: blended returns (50%),2013,3,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2227433.0733771017,4.945894967749668e-10,6.0,False,young_saver,SP: blended returns (50%),2013,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,SP: blended returns (50%),2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2013,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,955450.2369668247,0.0,3.0,True,young_saver,SP: blended returns (50%),2013,4,10
+Home down payment,FLEXIBLE,2.5,True,0.9999999999999998,2.220446049250313e-16,2227433.0733771017,4.945894967749668e-10,6.0,False,young_saver,SP: blended returns (50%),2013,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,744454.9763033177,0.0,4.0,False,young_saver,SP: blended returns (50%),2013,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2013,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,SP: blended returns (50%),2014,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,SP: blended returns (50%),2014,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,SP: blended returns (50%),2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2014,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,SP: blended returns (50%),2014,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,SP: blended returns (50%),2014,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,SP: blended returns (50%),2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2014,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,SP: blended returns (50%),2014,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,SP: blended returns (50%),2014,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,SP: blended returns (50%),2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2014,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,SP: blended returns (50%),2014,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,SP: blended returns (50%),2014,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,SP: blended returns (50%),2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2014,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,916987.7408056041,0.0,3.0,True,young_saver,SP: blended returns (50%),2014,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2047261.4840989392,0.0,6.0,False,young_saver,SP: blended returns (50%),2014,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,717162.8721541155,0.0,4.0,False,young_saver,SP: blended returns (50%),2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2014,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,908485.8569051581,0.0,3.0,True,young_saver,SP: blended returns (50%),2015,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2022344.013490726,0.0,6.0,False,young_saver,SP: blended returns (50%),2015,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,SP: blended returns (50%),2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,391516.70951156825,0.0,5.0,True,young_saver,SP: blended returns (50%),2015,0,10
+Wedding,FIXED,2.0,True,1.0,0.0,908485.8569051581,0.0,3.0,True,young_saver,SP: blended returns (50%),2015,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2022344.013490726,0.0,6.0,False,young_saver,SP: blended returns (50%),2015,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,SP: blended returns (50%),2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,415681.233933162,0.0,6.0,True,young_saver,SP: blended returns (50%),2015,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,908485.8569051581,0.0,3.0,True,young_saver,SP: blended returns (50%),2015,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2022344.013490726,0.0,6.0,False,young_saver,SP: blended returns (50%),2015,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,SP: blended returns (50%),2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2015,2,10
+Wedding,FIXED,2.0,True,1.0,0.0,908485.8569051581,0.0,3.0,True,young_saver,SP: blended returns (50%),2015,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2022344.013490726,0.0,6.0,False,young_saver,SP: blended returns (50%),2015,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,SP: blended returns (50%),2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,375835.4755784062,0.0,4.0,True,young_saver,SP: blended returns (50%),2015,3,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,908485.8569051581,-2.0172438317648437e-10,3.0,True,young_saver,SP: blended returns (50%),2015,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,2022344.013490726,0.0,6.0,False,young_saver,SP: blended returns (50%),2015,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,700831.9467554077,0.0,4.0,False,young_saver,SP: blended returns (50%),2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,345244.2159383034,0.0,3.0,True,young_saver,SP: blended returns (50%),2015,4,10
+Wedding,FIXED,2.0,True,1.0,0.0,891428.5714285712,0.0,3.0,True,young_saver,SP: blended returns (50%),2016,0,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,SP: blended returns (50%),2016,0,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,SP: blended returns (50%),2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,499148.95469196356,0.0,10.0,True,young_saver,SP: blended returns (50%),2016,0,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,891428.5714285712,-1.9793690496174215e-10,3.0,True,young_saver,SP: blended returns (50%),2016,1,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,SP: blended returns (50%),2016,1,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,SP: blended returns (50%),2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,311960.9438567941,0.0,1.0,True,young_saver,SP: blended returns (50%),2016,1,10
+Wedding,FIXED,2.0,True,1.0,0.0,891428.5714285712,0.0,3.0,True,young_saver,SP: blended returns (50%),2016,2,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,SP: blended returns (50%),2016,2,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,SP: blended returns (50%),2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,450122.05044751824,0.0,7.0,True,young_saver,SP: blended returns (50%),2016,2,10
+Wedding,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,891428.5714285712,-1.9793690496174215e-10,3.0,True,young_saver,SP: blended returns (50%),2016,3,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,SP: blended returns (50%),2016,3,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,SP: blended returns (50%),2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,311960.9438567941,0.0,1.0,True,young_saver,SP: blended returns (50%),2016,3,10
+Wedding,FIXED,2.0,True,1.0,0.0,891428.5714285712,0.0,3.0,True,young_saver,SP: blended returns (50%),2016,4,10
+Home down payment,FLEXIBLE,2.5,True,1.0,0.0,1985188.150520416,0.0,6.0,False,young_saver,SP: blended returns (50%),2016,4,10
+Car,FLEXIBLE,1.0,True,1.0,0.0,707619.0476190473,0.0,4.0,False,young_saver,SP: blended returns (50%),2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,young_saver,SP: blended returns (50%),2016,4,10

@@ -1,0 +1,20 @@
+# Household for the Stage 4 backtests. Rupees are start-year rupees: every plan starts with the same real household.
+household:
+  age: 50
+  surplus: 900000
+  step_up: 0.07
+  initial_wealth: {equity: 600000, debt: 400000, gold: 0}
+  initial_basis:  {equity: 600000, debt: 400000, gold: 0}
+
+model:
+  alpha: 0.90
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+
+goals:
+  - {name: "Child education", type: FIXED, year: 3, target: 2000000, inflation: education, priority: 3.0, high_priority: true}
+  - {name: "Home down payment", type: FLEXIBLE, year: 4, max_postpone: 1, postpone_penalty: 0.10, target: 2500000, inflation: housing, priority: 2.0}
+  - {name: "Medical emergency", type: RANDOM, annual_prob: 0.05, target: 500000, inflation: health, priority: 2.5, high_priority: true}
+  - {name: "Child marriage", type: FIXED, year: 7, target: 1500000, inflation: general, priority: 1.5}
+  - {name: "Retirement corpus", type: RETIREMENT, year: 10, target: 300000, inflation: general, priority: 3.0, retire_age: 60}

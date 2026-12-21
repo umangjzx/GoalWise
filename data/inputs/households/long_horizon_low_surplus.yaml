@@ -1,0 +1,18 @@
+# Age 38, small surplus, goals 8 and 10 years away; the portfolio must do most of the work.
+household:
+  age: 38
+  surplus: 150000
+  step_up: 0.05
+  initial_wealth: {equity: 1500000, debt: 300000, gold: 200000}
+  initial_basis:  {equity: 1500000, debt: 300000, gold: 200000}
+
+model:
+  alpha: 0.90
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+
+goals:
+  - {name: "Education", type: FIXED, year: 8, target: 1500000, inflation: education, priority: 3.0, high_priority: true}
+  - {name: "Marriage", type: FIXED, year: 10, target: 1200000, inflation: general, priority: 2.0}
+  - {name: "Medical emergency", type: RANDOM, annual_prob: 0.05, target: 400000, inflation: health, priority: 2.5, high_priority: true}

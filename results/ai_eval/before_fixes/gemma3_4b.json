@@ -1,0 +1,387 @@
+{
+ "intake": {
+  "cases": [
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "baseline",
+    "seconds": 41.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "young, wedding",
+    "seconds": 18.2,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 8,
+    "expected": 8,
+    "invented": 0,
+    "problems": [],
+    "case": "two kids, growth",
+    "seconds": 25.0,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "crore, one goal",
+    "seconds": 20.1,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 1,
+    "expected": 1,
+    "invented": 0,
+    "problems": [],
+    "case": "says nothing",
+    "seconds": 21.1,
+    "valid": false,
+    "flagged": 8,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 4,
+    "invented": 0,
+    "problems": [
+     "goal ('home', 1500000, 4) not found"
+    ],
+    "case": "calendar year",
+    "seconds": 18.7,
+    "valid": false,
+    "flagged": 2,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "number words",
+    "seconds": 18.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "medical reserve",
+    "seconds": 23.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 2,
+    "expected": 4,
+    "invented": 1,
+    "problems": [
+     "wealth: got 40000, wanted 0",
+     "goal ('car', 1000000, 3) not found",
+     "extra goal ('other', 1000000, 3)"
+    ],
+    "case": "loan distractor",
+    "seconds": 19.2,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "yearly, gold",
+    "seconds": 20.2,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "hinglish",
+    "seconds": 19.6,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "salary distractors",
+    "seconds": 22.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 5,
+    "invented": 0,
+    "problems": [
+     "surplus: got 600000, wanted 240000",
+     "wealth: got 20000, wanted 0"
+    ],
+    "case": "short",
+    "seconds": 15.1,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "near retirement",
+    "seconds": 19.6,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   }
+  ],
+  "accuracy": 0.928,
+  "invented": 1,
+  "failures": 0,
+  "seconds_median": 20.1
+ },
+ "fresh": {
+  "cases": [
+   {
+    "right": 4,
+    "expected": 5,
+    "invented": 1,
+    "problems": [
+     "goal ('education', 4500000, 6) not found",
+     "extra goal ('other', 4500000, 6)"
+    ],
+    "case": "fresh: abroad master's",
+    "seconds": 19.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: car and wedding",
+    "seconds": 21.7,
+    "valid": true,
+    "flagged": 2,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: couple, medical",
+    "seconds": 19.7,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 6,
+    "invented": 0,
+    "problems": [
+     "goal ('education', 600000, 1) not found"
+    ],
+    "case": "fresh: fees and flat",
+    "seconds": 21.8,
+    "valid": true,
+    "flagged": 2,
+    "error": null
+   },
+   {
+    "right": 2,
+    "expected": 3,
+    "invented": 1,
+    "problems": [
+     "goal ('marriage', 2000000, 5) not found",
+     "extra goal ('other', 2000000, 5)"
+    ],
+    "case": "fresh: unsure surplus",
+    "seconds": 18.8,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: words and home",
+    "seconds": 19.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   }
+  ],
+  "accuracy": 0.9,
+  "invented": 2,
+  "failures": 0,
+  "seconds_median": 19.9
+ },
+ "heldout": {
+  "cases": [
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: stocks and gold",
+    "seconds": 19.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 5,
+    "invented": 0,
+    "problems": [
+     "wealth: got 200000, wanted 0",
+     "goal ('other', 600000, 1) not found"
+    ],
+    "case": "held: trip and flat",
+    "seconds": 22.4,
+    "valid": true,
+    "flagged": 2,
+    "error": null
+   },
+   {
+    "right": 7,
+    "expected": 7,
+    "invented": 0,
+    "problems": [],
+    "case": "held: growth and pension",
+    "seconds": 20.7,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: fd saver",
+    "seconds": 19.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: spouse age",
+    "seconds": 19.8,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 2,
+    "expected": 2,
+    "invented": 0,
+    "problems": [],
+    "case": "held: vague",
+    "seconds": 14.0,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   }
+  ],
+  "accuracy": 0.931,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 19.8
+ },
+ "explain": {
+  "rows": [
+   {
+    "plan": 0,
+    "language": "en",
+    "passed": true,
+    "note": null,
+    "seconds": 19.9
+   },
+   {
+    "plan": 0,
+    "language": "hi",
+    "passed": true,
+    "note": null,
+    "seconds": 26.1
+   },
+   {
+    "plan": 1,
+    "language": "en",
+    "passed": true,
+    "note": null,
+    "seconds": 17.8
+   },
+   {
+    "plan": 1,
+    "language": "hi",
+    "passed": true,
+    "note": null,
+    "seconds": 23.4
+   },
+   {
+    "plan": 2,
+    "language": "en",
+    "passed": true,
+    "note": null,
+    "seconds": 15.9
+   },
+   {
+    "plan": 2,
+    "language": "hi",
+    "passed": true,
+    "note": null,
+    "seconds": 20.8
+   }
+  ],
+  "english_pass": 3,
+  "hindi_pass": 3,
+  "plans": 3,
+  "english_seconds": 17.9,
+  "hindi_texts": [
+   "यहाँ वित्तीय योजना के परिणाम दिए गए हैं। योजना में 5 लक्ष्यों पर विचार किया गया है, जो 36 अनुकरण भविष्य में देखे गए हैं। 1 भविष्य में, शिक्षा लक्ष्य 1 पूरी तरह से वित्तपोषित है, जो कि 90% भविष्य में से अधिक है। शिक्षा लक्ष्य 2 में, 54% भविष्य में पूरी तरह से वित्तपोषित है, जो 90% से कम है। एक संभावित घटना, चिकित्सा आपातकाल, 100% भविष्य में पूरी तरह से कवर किया गया है। प्रारंभिक सेवानिवृत्ति का लक्ष्य 0% भविष्य में पूरी तरह से वित्तपोषित है, जो 90% से कम है। घर नवीनीकरण लक्ष्य 74% भविष्य में पूरी तरह से वित्तपोषित है, जो 90% से कम है। इस वर्ष, योजना में ₹6 लाख का निवेश किया गया है, जिसमें 58% इक्विटी, 0% ऋण और 42% सोना शामिल है।\n\nThese figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice.",
+   "यह वित्तीय योजना चार लक्ष्यों पर आधारित है, जो 36 अनुकरण भविष्य में बाजारों और मुद्रास्फीति को दर्शाती है। इनमें से 3 लक्ष्य कम से कम 90% भविष्य में पूरी तरह से वित्तपोषित हैं। वृद्धावस्था (प्राथमिकता 3) का लक्ष्य 53% भविष्य में पूरी तरह से वित्तपोषित है, जो 90% रेखा से नीचे है। चिकित्सा आपातकाल (प्राथमिकता 3) का लक्ष्य 100% भविष्य में पूरी तरह से कवर किया गया है। बाल विवाह (प्राथमिकता 2) का लक्ष्य 100% भविष्य में पूरी तरह से वित्तपोषित है। घर का उन्नयन (प्राथमिकता 1) का लक्ष्य भी 100% भविष्य में पूरी तरह से वित्तपोषित है। इस वर्ष योजना में ₹8 लाख का निवेश किया गया है, जिसमें इक्विटी में 29%, ऋण में 22% और सोने में 50% शामिल हैं।\n\nThese figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice.",
+   "यहां आपके वित्तीय योजना के परिणाम दिए गए हैं। योजना में 4 लक्ष्य हैं, जो 36 अनुकरण भविष्य में देखे गए हैं। इनमें से 4 लक्ष्य कम से कम 90% भविष्य में पूरी तरह से वित्तपोषित हैं। आपका घर खरीदने का डाउन पेमेंट 100% भविष्य में पूरी तरह से वित्तपोषित है और यह योजना के अनुसार चल रहा है। एक संभावित चिकित्सा आपात स्थिति 100% भविष्य में पूरी तरह से कवर की गई है। आपका विवाह 98% भविष्य में पूरी तरह से वित्तपोषित है, जबकि शेष 2% भविष्य में यह कम पड़ जाता है। आपकी कार 100% भविष्य में पूरी तरह से वित्तपोषित है। इस वर्ष, योजना में ₹4 लाख का निवेश किया गया है, जिसमें 0% इक्विटी, 99% ऋण और 1% सोना शामिल है।\n\nThese figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice."
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+household,strategy,goal,type,priority,success_rate,mean_funded
+near_retiree,Fixed 60/40,Retirement,RETIREMENT,3.0,0.3111111111111111,0.8685519747955311
+near_retiree,Fixed 60/40,Child marriage,FIXED,2.0,1.0,1.0
+near_retiree,Fixed 60/40,Medical emergency,RANDOM,3.0,1.0,1.0
+near_retiree,Fixed 60/40,Home upgrade,FLEXIBLE,1.0,1.0,1.0
+near_retiree,"SP: long-run, wealth 5",Retirement,RETIREMENT,3.0,0.4,0.9343351196100792
+near_retiree,"SP: long-run, wealth 5",Child marriage,FIXED,2.0,1.0,1.0
+near_retiree,"SP: long-run, wealth 5",Medical emergency,RANDOM,3.0,1.0,1.0
+near_retiree,"SP: long-run, wealth 5",Home upgrade,FLEXIBLE,1.0,0.6444444444444445,0.7398633458906959
+near_retiree,"SP: long-run, wealth 50",Retirement,RETIREMENT,3.0,0.7333333333333333,0.9718138636008146
+near_retiree,"SP: long-run, wealth 50",Child marriage,FIXED,2.0,0.0,0.75
+near_retiree,"SP: long-run, wealth 50",Medical emergency,RANDOM,3.0,1.0,1.0
+near_retiree,"SP: long-run, wealth 50",Home upgrade,FLEXIBLE,1.0,0.0,0.0
+near_retiree,"SP: long-run, no CVaR limit",Retirement,RETIREMENT,3.0,0.13333333333333333,0.8683941615450915
+near_retiree,"SP: long-run, no CVaR limit",Child marriage,FIXED,2.0,1.0,1.0
+near_retiree,"SP: long-run, no CVaR limit",Medical emergency,RANDOM,3.0,1.0,1.0
+near_retiree,"SP: long-run, no CVaR limit",Home upgrade,FLEXIBLE,1.0,1.0,1.0
+near_retiree,"SP: long-run, wealth 50, no CVaR limit",Retirement,RETIREMENT,3.0,0.8888888888888888,0.9907200407576974
+near_retiree,"SP: long-run, wealth 50, no CVaR limit",Child marriage,FIXED,2.0,0.0,0.0
+near_retiree,"SP: long-run, wealth 50, no CVaR limit",Medical emergency,RANDOM,3.0,1.0,1.0
+near_retiree,"SP: long-run, wealth 50, no CVaR limit",Home upgrade,FLEXIBLE,1.0,0.0,0.0
+comfortable,Fixed 60/40,Education,FIXED,3.0,1.0,1.0
+comfortable,Fixed 60/40,Home,FLEXIBLE,2.0,1.0,1.0
+comfortable,Fixed 60/40,Medical emergency,RANDOM,2.5,1.0,1.0
+comfortable,Fixed 60/40,Retirement,RETIREMENT,3.0,0.9555555555555556,0.9999133594306286
+comfortable,"SP: long-run, wealth 5",Education,FIXED,3.0,1.0,1.0
+comfortable,"SP: long-run, wealth 5",Home,FLEXIBLE,2.0,1.0,1.0
+comfortable,"SP: long-run, wealth 5",Medical emergency,RANDOM,2.5,1.0,1.0
+comfortable,"SP: long-run, wealth 5",Retirement,RETIREMENT,3.0,0.8888888888888888,0.9963099279145348
+comfortable,"SP: long-run, wealth 50",Education,FIXED,3.0,0.0,0.7499999999999999
+comfortable,"SP: long-run, wealth 50",Home,FLEXIBLE,2.0,0.0,0.0
+comfortable,"SP: long-run, wealth 50",Medical emergency,RANDOM,2.5,1.0,1.0
+comfortable,"SP: long-run, wealth 50",Retirement,RETIREMENT,3.0,1.0,1.0
+comfortable,"SP: long-run, no CVaR limit",Education,FIXED,3.0,1.0,1.0
+comfortable,"SP: long-run, no CVaR limit",Home,FLEXIBLE,2.0,1.0,1.0
+comfortable,"SP: long-run, no CVaR limit",Medical emergency,RANDOM,2.5,1.0,1.0
+comfortable,"SP: long-run, no CVaR limit",Retirement,RETIREMENT,3.0,1.0,1.0
+comfortable,"SP: long-run, wealth 50, no CVaR limit",Education,FIXED,3.0,0.0,0.0
+comfortable,"SP: long-run, wealth 50, no CVaR limit",Home,FLEXIBLE,2.0,0.0,0.0
+comfortable,"SP: long-run, wealth 50, no CVaR limit",Medical emergency,RANDOM,2.5,1.0,1.0
+comfortable,"SP: long-run, wealth 50, no CVaR limit",Retirement,RETIREMENT,3.0,1.0,1.0
+mid_career_tight,Fixed 60/40,Education child 1,FIXED,3.0,1.0,1.0
+mid_career_tight,Fixed 60/40,Education child 2,FIXED,3.0,0.6,0.9519509048362949
+mid_career_tight,Fixed 60/40,Medical emergency,RANDOM,2.5,0.7777777777777778,0.8859188670644984
+mid_career_tight,Fixed 60/40,Home renovation,FLEXIBLE,1.5,1.0,1.0
+mid_career_tight,Fixed 60/40,Early retirement,RETIREMENT,2.5,0.0,0.34853817013844596
+mid_career_tight,"SP: long-run, wealth 5",Education child 1,FIXED,3.0,0.8222222222222222,0.9687336024123605
+mid_career_tight,"SP: long-run, wealth 5",Education child 2,FIXED,3.0,0.7111111111111111,0.9529052866840254
+mid_career_tight,"SP: long-run, wealth 5",Medical emergency,RANDOM,2.5,1.0,1.0
+mid_career_tight,"SP: long-run, wealth 5",Home renovation,FLEXIBLE,1.5,0.4222222222222222,0.4386699191334937
+mid_career_tight,"SP: long-run, wealth 5",Early retirement,RETIREMENT,2.5,0.0,0.5144456570774374
+mid_career_tight,"SP: long-run, wealth 50",Education child 1,FIXED,3.0,0.0,0.75
+mid_career_tight,"SP: long-run, wealth 50",Education child 2,FIXED,3.0,0.0,0.75
+mid_career_tight,"SP: long-run, wealth 50",Medical emergency,RANDOM,2.5,0.07407407407407407,0.7685185185185184
+mid_career_tight,"SP: long-run, wealth 50",Home renovation,FLEXIBLE,1.5,0.0,0.0
+mid_career_tight,"SP: long-run, wealth 50",Early retirement,RETIREMENT,2.5,0.044444444444444446,0.7799031350295984
+mid_career_tight,"SP: long-run, no CVaR limit",Education child 1,FIXED,3.0,1.0,1.0
+mid_career_tight,"SP: long-run, no CVaR limit",Education child 2,FIXED,3.0,0.7777777777777778,0.9810307569093235
+mid_career_tight,"SP: long-run, no CVaR limit",Medical emergency,RANDOM,2.5,0.8888888888888888,0.9746352806654834
+mid_career_tight,"SP: long-run, no CVaR limit",Home renovation,FLEXIBLE,1.5,0.9111111111111111,0.9771426068088573
+mid_career_tight,"SP: long-run, no CVaR limit",Early retirement,RETIREMENT,2.5,0.0,0.33758867718183416
+mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",Education child 1,FIXED,3.0,0.0,0.0
+mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",Education child 2,FIXED,3.0,0.0,0.0
+mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",Medical emergency,RANDOM,2.5,0.07407407407407407,0.07407407407407407
+mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",Home renovation,FLEXIBLE,1.5,0.0,0.0
+mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",Early retirement,RETIREMENT,2.5,0.8888888888888888,0.9889633835663881
+underfunded,Fixed 60/40,Home,FLEXIBLE,2.0,0.0,0.06491708887043918
+underfunded,Fixed 60/40,Education,FIXED,3.0,0.06666666666666667,0.8595575282844377
+underfunded,Fixed 60/40,Medical emergency,RANDOM,2.5,0.5416666666666666,0.7449599651363839
+underfunded,"SP: long-run, wealth 5",Home,FLEXIBLE,2.0,0.0,0.0
+underfunded,"SP: long-run, wealth 5",Education,FIXED,3.0,0.06666666666666667,0.7901896943338482
+underfunded,"SP: long-run, wealth 5",Medical emergency,RANDOM,2.5,0.4583333333333333,0.8724610654098591
+underfunded,"SP: long-run, wealth 50",Home,FLEXIBLE,2.0,0.0,0.0
+underfunded,"SP: long-run, wealth 50",Education,FIXED,3.0,0.0,0.7412750784650263
+underfunded,"SP: long-run, wealth 50",Medical emergency,RANDOM,2.5,0.08333333333333333,0.7708333333333331
+underfunded,"SP: long-run, no CVaR limit",Home,FLEXIBLE,2.0,0.0,0.05711482358787994
+underfunded,"SP: long-run, no CVaR limit",Education,FIXED,3.0,0.17777777777777778,0.8623626507357165
+underfunded,"SP: long-run, no CVaR limit",Medical emergency,RANDOM,2.5,0.625,0.8282932984697172
+underfunded,"SP: long-run, wealth 50, no CVaR limit",Home,FLEXIBLE,2.0,0.0,0.0
+underfunded,"SP: long-run, wealth 50, no CVaR limit",Education,FIXED,3.0,0.0,0.0
+underfunded,"SP: long-run, wealth 50, no CVaR limit",Medical emergency,RANDOM,2.5,0.08333333333333333,0.08333333333333333

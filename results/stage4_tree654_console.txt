@@ -1,0 +1,111 @@
+Backtest: starts 2008..2016, 10-year windows, 10 event draws, data to FY2025; re-optimisation tree [6, 5, 4]
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+optimiser failed at year 1 (HiGHS returned no usable solution: A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.); using 60/40
+optimiser failed at year 1 (HiGHS returned no usable solution: A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.); using 60/40
+optimiser failed at year 1 (HiGHS returned no usable solution: A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.); using 60/40
+optimiser failed at year 1 (HiGHS returned no usable solution: A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.); using 60/40
+optimiser failed at year 1 (HiGHS returned no usable solution: A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.); using 60/40
+optimiser failed at year 1 (HiGHS returned no usable solution: A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.); using 60/40
+main: 450 paths in 991 s; optimiser failures: 6
+
+== Strategy comparison (all starts and draws) ==
+                     strategy  paths  score  hp_all_funded  weighted_shortfall  terminal_real_mean  terminal_real_median  terminal_real_p05  turnover    tax_paid  equity  debt  gold  cvar_weighted_shortfall
+                  Fixed 60/40     90  0.987          1.000               0.013       5,962,240.302         6,227,337.773      3,763,040.132     0.007 221,832.501   0.600 0.400 0.000                    0.059
+               Age glide path     90  0.987          1.000               0.013       5,741,347.634         5,998,293.449      3,821,024.889     0.009 243,608.834   0.455 0.545 0.000                    0.058
+           Per-goal SIP plans     90  0.558          0.000               0.442       2,713,614.782         2,729,316.480      2,311,124.551     0.062 419,668.997   0.194 0.806 0.000                    0.538
+Per-goal SIP (annual re-plan)     90  0.779          0.000               0.221       5,088,823.940         4,943,279.909      4,616,915.685     0.058 518,538.846   0.205 0.795 0.000                    0.316
+                   Rolling SP     90  0.951          1.000               0.049       6,018,115.650         5,939,407.389      4,367,892.110     0.158 151,363.611   0.429 0.077 0.494                    0.115
+
+== Per-goal funding: success rate / mean funded / CVaR90 of shortfall ==
+                     strategy              goal       type  priority  paths  success_rate  mean_funded  cvar_shortfall  mean_shortfall_rupees
+                  Fixed 60/40   Child education      FIXED     3.000     90         1.000        1.000           0.000                  0.000
+                  Fixed 60/40 Home down payment   FLEXIBLE     2.000     90         1.000        1.000           0.000                 -0.000
+                  Fixed 60/40 Medical emergency     RANDOM     2.500     47         1.000        1.000           0.000                 -0.000
+                  Fixed 60/40    Child marriage      FIXED     1.500     90         1.000        1.000           0.000                  0.000
+                  Fixed 60/40 Retirement corpus RETIREMENT     3.000     90         0.667        0.950           0.234            468,837.201
+               Age glide path   Child education      FIXED     3.000     90         1.000        1.000           0.000                  0.000
+               Age glide path Home down payment   FLEXIBLE     2.000     90         1.000        1.000           0.000                 -0.000
+               Age glide path Medical emergency     RANDOM     2.500     47         1.000        1.000           0.000                  0.000
+               Age glide path    Child marriage      FIXED     1.500     90         1.000        1.000           0.000                 -0.000
+               Age glide path Retirement corpus RETIREMENT     3.000     90         0.667        0.947           0.231            499,281.485
+           Per-goal SIP plans   Child education      FIXED     3.000     90         0.000        0.524           0.548          1,206,299.047
+           Per-goal SIP plans Home down payment   FLEXIBLE     2.000     90         0.000        0.516           0.544          1,779,569.071
+           Per-goal SIP plans Medical emergency     RANDOM     2.500     47         0.000        0.518           0.598            340,942.152
+           Per-goal SIP plans    Child marriage      FIXED     1.500     90         0.000        0.494           0.610          1,183,389.310
+           Per-goal SIP plans Retirement corpus RETIREMENT     3.000     90         0.000        0.494           0.597          4,317,669.969
+Per-goal SIP (annual re-plan)   Child education      FIXED     3.000     90         0.000        0.584           0.486          1,054,639.546
+Per-goal SIP (annual re-plan) Home down payment   FLEXIBLE     2.000     90         0.000        0.639           0.443          1,333,996.544
+Per-goal SIP (annual re-plan) Medical emergency     RANDOM     2.500     47         0.000        0.668           0.643            217,797.010
+Per-goal SIP (annual re-plan)    Child marriage      FIXED     1.500     90         0.000        0.939           0.147            149,177.444
+Per-goal SIP (annual re-plan) Retirement corpus RETIREMENT     3.000     90         0.000        0.947           0.095            448,456.280
+                   Rolling SP   Child education      FIXED     3.000     90         1.000        1.000           0.000                  0.000
+                   Rolling SP Home down payment   FLEXIBLE     2.000     90         0.111        0.740           0.598            994,531.643
+                   Rolling SP Medical emergency     RANDOM     2.500     47         1.000        1.000           0.000                  0.000
+                   Rolling SP    Child marriage      FIXED     1.500     90         1.000        1.000           0.000                 -0.000
+                   Rolling SP Retirement corpus RETIREMENT     3.000     90         0.722        0.979           0.134            202,981.715
+
+== Priority-weighted funding score by start year ==
+strategy  Fixed 60/40  Age glide path  Per-goal SIP plans  Per-goal SIP (annual re-plan)  Rolling SP
+start                                                                                               
+2008            0.966           0.960               0.514                          0.758       0.889
+2009            0.972           0.965               0.548                          0.773       0.912
+2010            0.948           0.955               0.521                          0.760       0.949
+2011            1.000           1.000               0.528                          0.751       0.919
+2012            1.000           1.000               0.542                          0.761       0.936
+2013            1.000           1.000               0.598                          0.803       0.974
+2014            1.000           1.000               0.615                          0.809       0.990
+2015            1.000           1.000               0.579                          0.793       1.000
+2016            1.000           1.000               0.577                          0.801       0.994
+
+== Rolling SP vs baselines on identical paths (score difference; SE across start years) ==
+  strategy                        versus  mean_diff  win_rate  tie_rate  se_across_starts  starts
+Rolling SP                   Fixed 60/40     -0.036     0.056     0.111             0.011       9
+Rolling SP                Age glide path     -0.035     0.022     0.111             0.011       9
+Rolling SP            Per-goal SIP plans      0.393     1.000     0.000             0.008       9
+Rolling SP Per-goal SIP (annual re-plan)      0.173     1.000     0.000             0.008       9
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+Life table life_table_srs_placeholder.csv (total) is a PLACEHOLDER - do not report results built on it
+optimiser failed at year 1 (HiGHS returned no usable solution: A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.); using 60/40
+optimiser failed at year 1 (HiGHS returned no usable solution: A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.); using 60/40
+optimiser failed at year 1 (HiGHS returned no usable solution: A feasible solution was not found, so no solution can be loaded. If using the appsi.solvers.Highs interface, you can set opt.config.load_solution=False. If using the environ.SolverFactory interface, you can set opt.solve(model, load_solutions = False). Then you can check results.termination_condition and results.best_feasible_objective before loading a solution.); using 60/40
+
+== Stress tests: plans starting just before the 2008 crash (FY2007) and the 2020 crash (FY2019) (277 s) ==
+                     strategy  start  score  hp_all_funded  terminal_real    min_wealth
+                  Fixed 60/40   2007  0.971          1.000  4,401,320.958 1,193,790.965
+                  Fixed 60/40   2019  1.000          1.000  3,604,563.725 1,900,000.000
+               Age glide path   2007  0.964          1.000  4,295,999.517 1,106,848.420
+               Age glide path   2019  1.000          1.000  3,471,386.615 1,887,108.327
+           Per-goal SIP plans   2007  0.539          0.000  2,475,332.434 1,900,000.000
+           Per-goal SIP plans   2019  0.636          0.000  2,329,804.552 1,900,000.000
+Per-goal SIP (annual re-plan)   2007  0.763          0.000  5,419,218.985 1,900,000.000
+Per-goal SIP (annual re-plan)   2019  0.768          0.000  3,738,567.358 1,900,000.000
+                   Rolling SP   2007  0.905          1.000  3,855,083.013 1,885,701.846
+                   Rolling SP   2019  1.000          1.000  4,751,209.780 1,886,048.901
+
+Tables and figures written to C:\Users\UMANG JAISWAL N\OneDrive\Desktop\Sem-8\Minor-Project\goalwise\results\stage4_tree654 (total 1270 s)
+exit=0

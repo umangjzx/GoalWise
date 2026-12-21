@@ -1,0 +1,47 @@
+household,strategy,goal,type,priority,success_rate,mean_funded
+comfortable,Fixed 60/40,Education,FIXED,3.0,1.0,1.0
+comfortable,Fixed 60/40,Home,FLEXIBLE,2.0,1.0,1.0
+comfortable,Fixed 60/40,Medical emergency,RANDOM,2.5,1.0,1.0
+comfortable,Fixed 60/40,Retirement,RETIREMENT,3.0,1.0,1.0
+comfortable,SP: prior-mean returns,Education,FIXED,3.0,1.0,1.0
+comfortable,SP: prior-mean returns,Home,FLEXIBLE,2.0,1.0,1.0
+comfortable,SP: prior-mean returns,Medical emergency,RANDOM,2.5,1.0,1.0
+comfortable,SP: prior-mean returns,Retirement,RETIREMENT,3.0,1.0,1.0
+long_horizon_low_surplus,Fixed 60/40,Education,FIXED,3.0,1.0,1.0
+long_horizon_low_surplus,Fixed 60/40,Marriage,FIXED,2.0,1.0,1.0
+long_horizon_low_surplus,Fixed 60/40,Medical emergency,RANDOM,2.5,1.0,1.0
+long_horizon_low_surplus,SP: prior-mean returns,Education,FIXED,3.0,1.0,1.0
+long_horizon_low_surplus,SP: prior-mean returns,Marriage,FIXED,2.0,0.9777777777777777,0.9987944793384613
+long_horizon_low_surplus,SP: prior-mean returns,Medical emergency,RANDOM,2.5,1.0,1.0
+mid_career_tight,Fixed 60/40,Education child 1,FIXED,3.0,1.0,1.0
+mid_career_tight,Fixed 60/40,Education child 2,FIXED,3.0,0.6,0.9519509048362949
+mid_career_tight,Fixed 60/40,Medical emergency,RANDOM,2.5,0.7777777777777778,0.8859188670644984
+mid_career_tight,Fixed 60/40,Home renovation,FLEXIBLE,1.5,1.0,1.0
+mid_career_tight,Fixed 60/40,Early retirement,RETIREMENT,2.5,0.0,0.3511868527501492
+mid_career_tight,SP: prior-mean returns,Education child 1,FIXED,3.0,1.0,1.0
+mid_career_tight,SP: prior-mean returns,Education child 2,FIXED,3.0,0.8888888888888888,0.9823412742118933
+mid_career_tight,SP: prior-mean returns,Medical emergency,RANDOM,2.5,0.8148148148148148,0.9754520963197867
+mid_career_tight,SP: prior-mean returns,Home renovation,FLEXIBLE,1.5,0.8888888888888888,0.9808283362780338
+mid_career_tight,SP: prior-mean returns,Early retirement,RETIREMENT,2.5,0.0,0.33065484545176005
+near_retiree,Fixed 60/40,Retirement,RETIREMENT,3.0,0.3333333333333333,0.8734972343569234
+near_retiree,Fixed 60/40,Child marriage,FIXED,2.0,1.0,1.0
+near_retiree,Fixed 60/40,Medical emergency,RANDOM,3.0,1.0,1.0
+near_retiree,Fixed 60/40,Home upgrade,FLEXIBLE,1.0,1.0,1.0
+near_retiree,SP: prior-mean returns,Retirement,RETIREMENT,3.0,0.13333333333333333,0.873258028286023
+near_retiree,SP: prior-mean returns,Child marriage,FIXED,2.0,1.0,1.0
+near_retiree,SP: prior-mean returns,Medical emergency,RANDOM,3.0,1.0,1.0
+near_retiree,SP: prior-mean returns,Home upgrade,FLEXIBLE,1.0,1.0,1.0
+underfunded,Fixed 60/40,Home,FLEXIBLE,2.0,0.0,0.06491708887043918
+underfunded,Fixed 60/40,Education,FIXED,3.0,0.06666666666666667,0.8595575282844377
+underfunded,Fixed 60/40,Medical emergency,RANDOM,2.5,0.5416666666666666,0.7449599651363839
+underfunded,SP: prior-mean returns,Home,FLEXIBLE,2.0,0.0,0.061880843083931374
+underfunded,SP: prior-mean returns,Education,FIXED,3.0,0.06666666666666667,0.8287060488691286
+underfunded,SP: prior-mean returns,Medical emergency,RANDOM,2.5,0.16666666666666666,0.7168893825568615
+young_saver,Fixed 60/40,Wedding,FIXED,2.0,1.0,1.0
+young_saver,Fixed 60/40,Home down payment,FLEXIBLE,2.5,1.0,1.0
+young_saver,Fixed 60/40,Car,FLEXIBLE,1.0,1.0,1.0
+young_saver,Fixed 60/40,Medical emergency,RANDOM,2.5,0.9090909090909091,0.9487829764689851
+young_saver,SP: prior-mean returns,Wedding,FIXED,2.0,1.0,1.0
+young_saver,SP: prior-mean returns,Home down payment,FLEXIBLE,2.5,0.9111111111111111,0.9973813475063793
+young_saver,SP: prior-mean returns,Car,FLEXIBLE,1.0,1.0,1.0
+young_saver,SP: prior-mean returns,Medical emergency,RANDOM,2.5,1.0,1.0

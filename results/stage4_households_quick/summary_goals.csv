@@ -1,0 +1,7 @@
+household,strategy,goal,type,priority,success_rate,mean_funded
+underfunded,Fixed 60/40,Home,FLEXIBLE,2.0,0.0,0.08922120815317126
+underfunded,Fixed 60/40,Education,FIXED,3.0,0.25,0.8471472293181127
+underfunded,Fixed 60/40,Medical emergency,RANDOM,2.5,1.0,1.0
+underfunded,"SP: long-run, wealth 0.05",Home,FLEXIBLE,2.0,0.0,0.07717151790107434
+underfunded,"SP: long-run, wealth 0.05",Education,FIXED,3.0,0.25,0.8644428648401137
+underfunded,"SP: long-run, wealth 0.05",Medical emergency,RANDOM,2.5,0.5,0.875

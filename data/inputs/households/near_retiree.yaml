@@ -1,0 +1,19 @@
+# Age 55, retiring at 60 with a large portfolio and a modest surplus; a wedding, a health risk and a home upgrade on the way.
+household:
+  age: 55
+  surplus: 800000
+  step_up: 0.03
+  initial_wealth: {equity: 6000000, debt: 5000000, gold: 1000000}
+  initial_basis:  {equity: 6000000, debt: 5000000, gold: 1000000}
+
+model:
+  alpha: 0.90
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+
+goals:
+  - {name: "Retirement", type: RETIREMENT, year: 5, target: 800000, inflation: general, priority: 3.0, retire_age: 60}
+  - {name: "Child marriage", type: FIXED, year: 2, target: 2000000, inflation: general, priority: 2.0, high_priority: true}
+  - {name: "Medical emergency", type: RANDOM, annual_prob: 0.08, target: 1000000, inflation: health, priority: 3.0, high_priority: true}
+  - {name: "Home upgrade", type: FLEXIBLE, year: 3, max_postpone: 2, postpone_penalty: 0.10, target: 3000000, inflation: housing, priority: 1.0}

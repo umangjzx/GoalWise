@@ -1,0 +1,10 @@
+web
+results/*
+!results/stage4
+!results/stage4_households
+!results/stage4_households_blend50
+!results/stage4_households_prior
+notebooks
+tests
+.pytest_cache
+**/__pycache__

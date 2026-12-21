@@ -1,0 +1,1251 @@
+goal,type,priority,needed,funded,shortfall_frac,amount_due,shortfall_rupees,paid_year,high_priority,group,strategy,start,draw,K
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Fixed 60/40,2002,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2002,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,0,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Fixed 60/40,2002,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2002,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Fixed 60/40,2002,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2002,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Fixed 60/40,2002,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2002,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,2932692.8652143613,-6.51188628622981e-10,4.0,False,main,Fixed 60/40,2002,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,538461.5880190543,0.0,2.0,True,main,Fixed 60/40,2002,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Fixed 60/40,2002,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2002,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,5,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,2932692.8652143613,-6.51188628622981e-10,4.0,False,main,Fixed 60/40,2002,6,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,538461.5880190543,0.0,2.0,True,main,Fixed 60/40,2002,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Fixed 60/40,2002,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2002,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,8,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,2932692.8652143613,3.255943143114905e-10,4.0,False,main,Fixed 60/40,2002,8,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,586538.5730428722,0.0,4.0,True,main,Fixed 60/40,2002,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,8,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Fixed 60/40,2002,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,2932692.8652143613,-6.51188628622981e-10,4.0,False,main,Fixed 60/40,2002,9,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,538461.5880190543,0.0,2.0,True,main,Fixed 60/40,2002,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Fixed 60/40,2002,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Fixed 60/40,2002,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2003,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,0,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2003,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2003,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2003,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2003,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2003,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,5,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2003,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2003,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2003,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,8,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Fixed 60/40,2003,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Fixed 60/40,2003,9,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,539014.3775304683,0.0,2.0,True,main,Fixed 60/40,2003,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Fixed 60/40,2003,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Fixed 60/40,2003,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Fixed 60/40,2004,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,544642.9105562463,0.0,2.0,True,main,Fixed 60/40,2004,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,0,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Fixed 60/40,2004,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2004,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Fixed 60/40,2004,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2004,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Fixed 60/40,2004,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,581257.5750868331,0.0,3.0,True,main,Fixed 60/40,2004,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Fixed 60/40,2004,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,677370.9947008791,0.0,5.0,True,main,Fixed 60/40,2004,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Fixed 60/40,2004,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2004,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,5,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Fixed 60/40,2004,6,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,677370.9947008791,0.0,5.0,True,main,Fixed 60/40,2004,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Fixed 60/40,2004,7,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,581257.5750868331,0.0,3.0,True,main,Fixed 60/40,2004,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Fixed 60/40,2004,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2004,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,8,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Fixed 60/40,2004,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Fixed 60/40,2004,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2004,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Fixed 60/40,2004,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Fixed 60/40,2004,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Fixed 60/40,2005,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,522857.16911089065,0.0,1.0,True,main,Fixed 60/40,2005,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Fixed 60/40,2005,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.9093131277687502,0.09068687223124983,10843421.368223628,983355.9681697004,10.0,False,main,Fixed 60/40,2005,0,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Fixed 60/40,2005,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2005,1,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Fixed 60/40,2005,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Fixed 60/40,2005,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Fixed 60/40,2005,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2005,2,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Fixed 60/40,2005,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Fixed 60/40,2005,2,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Fixed 60/40,2005,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2005,3,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Fixed 60/40,2005,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Fixed 60/40,2005,3,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Fixed 60/40,2005,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2005,4,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Fixed 60/40,2005,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Fixed 60/40,2005,4,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Fixed 60/40,2005,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,5,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,601944.8119969125,1.3365859796652667e-10,3.0,True,main,Fixed 60/40,2005,5,10
+Child marriage,FIXED,1.5,True,0.9999999999999998,2.220446049250313e-16,2649435.92182159,5.882929525350611e-10,7.0,False,main,Fixed 60/40,2005,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.9137020612422243,0.0862979387577757,10843421.368223628,935764.913159719,10.0,False,main,Fixed 60/40,2005,5,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Fixed 60/40,2005,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2005,6,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Fixed 60/40,2005,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Fixed 60/40,2005,6,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Fixed 60/40,2005,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2005,7,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Fixed 60/40,2005,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Fixed 60/40,2005,7,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Fixed 60/40,2005,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,8,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,883145.3072738635,0.0,7.0,True,main,Fixed 60/40,2005,8,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Fixed 60/40,2005,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.8954166889652865,0.10458331103471352,10843421.368223628,1134040.9096333906,10.0,False,main,Fixed 60/40,2005,8,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Fixed 60/40,2005,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Fixed 60/40,2005,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2005,9,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Fixed 60/40,2005,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Fixed 60/40,2005,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Fixed 60/40,2006,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2006,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Fixed 60/40,2006,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.7498952467323485,0.25010475326765147,10869744.831644451,2718574.849200765,10.0,False,main,Fixed 60/40,2006,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Fixed 60/40,2006,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2006,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Fixed 60/40,2006,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.7498952467323485,0.25010475326765147,10869744.831644451,2718574.849200765,10.0,False,main,Fixed 60/40,2006,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Fixed 60/40,2006,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2006,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Fixed 60/40,2006,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.7498952467323485,0.25010475326765147,10869744.831644451,2718574.849200765,10.0,False,main,Fixed 60/40,2006,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Fixed 60/40,2006,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2006,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Fixed 60/40,2006,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.7498952467323485,0.25010475326765147,10869744.831644451,2718574.849200765,10.0,False,main,Fixed 60/40,2006,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Fixed 60/40,2006,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2006,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Fixed 60/40,2006,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.7498952467323485,0.25010475326765147,10869744.831644451,2718574.849200765,10.0,False,main,Fixed 60/40,2006,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Fixed 60/40,2006,5,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,777310.901294342,0.0,5.0,True,main,Fixed 60/40,2006,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Fixed 60/40,2006,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.6530012551683337,0.34699874483166626,10869744.831644451,3771787.813221116,10.0,False,main,Fixed 60/40,2006,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Fixed 60/40,2006,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2006,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Fixed 60/40,2006,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.7498952467323485,0.25010475326765147,10869744.831644451,2718574.849200765,10.0,False,main,Fixed 60/40,2006,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Fixed 60/40,2006,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Fixed 60/40,2006,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Fixed 60/40,2006,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.7498952467323485,0.25010475326765147,10869744.831644451,2718574.849200765,10.0,False,main,Fixed 60/40,2006,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Fixed 60/40,2006,8,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,844537.8197411316,0.0,6.0,True,main,Fixed 60/40,2006,8,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Fixed 60/40,2006,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.641775783717722,0.35822421628227796,10869744.831644451,3893805.823504175,10.0,False,main,Fixed 60/40,2006,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Fixed 60/40,2006,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3886554.50647171,-8.629884599091108e-10,5.0,False,main,Fixed 60/40,2006,9,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,621848.7210354736,1.3807815358545775e-10,3.0,True,main,Fixed 60/40,2006,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Fixed 60/40,2006,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.6255254532486395,0.3744745467513605,10869744.831644451,4070442.7691329992,10.0,False,main,Fixed 60/40,2006,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Age glide path,2002,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2002,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,0,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Age glide path,2002,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2002,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Age glide path,2002,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2002,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Age glide path,2002,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2002,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,4,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,2932692.8652143613,3.255943143114905e-10,4.0,False,main,Age glide path,2002,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,538461.5880190543,0.0,2.0,True,main,Age glide path,2002,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Age glide path,2002,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2002,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,5,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,6,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,2932692.8652143613,3.255943143114905e-10,4.0,False,main,Age glide path,2002,6,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,538461.5880190543,0.0,2.0,True,main,Age glide path,2002,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Age glide path,2002,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2002,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Age glide path,2002,8,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,586538.5730428722,0.0,4.0,True,main,Age glide path,2002,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,8,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Age glide path,2002,9,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,2932692.8652143613,3.255943143114905e-10,4.0,False,main,Age glide path,2002,9,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,538461.5880190543,0.0,2.0,True,main,Age glide path,2002,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Age glide path,2002,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Age glide path,2002,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2003,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,0,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2003,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2003,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2003,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2003,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2003,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,5,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2003,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2003,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2003,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,8,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Age glide path,2003,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Age glide path,2003,9,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,539014.3775304683,0.0,2.0,True,main,Age glide path,2003,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Age glide path,2003,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Age glide path,2003,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Age glide path,2004,0,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3135129.3791928436,3.480692821958668e-10,4.0,False,main,Age glide path,2004,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,544642.9105562463,0.0,2.0,True,main,Age glide path,2004,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,0,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,0,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2325030.3003473324,5.162604344793503e-10,3.0,True,main,Age glide path,2004,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Age glide path,2004,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2004,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,1,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2325030.3003473324,5.162604344793503e-10,3.0,True,main,Age glide path,2004,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Age glide path,2004,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2004,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,2,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2325030.3003473324,5.162604344793503e-10,3.0,True,main,Age glide path,2004,3,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3135129.3791928436,3.480692821958668e-10,4.0,False,main,Age glide path,2004,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,581257.5750868331,0.0,3.0,True,main,Age glide path,2004,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,3,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2325030.3003473324,5.162604344793503e-10,3.0,True,main,Age glide path,2004,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Age glide path,2004,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,677370.9947008791,0.0,5.0,True,main,Age glide path,2004,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,4,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2325030.3003473324,5.162604344793503e-10,3.0,True,main,Age glide path,2004,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Age glide path,2004,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2004,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,5,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,5,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2325030.3003473324,5.162604344793503e-10,3.0,True,main,Age glide path,2004,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Age glide path,2004,6,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,677370.9947008791,0.0,5.0,True,main,Age glide path,2004,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,6,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2325030.3003473324,5.162604344793503e-10,3.0,True,main,Age glide path,2004,7,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3135129.3791928436,3.480692821958668e-10,4.0,False,main,Age glide path,2004,7,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,581257.5750868331,0.0,3.0,True,main,Age glide path,2004,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,7,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2325030.3003473324,5.162604344793503e-10,3.0,True,main,Age glide path,2004,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Age glide path,2004,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2004,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,8,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,8,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2325030.3003473324,5.162604344793503e-10,3.0,True,main,Age glide path,2004,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Age glide path,2004,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2004,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Age glide path,2004,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Age glide path,2004,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Age glide path,2005,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Age glide path,2005,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,522857.16911089065,0.0,1.0,True,main,Age glide path,2005,0,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Age glide path,2005,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.8844712573530347,0.11552874264696533,10843421.368223628,1252726.8366621123,10.0,False,main,Age glide path,2005,0,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Age glide path,2005,1,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3251380.6189583573,3.609757624987561e-10,4.0,False,main,Age glide path,2005,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2005,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Age glide path,2005,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.9844594478034445,0.01554055219655548,10843421.368223628,168512.75576212432,10.0,False,main,Age glide path,2005,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Age glide path,2005,2,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3251380.6189583573,3.609757624987561e-10,4.0,False,main,Age glide path,2005,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2005,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Age glide path,2005,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.9844594478034445,0.01554055219655548,10843421.368223628,168512.75576212432,10.0,False,main,Age glide path,2005,2,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Age glide path,2005,3,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3251380.6189583573,3.609757624987561e-10,4.0,False,main,Age glide path,2005,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2005,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Age glide path,2005,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.9844594478034445,0.01554055219655548,10843421.368223628,168512.75576212432,10.0,False,main,Age glide path,2005,3,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Age glide path,2005,4,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3251380.6189583573,3.609757624987561e-10,4.0,False,main,Age glide path,2005,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2005,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Age glide path,2005,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.9844594478034445,0.01554055219655548,10843421.368223628,168512.75576212432,10.0,False,main,Age glide path,2005,4,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Age glide path,2005,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Age glide path,2005,5,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,601944.8119969125,1.3365859796652667e-10,3.0,True,main,Age glide path,2005,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Age glide path,2005,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.8875213647222497,0.11247863527775026,10843421.368223628,1219653.2372393892,10.0,False,main,Age glide path,2005,5,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Age glide path,2005,6,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3251380.6189583573,3.609757624987561e-10,4.0,False,main,Age glide path,2005,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2005,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Age glide path,2005,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.9844594478034445,0.01554055219655548,10843421.368223628,168512.75576212432,10.0,False,main,Age glide path,2005,6,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Age glide path,2005,7,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3251380.6189583573,3.609757624987561e-10,4.0,False,main,Age glide path,2005,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2005,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Age glide path,2005,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.9844594478034445,0.01554055219655548,10843421.368223628,168512.75576212432,10.0,False,main,Age glide path,2005,7,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Age glide path,2005,8,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3251380.6189583573,3.609757624987561e-10,4.0,False,main,Age glide path,2005,8,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,883145.3072738635,0.0,7.0,True,main,Age glide path,2005,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Age glide path,2005,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.8725842828086521,0.12741571719134792,10843421.368223628,1381622.3104402006,10.0,False,main,Age glide path,2005,8,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2407779.24798765,-5.346343918661067e-10,3.0,True,main,Age glide path,2005,9,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3251380.6189583573,3.609757624987561e-10,4.0,False,main,Age glide path,2005,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2005,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Age glide path,2005,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.9844594478034445,0.01554055219655548,10843421.368223628,168512.75576212432,10.0,False,main,Age glide path,2005,9,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2006,0,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Age glide path,2006,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.7691127367862929,0.23088726321370712,10869744.831644451,2509685.636009725,10.0,False,main,Age glide path,2006,0,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2006,1,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Age glide path,2006,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.7691127367862929,0.23088726321370712,10869744.831644451,2509685.636009725,10.0,False,main,Age glide path,2006,1,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2006,2,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Age glide path,2006,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.7691127367862929,0.23088726321370712,10869744.831644451,2509685.636009725,10.0,False,main,Age glide path,2006,2,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2006,3,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Age glide path,2006,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.7691127367862929,0.23088726321370712,10869744.831644451,2509685.636009725,10.0,False,main,Age glide path,2006,3,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2006,4,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Age glide path,2006,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.7691127367862929,0.23088726321370712,10869744.831644451,2509685.636009725,10.0,False,main,Age glide path,2006,4,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,5,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,777310.901294342,0.0,5.0,True,main,Age glide path,2006,5,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Age glide path,2006,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.6715050937187621,0.3284949062812379,10869744.831644451,3570655.809772014,10.0,False,main,Age glide path,2006,5,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2006,6,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Age glide path,2006,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.7691127367862929,0.23088726321370712,10869744.831644451,2509685.636009725,10.0,False,main,Age glide path,2006,6,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Age glide path,2006,7,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Age glide path,2006,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.7691127367862929,0.23088726321370712,10869744.831644451,2509685.636009725,10.0,False,main,Age glide path,2006,7,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,8,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,844537.8197411316,0.0,6.0,True,main,Age glide path,2006,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Age glide path,2006,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.6627536411145195,0.3372463588854805,10869744.831644451,3665781.8664863613,10.0,False,main,Age glide path,2006,8,10
+Child education,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2487394.8841418945,-5.52312614341831e-10,3.0,True,main,Age glide path,2006,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3571428.257603051,0.0,4.0,False,main,Age glide path,2006,9,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,621848.7210354736,0.0,3.0,True,main,Age glide path,2006,9,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Age glide path,2006,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.6577539164416425,0.3422460835583575,10869744.831644451,3720127.5979090114,10.0,False,main,Age glide path,2006,9,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,0,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2002,0,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,0,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,1,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2002,1,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,1,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,2,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2002,2,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,2,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,3,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2002,3,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,3,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,4,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,4,10
+Medical emergency,RANDOM,2.5,True,0.5563521764958725,0.44364782350412746,538461.5880190543,238887.31156522958,2.0,True,main,Per-goal SIP plans,2002,4,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,4,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,5,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2002,5,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,5,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,6,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,6,10
+Medical emergency,RANDOM,2.5,True,0.5563521764958725,0.44364782350412746,538461.5880190543,238887.31156522958,2.0,True,main,Per-goal SIP plans,2002,6,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,6,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,7,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2002,7,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,7,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,8,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,8,10
+Medical emergency,RANDOM,2.5,True,0.5656310361893314,0.4343689638106686,586538.5730428722,254774.15220762056,4.0,True,main,Per-goal SIP plans,2002,8,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,8,10
+Child education,FIXED,3.0,True,0.561789739357307,0.438210260642693,2243590.0574540105,983164.1838522764,3.0,True,main,Per-goal SIP plans,2002,9,10
+Home down payment,FLEXIBLE,2.0,True,0.6193894134275287,0.38061058657247127,3129848.769293609,1191253.575963968,5.0,False,main,Per-goal SIP plans,2002,9,10
+Medical emergency,RANDOM,2.5,True,0.5563521764958725,0.44364782350412746,538461.5880190543,238887.31156522958,2.0,True,main,Per-goal SIP plans,2002,9,10
+Child marriage,FIXED,1.5,True,0.6262370354363587,0.37376296456364133,2188429.568908091,817953.9234138197,7.0,False,main,Per-goal SIP plans,2002,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.5914252937938191,0.40857470620618086,9638789.975471262,3938165.782411252,10.0,False,main,Per-goal SIP plans,2002,9,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,0,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2003,0,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,0,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,1,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2003,1,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,1,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,2,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2003,2,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,2,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,3,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2003,3,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,3,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,4,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2003,4,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,4,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,5,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2003,5,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,5,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,6,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2003,6,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,6,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,7,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2003,7,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,7,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,8,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2003,8,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,8,10
+Child education,FIXED,3.0,True,0.6215288370660397,0.3784711629339603,2254620.2523651966,853308.748887115,3.0,True,main,Per-goal SIP plans,2003,9,10
+Home down payment,FLEXIBLE,2.0,True,0.6036348610402278,0.3963651389597722,3244569.0814621057,1286034.074838308,5.0,False,main,Per-goal SIP plans,2003,9,10
+Medical emergency,RANDOM,2.5,True,0.6179224374047524,0.3820775625952476,539014.3775304683,205945.29957063592,2.0,True,main,Per-goal SIP plans,2003,9,10
+Child marriage,FIXED,1.5,True,0.5920882313142285,0.4079117686857715,2415664.343838355,985377.9150462571,7.0,False,main,Per-goal SIP plans,2003,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.5609812755264925,0.43901872447350754,10259936.472785005,4504304.223461291,10.0,False,main,Per-goal SIP plans,2003,9,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,0,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,0,10
+Medical emergency,RANDOM,2.5,True,0.5683834389366258,0.4316165610633742,544642.9105562463,235076.90006183393,2.0,True,main,Per-goal SIP plans,2004,0,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,0,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,1,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2004,1,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,1,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,2,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2004,2,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,2,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,3,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,3,10
+Medical emergency,RANDOM,2.5,True,0.5591995817076785,0.4408004182923215,581257.5750868331,256218.58223385652,3.0,True,main,Per-goal SIP plans,2004,3,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,3,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,4,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,4,10
+Medical emergency,RANDOM,2.5,True,0.570019798392572,0.429980201607428,677370.9947008791,291256.116864508,5.0,True,main,Per-goal SIP plans,2004,4,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,4,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,5,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2004,5,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,5,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,6,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,6,10
+Medical emergency,RANDOM,2.5,True,0.570019798392572,0.429980201607428,677370.9947008791,291256.116864508,5.0,True,main,Per-goal SIP plans,2004,6,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,6,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,7,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,7,10
+Medical emergency,RANDOM,2.5,True,0.5591995817076785,0.4408004182923215,581257.5750868331,256218.58223385652,3.0,True,main,Per-goal SIP plans,2004,7,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,7,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,8,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2004,8,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,8,10
+Child education,FIXED,3.0,True,0.5591995817076785,0.4408004182923215,2325030.3003473324,1024874.3289354261,3.0,True,main,Per-goal SIP plans,2004,9,10
+Home down payment,FLEXIBLE,2.0,True,0.6224700244900493,0.3775299755099507,3386854.9735043957,1278639.2752028692,5.0,False,main,Per-goal SIP plans,2004,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2004,9,10
+Child marriage,FIXED,1.5,True,0.43326519559588633,0.5667348044041136,2540141.2301282967,1439586.4432155848,7.0,False,main,Per-goal SIP plans,2004,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.4398963930378964,0.5601036069621036,10731409.278936902,6010701.044919146,10.0,False,main,Per-goal SIP plans,2004,9,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,0,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,0,10
+Medical emergency,RANDOM,2.5,True,0.4462778042600952,0.5537221957399048,522857.16911089065,289517.6197384331,1.0,True,main,Per-goal SIP plans,2005,0,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,0,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,1,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2005,1,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,1,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,2,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2005,2,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,2,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,3,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2005,3,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,3,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,4,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2005,4,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,4,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,5,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,5,10
+Medical emergency,RANDOM,2.5,True,0.5822746631944934,0.4177253368055066,601944.8119969125,251447.59932973763,3.0,True,main,Per-goal SIP plans,2005,5,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,5,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,6,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2005,6,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,6,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,7,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2005,7,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,7,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,8,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,8,10
+Medical emergency,RANDOM,2.5,True,0.5142730482124976,0.48572695178750236,883145.3072738635,428967.4780875708,7.0,True,main,Per-goal SIP plans,2005,8,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,8,10
+Child education,FIXED,3.0,True,0.5822746631944934,0.4177253368055066,2407779.24798765,1005790.3973189505,3.0,True,main,Per-goal SIP plans,2005,9,10
+Home down payment,FLEXIBLE,2.0,True,0.5429990226565603,0.4570009773434397,3734693.736905944,1706758.6878444394,5.0,False,main,Per-goal SIP plans,2005,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2005,9,10
+Child marriage,FIXED,1.5,True,0.47991462738780727,0.5200853726121928,2649435.92182159,1377932.8686127102,7.0,False,main,Per-goal SIP plans,2005,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.39114690893492526,0.6088530910650747,10843421.368223628,6602050.617764037,10.0,False,main,Per-goal SIP plans,2005,9,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,0,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2006,0,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,0,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,1,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2006,1,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,1,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,2,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2006,2,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,2,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,3,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2006,3,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,3,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,4,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2006,4,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,4,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,5,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,5,10
+Medical emergency,RANDOM,2.5,True,0.4827526496244781,0.5172473503755219,777310.901294342,402062.0041125073,5.0,True,main,Per-goal SIP plans,2006,5,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,5,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,6,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2006,6,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,6,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,7,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP plans,2006,7,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,7,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,8,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,8,10
+Medical emergency,RANDOM,2.5,True,0.47475748037194476,0.5252425196280552,844537.8197411316,443587.1723620163,6.0,True,main,Per-goal SIP plans,2006,8,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,8,10
+Child education,FIXED,3.0,True,0.5549695218049914,0.4450304781950086,2487394.8841418945,1106966.5347494853,3.0,True,main,Per-goal SIP plans,2006,9,10
+Home down payment,FLEXIBLE,2.0,True,0.4762545188915643,0.5237454811084357,3886554.50647171,2035565.3598461845,5.0,False,main,Per-goal SIP plans,2006,9,10
+Medical emergency,RANDOM,2.5,True,0.5549695218049914,0.4450304781950086,621848.7210354736,276741.63368737133,3.0,True,main,Per-goal SIP plans,2006,9,10
+Child marriage,FIXED,1.5,True,0.4200540280847144,0.5799459719152855,2806374.837277982,1627545.7825637804,7.0,False,main,Per-goal SIP plans,2006,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.3948717182072127,0.6051282817927873,10869744.831644451,6577590.013499037,10.0,False,main,Per-goal SIP plans,2006,9,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,0,10
+Home down payment,FLEXIBLE,2.0,True,0.7428574123101214,0.25714258768987863,3129848.769293609,804817.4116141406,5.0,False,main,Per-goal SIP (annual re-plan),2002,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2002,0,10
+Child marriage,FIXED,1.5,True,0.9836342384351144,0.01636576156488556,2188429.568908091,35815.316526295115,7.0,False,main,Per-goal SIP (annual re-plan),2002,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253858021736933,0.07461419782630674,9638789.975471262,719190.582036035,10.0,False,main,Per-goal SIP (annual re-plan),2002,0,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,1,10
+Home down payment,FLEXIBLE,2.0,True,0.7428574123101214,0.25714258768987863,3129848.769293609,804817.4116141406,5.0,False,main,Per-goal SIP (annual re-plan),2002,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2002,1,10
+Child marriage,FIXED,1.5,True,0.9836342384351144,0.01636576156488556,2188429.568908091,35815.316526295115,7.0,False,main,Per-goal SIP (annual re-plan),2002,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253858021736933,0.07461419782630674,9638789.975471262,719190.582036035,10.0,False,main,Per-goal SIP (annual re-plan),2002,1,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,2,10
+Home down payment,FLEXIBLE,2.0,True,0.7428574123101214,0.25714258768987863,3129848.769293609,804817.4116141406,5.0,False,main,Per-goal SIP (annual re-plan),2002,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2002,2,10
+Child marriage,FIXED,1.5,True,0.9836342384351144,0.01636576156488556,2188429.568908091,35815.316526295115,7.0,False,main,Per-goal SIP (annual re-plan),2002,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253858021736933,0.07461419782630674,9638789.975471262,719190.582036035,10.0,False,main,Per-goal SIP (annual re-plan),2002,2,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,3,10
+Home down payment,FLEXIBLE,2.0,True,0.7428574123101214,0.25714258768987863,3129848.769293609,804817.4116141406,5.0,False,main,Per-goal SIP (annual re-plan),2002,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2002,3,10
+Child marriage,FIXED,1.5,True,0.9836342384351144,0.01636576156488556,2188429.568908091,35815.316526295115,7.0,False,main,Per-goal SIP (annual re-plan),2002,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253858021736933,0.07461419782630674,9638789.975471262,719190.582036035,10.0,False,main,Per-goal SIP (annual re-plan),2002,3,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,4,10
+Home down payment,FLEXIBLE,2.0,True,0.7521322361167,0.2478677638833,3129848.769293609,775788.6157377054,5.0,False,main,Per-goal SIP (annual re-plan),2002,4,10
+Medical emergency,RANDOM,2.5,True,0.4899739213289052,0.5100260786710948,538461.5880190543,274629.45225236885,2.0,True,main,Per-goal SIP (annual re-plan),2002,4,10
+Child marriage,FIXED,1.5,True,0.983540271013552,0.016459728986447986,2188429.568908091,36020.95761015638,7.0,False,main,Per-goal SIP (annual re-plan),2002,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253088930539516,0.07469110694604841,9638789.975471262,719931.8928884234,10.0,False,main,Per-goal SIP (annual re-plan),2002,4,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,5,10
+Home down payment,FLEXIBLE,2.0,True,0.7428574123101214,0.25714258768987863,3129848.769293609,804817.4116141406,5.0,False,main,Per-goal SIP (annual re-plan),2002,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2002,5,10
+Child marriage,FIXED,1.5,True,0.9836342384351144,0.01636576156488556,2188429.568908091,35815.316526295115,7.0,False,main,Per-goal SIP (annual re-plan),2002,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253858021736933,0.07461419782630674,9638789.975471262,719190.582036035,10.0,False,main,Per-goal SIP (annual re-plan),2002,5,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,6,10
+Home down payment,FLEXIBLE,2.0,True,0.7521322361167,0.2478677638833,3129848.769293609,775788.6157377054,5.0,False,main,Per-goal SIP (annual re-plan),2002,6,10
+Medical emergency,RANDOM,2.5,True,0.4899739213289052,0.5100260786710948,538461.5880190543,274629.45225236885,2.0,True,main,Per-goal SIP (annual re-plan),2002,6,10
+Child marriage,FIXED,1.5,True,0.983540271013552,0.016459728986447986,2188429.568908091,36020.95761015638,7.0,False,main,Per-goal SIP (annual re-plan),2002,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253088930539516,0.07469110694604841,9638789.975471262,719931.8928884234,10.0,False,main,Per-goal SIP (annual re-plan),2002,6,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,7,10
+Home down payment,FLEXIBLE,2.0,True,0.7428574123101214,0.25714258768987863,3129848.769293609,804817.4116141406,5.0,False,main,Per-goal SIP (annual re-plan),2002,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2002,7,10
+Child marriage,FIXED,1.5,True,0.9836342384351144,0.01636576156488556,2188429.568908091,35815.316526295115,7.0,False,main,Per-goal SIP (annual re-plan),2002,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253858021736933,0.07461419782630674,9638789.975471262,719190.582036035,10.0,False,main,Per-goal SIP (annual re-plan),2002,7,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,8,10
+Home down payment,FLEXIBLE,2.0,True,0.7428574123101214,0.25714258768987863,3129848.769293609,804817.4116141406,5.0,False,main,Per-goal SIP (annual re-plan),2002,8,10
+Medical emergency,RANDOM,2.5,True,0.7607754435792374,0.23922455642076257,586538.5730428722,140314.42995984814,4.0,True,main,Per-goal SIP (annual re-plan),2002,8,10
+Child marriage,FIXED,1.5,True,0.9836342384351144,0.01636576156488556,2188429.568908091,35815.316526295115,7.0,False,main,Per-goal SIP (annual re-plan),2002,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253858021736933,0.07461419782630674,9638789.975471262,719190.582036035,10.0,False,main,Per-goal SIP (annual re-plan),2002,8,10
+Child education,FIXED,3.0,True,0.6377444236195973,0.36225557638040273,2243590.0574540105,812753.0094243435,3.0,True,main,Per-goal SIP (annual re-plan),2002,9,10
+Home down payment,FLEXIBLE,2.0,True,0.7521322361167,0.2478677638833,3129848.769293609,775788.6157377054,5.0,False,main,Per-goal SIP (annual re-plan),2002,9,10
+Medical emergency,RANDOM,2.5,True,0.4899739213289052,0.5100260786710948,538461.5880190543,274629.45225236885,2.0,True,main,Per-goal SIP (annual re-plan),2002,9,10
+Child marriage,FIXED,1.5,True,0.983540271013552,0.016459728986447986,2188429.568908091,36020.95761015638,7.0,False,main,Per-goal SIP (annual re-plan),2002,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.9253088930539516,0.07469110694604841,9638789.975471262,719931.8928884234,10.0,False,main,Per-goal SIP (annual re-plan),2002,9,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,0,10
+Home down payment,FLEXIBLE,2.0,True,0.7485499596703534,0.2514500403296466,3244569.0814621057,815847.0263859709,5.0,False,main,Per-goal SIP (annual re-plan),2003,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2003,0,10
+Child marriage,FIXED,1.5,True,0.855867115410038,0.14413288458996198,2415664.343838355,348176.6700785399,7.0,False,main,Per-goal SIP (annual re-plan),2003,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.9094646867589675,0.09053531324103248,10259936.472785005,928886.5623966843,10.0,False,main,Per-goal SIP (annual re-plan),2003,0,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,1,10
+Home down payment,FLEXIBLE,2.0,True,0.7485499596703534,0.2514500403296466,3244569.0814621057,815847.0263859709,5.0,False,main,Per-goal SIP (annual re-plan),2003,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2003,1,10
+Child marriage,FIXED,1.5,True,0.855867115410038,0.14413288458996198,2415664.343838355,348176.6700785399,7.0,False,main,Per-goal SIP (annual re-plan),2003,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.9094646867589675,0.09053531324103248,10259936.472785005,928886.5623966843,10.0,False,main,Per-goal SIP (annual re-plan),2003,1,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,2,10
+Home down payment,FLEXIBLE,2.0,True,0.7485499596703534,0.2514500403296466,3244569.0814621057,815847.0263859709,5.0,False,main,Per-goal SIP (annual re-plan),2003,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2003,2,10
+Child marriage,FIXED,1.5,True,0.855867115410038,0.14413288458996198,2415664.343838355,348176.6700785399,7.0,False,main,Per-goal SIP (annual re-plan),2003,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.9094646867589675,0.09053531324103248,10259936.472785005,928886.5623966843,10.0,False,main,Per-goal SIP (annual re-plan),2003,2,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,3,10
+Home down payment,FLEXIBLE,2.0,True,0.7485499596703534,0.2514500403296466,3244569.0814621057,815847.0263859709,5.0,False,main,Per-goal SIP (annual re-plan),2003,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2003,3,10
+Child marriage,FIXED,1.5,True,0.855867115410038,0.14413288458996198,2415664.343838355,348176.6700785399,7.0,False,main,Per-goal SIP (annual re-plan),2003,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.9094646867589675,0.09053531324103248,10259936.472785005,928886.5623966843,10.0,False,main,Per-goal SIP (annual re-plan),2003,3,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,4,10
+Home down payment,FLEXIBLE,2.0,True,0.7485499596703534,0.2514500403296466,3244569.0814621057,815847.0263859709,5.0,False,main,Per-goal SIP (annual re-plan),2003,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2003,4,10
+Child marriage,FIXED,1.5,True,0.855867115410038,0.14413288458996198,2415664.343838355,348176.6700785399,7.0,False,main,Per-goal SIP (annual re-plan),2003,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.9094646867589675,0.09053531324103248,10259936.472785005,928886.5623966843,10.0,False,main,Per-goal SIP (annual re-plan),2003,4,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,5,10
+Home down payment,FLEXIBLE,2.0,True,0.7485499596703534,0.2514500403296466,3244569.0814621057,815847.0263859709,5.0,False,main,Per-goal SIP (annual re-plan),2003,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2003,5,10
+Child marriage,FIXED,1.5,True,0.855867115410038,0.14413288458996198,2415664.343838355,348176.6700785399,7.0,False,main,Per-goal SIP (annual re-plan),2003,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.9094646867589675,0.09053531324103248,10259936.472785005,928886.5623966843,10.0,False,main,Per-goal SIP (annual re-plan),2003,5,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,6,10
+Home down payment,FLEXIBLE,2.0,True,0.7485499596703534,0.2514500403296466,3244569.0814621057,815847.0263859709,5.0,False,main,Per-goal SIP (annual re-plan),2003,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2003,6,10
+Child marriage,FIXED,1.5,True,0.855867115410038,0.14413288458996198,2415664.343838355,348176.6700785399,7.0,False,main,Per-goal SIP (annual re-plan),2003,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.9094646867589675,0.09053531324103248,10259936.472785005,928886.5623966843,10.0,False,main,Per-goal SIP (annual re-plan),2003,6,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,7,10
+Home down payment,FLEXIBLE,2.0,True,0.7485499596703534,0.2514500403296466,3244569.0814621057,815847.0263859709,5.0,False,main,Per-goal SIP (annual re-plan),2003,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2003,7,10
+Child marriage,FIXED,1.5,True,0.855867115410038,0.14413288458996198,2415664.343838355,348176.6700785399,7.0,False,main,Per-goal SIP (annual re-plan),2003,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.9094646867589675,0.09053531324103248,10259936.472785005,928886.5623966843,10.0,False,main,Per-goal SIP (annual re-plan),2003,7,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,8,10
+Home down payment,FLEXIBLE,2.0,True,0.7485499596703534,0.2514500403296466,3244569.0814621057,815847.0263859709,5.0,False,main,Per-goal SIP (annual re-plan),2003,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2003,8,10
+Child marriage,FIXED,1.5,True,0.855867115410038,0.14413288458996198,2415664.343838355,348176.6700785399,7.0,False,main,Per-goal SIP (annual re-plan),2003,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.9094646867589675,0.09053531324103248,10259936.472785005,928886.5623966843,10.0,False,main,Per-goal SIP (annual re-plan),2003,8,10
+Child education,FIXED,3.0,True,0.6847766402918534,0.31522335970814663,2254620.2523651966,710708.9708165867,3.0,True,main,Per-goal SIP (annual re-plan),2003,9,10
+Home down payment,FLEXIBLE,2.0,True,0.7565862731565975,0.24341372684340246,3244569.0814621057,789772.6521195662,5.0,False,main,Per-goal SIP (annual re-plan),2003,9,10
+Medical emergency,RANDOM,2.5,True,0.49511984784199226,0.5048801521580077,539014.3775304683,272137.66094293667,2.0,True,main,Per-goal SIP (annual re-plan),2003,9,10
+Child marriage,FIXED,1.5,True,0.8557908118422228,0.14420918815777717,2415664.343838355,348360.99388661864,7.0,False,main,Per-goal SIP (annual re-plan),2003,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.909419824294965,0.09058017570503496,10259936.472785005,929346.8484273624,10.0,False,main,Per-goal SIP (annual re-plan),2003,9,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,0,10
+Home down payment,FLEXIBLE,2.0,True,0.7575661480511918,0.24243385194880818,3386854.9735043957,821088.2972186493,5.0,False,main,Per-goal SIP (annual re-plan),2004,0,10
+Medical emergency,RANDOM,2.5,True,0.4967878287146794,0.5032121712853206,544642.9105562463,274070.94159616536,2.0,True,main,Per-goal SIP (annual re-plan),2004,0,10
+Child marriage,FIXED,1.5,True,0.8926467907755884,0.1073532092244116,2540141.2301282967,272692.3129375173,7.0,False,main,Per-goal SIP (annual re-plan),2004,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.9093464874337996,0.09065351256620036,10731409.278936902,972839.9459211455,10.0,False,main,Per-goal SIP (annual re-plan),2004,0,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,1,10
+Home down payment,FLEXIBLE,2.0,True,0.7481537236459086,0.2518462763540914,3386854.9735043957,852966.813628417,5.0,False,main,Per-goal SIP (annual re-plan),2004,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2004,1,10
+Child marriage,FIXED,1.5,True,0.8866948047544936,0.11330519524550642,2540141.2301282967,287811.1980308475,7.0,False,main,Per-goal SIP (annual re-plan),2004,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.90583494484443,0.09416505515557005,10731409.278936902,1010523.7466480896,10.0,False,main,Per-goal SIP (annual re-plan),2004,1,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,2,10
+Home down payment,FLEXIBLE,2.0,True,0.7481537236459086,0.2518462763540914,3386854.9735043957,852966.813628417,5.0,False,main,Per-goal SIP (annual re-plan),2004,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2004,2,10
+Child marriage,FIXED,1.5,True,0.8866948047544936,0.11330519524550642,2540141.2301282967,287811.1980308475,7.0,False,main,Per-goal SIP (annual re-plan),2004,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.90583494484443,0.09416505515557005,10731409.278936902,1010523.7466480896,10.0,False,main,Per-goal SIP (annual re-plan),2004,2,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,3,10
+Home down payment,FLEXIBLE,2.0,True,0.7481537236459086,0.2518462763540914,3386854.9735043957,852966.813628417,5.0,False,main,Per-goal SIP (annual re-plan),2004,3,10
+Medical emergency,RANDOM,2.5,True,0.5701477229741309,0.42985227702586914,581257.5750868331,249854.8921896103,3.0,True,main,Per-goal SIP (annual re-plan),2004,3,10
+Child marriage,FIXED,1.5,True,0.8919789748597883,0.10802102514021172,2540141.2301282967,274388.65967937704,7.0,False,main,Per-goal SIP (annual re-plan),2004,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.9090970273126946,0.0909029726873054,10731409.278936902,975517.004579497,10.0,False,main,Per-goal SIP (annual re-plan),2004,3,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,4,10
+Home down payment,FLEXIBLE,2.0,True,0.7481537236459086,0.2518462763540914,3386854.9735043957,852966.813628417,5.0,False,main,Per-goal SIP (annual re-plan),2004,4,10
+Medical emergency,RANDOM,2.5,True,0.7146211116614138,0.28537888833858616,677370.9947008791,193307.3814605392,5.0,True,main,Per-goal SIP (annual re-plan),2004,4,10
+Child marriage,FIXED,1.5,True,0.8919789748597883,0.10802102514021172,2540141.2301282967,274388.65967937704,7.0,False,main,Per-goal SIP (annual re-plan),2004,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.9090970273126946,0.0909029726873054,10731409.278936902,975517.004579497,10.0,False,main,Per-goal SIP (annual re-plan),2004,4,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,5,10
+Home down payment,FLEXIBLE,2.0,True,0.7481537236459086,0.2518462763540914,3386854.9735043957,852966.813628417,5.0,False,main,Per-goal SIP (annual re-plan),2004,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2004,5,10
+Child marriage,FIXED,1.5,True,0.8866948047544936,0.11330519524550642,2540141.2301282967,287811.1980308475,7.0,False,main,Per-goal SIP (annual re-plan),2004,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.90583494484443,0.09416505515557005,10731409.278936902,1010523.7466480896,10.0,False,main,Per-goal SIP (annual re-plan),2004,5,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,6,10
+Home down payment,FLEXIBLE,2.0,True,0.7481537236459086,0.2518462763540914,3386854.9735043957,852966.813628417,5.0,False,main,Per-goal SIP (annual re-plan),2004,6,10
+Medical emergency,RANDOM,2.5,True,0.7146211116614138,0.28537888833858616,677370.9947008791,193307.3814605392,5.0,True,main,Per-goal SIP (annual re-plan),2004,6,10
+Child marriage,FIXED,1.5,True,0.8919789748597883,0.10802102514021172,2540141.2301282967,274388.65967937704,7.0,False,main,Per-goal SIP (annual re-plan),2004,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.9090970273126946,0.0909029726873054,10731409.278936902,975517.004579497,10.0,False,main,Per-goal SIP (annual re-plan),2004,6,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,7,10
+Home down payment,FLEXIBLE,2.0,True,0.7481537236459086,0.2518462763540914,3386854.9735043957,852966.813628417,5.0,False,main,Per-goal SIP (annual re-plan),2004,7,10
+Medical emergency,RANDOM,2.5,True,0.5701477229741309,0.42985227702586914,581257.5750868331,249854.8921896103,3.0,True,main,Per-goal SIP (annual re-plan),2004,7,10
+Child marriage,FIXED,1.5,True,0.8919789748597883,0.10802102514021172,2540141.2301282967,274388.65967937704,7.0,False,main,Per-goal SIP (annual re-plan),2004,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.9090970273126946,0.0909029726873054,10731409.278936902,975517.004579497,10.0,False,main,Per-goal SIP (annual re-plan),2004,7,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,8,10
+Home down payment,FLEXIBLE,2.0,True,0.7481537236459086,0.2518462763540914,3386854.9735043957,852966.813628417,5.0,False,main,Per-goal SIP (annual re-plan),2004,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2004,8,10
+Child marriage,FIXED,1.5,True,0.8866948047544936,0.11330519524550642,2540141.2301282967,287811.1980308475,7.0,False,main,Per-goal SIP (annual re-plan),2004,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.90583494484443,0.09416505515557005,10731409.278936902,1010523.7466480896,10.0,False,main,Per-goal SIP (annual re-plan),2004,8,10
+Child education,FIXED,3.0,True,0.6317745902896637,0.36822540971033635,2325030.3003473324,856135.2349343428,3.0,True,main,Per-goal SIP (annual re-plan),2004,9,10
+Home down payment,FLEXIBLE,2.0,True,0.7481537236459086,0.2518462763540914,3386854.9735043957,852966.813628417,5.0,False,main,Per-goal SIP (annual re-plan),2004,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2004,9,10
+Child marriage,FIXED,1.5,True,0.8866948047544936,0.11330519524550642,2540141.2301282967,287811.1980308475,7.0,False,main,Per-goal SIP (annual re-plan),2004,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.90583494484443,0.09416505515557005,10731409.278936902,1010523.7466480896,10.0,False,main,Per-goal SIP (annual re-plan),2004,9,10
+Child education,FIXED,3.0,True,0.6504443757576078,0.34955562424239217,2407779.24798765,841652.7780682006,3.0,True,main,Per-goal SIP (annual re-plan),2005,0,10
+Home down payment,FLEXIBLE,2.0,True,0.6741361023981839,0.3258638976018161,3734693.736905944,1217001.8574572625,5.0,False,main,Per-goal SIP (annual re-plan),2005,0,10
+Medical emergency,RANDOM,2.5,True,0.4005706886519527,0.5994293113480473,522857.16911089065,313415.9128135307,1.0,True,main,Per-goal SIP (annual re-plan),2005,0,10
+Child marriage,FIXED,1.5,True,0.9179047910562216,0.08209520894377842,2649435.92182159,217505.99558509563,7.0,False,main,Per-goal SIP (annual re-plan),2005,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.9539959784105321,0.046004021589467925,10843421.368223628,498840.9907274576,10.0,False,main,Per-goal SIP (annual re-plan),2005,0,10
+Child education,FIXED,3.0,True,0.6432326325027138,0.3567673674972862,2407779.24798765,859017.0638191493,3.0,True,main,Per-goal SIP (annual re-plan),2005,1,10
+Home down payment,FLEXIBLE,2.0,True,0.6619962104803825,0.3380037895196175,3734693.736905944,1262340.6357693905,5.0,False,main,Per-goal SIP (annual re-plan),2005,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2005,1,10
+Child marriage,FIXED,1.5,True,0.9046108873015305,0.0953891126984695,2649435.92182159,252727.34173401308,7.0,False,main,Per-goal SIP (annual re-plan),2005,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.9428269304731449,0.05717306952685508,10843421.368223628,619951.6837944356,10.0,False,main,Per-goal SIP (annual re-plan),2005,1,10
+Child education,FIXED,3.0,True,0.6432326325027138,0.3567673674972862,2407779.24798765,859017.0638191493,3.0,True,main,Per-goal SIP (annual re-plan),2005,2,10
+Home down payment,FLEXIBLE,2.0,True,0.6619962104803825,0.3380037895196175,3734693.736905944,1262340.6357693905,5.0,False,main,Per-goal SIP (annual re-plan),2005,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2005,2,10
+Child marriage,FIXED,1.5,True,0.9046108873015305,0.0953891126984695,2649435.92182159,252727.34173401308,7.0,False,main,Per-goal SIP (annual re-plan),2005,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.9428269304731449,0.05717306952685508,10843421.368223628,619951.6837944356,10.0,False,main,Per-goal SIP (annual re-plan),2005,2,10
+Child education,FIXED,3.0,True,0.6432326325027138,0.3567673674972862,2407779.24798765,859017.0638191493,3.0,True,main,Per-goal SIP (annual re-plan),2005,3,10
+Home down payment,FLEXIBLE,2.0,True,0.6619962104803825,0.3380037895196175,3734693.736905944,1262340.6357693905,5.0,False,main,Per-goal SIP (annual re-plan),2005,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2005,3,10
+Child marriage,FIXED,1.5,True,0.9046108873015305,0.0953891126984695,2649435.92182159,252727.34173401308,7.0,False,main,Per-goal SIP (annual re-plan),2005,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.9428269304731449,0.05717306952685508,10843421.368223628,619951.6837944356,10.0,False,main,Per-goal SIP (annual re-plan),2005,3,10
+Child education,FIXED,3.0,True,0.6432326325027138,0.3567673674972862,2407779.24798765,859017.0638191493,3.0,True,main,Per-goal SIP (annual re-plan),2005,4,10
+Home down payment,FLEXIBLE,2.0,True,0.6619962104803825,0.3380037895196175,3734693.736905944,1262340.6357693905,5.0,False,main,Per-goal SIP (annual re-plan),2005,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2005,4,10
+Child marriage,FIXED,1.5,True,0.9046108873015305,0.0953891126984695,2649435.92182159,252727.34173401308,7.0,False,main,Per-goal SIP (annual re-plan),2005,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.9428269304731449,0.05717306952685508,10843421.368223628,619951.6837944356,10.0,False,main,Per-goal SIP (annual re-plan),2005,4,10
+Child education,FIXED,3.0,True,0.6432326325027138,0.3567673674972862,2407779.24798765,859017.0638191493,3.0,True,main,Per-goal SIP (annual re-plan),2005,5,10
+Home down payment,FLEXIBLE,2.0,True,0.6619962104803825,0.3380037895196175,3734693.736905944,1262340.6357693905,5.0,False,main,Per-goal SIP (annual re-plan),2005,5,10
+Medical emergency,RANDOM,2.5,True,0.5405466696773397,0.45945333032266034,601944.8119969125,276565.5485424291,3.0,True,main,Per-goal SIP (annual re-plan),2005,5,10
+Child marriage,FIXED,1.5,True,0.9169670244139801,0.08303297558601985,2649435.92182159,219990.5482133361,7.0,False,main,Per-goal SIP (annual re-plan),2005,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.9535592665333046,0.046440733466695416,10843421.368223628,503576.44162874325,10.0,False,main,Per-goal SIP (annual re-plan),2005,5,10
+Child education,FIXED,3.0,True,0.6432326325027138,0.3567673674972862,2407779.24798765,859017.0638191493,3.0,True,main,Per-goal SIP (annual re-plan),2005,6,10
+Home down payment,FLEXIBLE,2.0,True,0.6619962104803825,0.3380037895196175,3734693.736905944,1262340.6357693905,5.0,False,main,Per-goal SIP (annual re-plan),2005,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2005,6,10
+Child marriage,FIXED,1.5,True,0.9046108873015305,0.0953891126984695,2649435.92182159,252727.34173401308,7.0,False,main,Per-goal SIP (annual re-plan),2005,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.9428269304731449,0.05717306952685508,10843421.368223628,619951.6837944356,10.0,False,main,Per-goal SIP (annual re-plan),2005,6,10
+Child education,FIXED,3.0,True,0.6432326325027138,0.3567673674972862,2407779.24798765,859017.0638191493,3.0,True,main,Per-goal SIP (annual re-plan),2005,7,10
+Home down payment,FLEXIBLE,2.0,True,0.6619962104803825,0.3380037895196175,3734693.736905944,1262340.6357693905,5.0,False,main,Per-goal SIP (annual re-plan),2005,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2005,7,10
+Child marriage,FIXED,1.5,True,0.9046108873015305,0.0953891126984695,2649435.92182159,252727.34173401308,7.0,False,main,Per-goal SIP (annual re-plan),2005,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.9428269304731449,0.05717306952685508,10843421.368223628,619951.6837944356,10.0,False,main,Per-goal SIP (annual re-plan),2005,7,10
+Child education,FIXED,3.0,True,0.6432326325027138,0.3567673674972862,2407779.24798765,859017.0638191493,3.0,True,main,Per-goal SIP (annual re-plan),2005,8,10
+Home down payment,FLEXIBLE,2.0,True,0.6619962104803825,0.3380037895196175,3734693.736905944,1262340.6357693905,5.0,False,main,Per-goal SIP (annual re-plan),2005,8,10
+Medical emergency,RANDOM,2.5,True,0.7739729006255776,0.22602709937442245,883145.3072738635,199614.77212924437,7.0,True,main,Per-goal SIP (annual re-plan),2005,8,10
+Child marriage,FIXED,1.5,True,0.9046108873015305,0.0953891126984695,2649435.92182159,252727.34173401308,7.0,False,main,Per-goal SIP (annual re-plan),2005,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.9480256989535473,0.05197430104645273,10843421.368223628,563579.2465655932,10.0,False,main,Per-goal SIP (annual re-plan),2005,8,10
+Child education,FIXED,3.0,True,0.6432326325027138,0.3567673674972862,2407779.24798765,859017.0638191493,3.0,True,main,Per-goal SIP (annual re-plan),2005,9,10
+Home down payment,FLEXIBLE,2.0,True,0.6619962104803825,0.3380037895196175,3734693.736905944,1262340.6357693905,5.0,False,main,Per-goal SIP (annual re-plan),2005,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2005,9,10
+Child marriage,FIXED,1.5,True,0.9046108873015305,0.0953891126984695,2649435.92182159,252727.34173401308,7.0,False,main,Per-goal SIP (annual re-plan),2005,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.9428269304731449,0.05717306952685508,10843421.368223628,619951.6837944356,10.0,False,main,Per-goal SIP (annual re-plan),2005,9,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,0,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2006,0,10
+Child marriage,FIXED,1.5,True,0.8434237058451908,0.15657629415480923,2806374.837277982,439411.7720302922,7.0,False,main,Per-goal SIP (annual re-plan),2006,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.9516608527734998,0.048339147226500234,10869744.831644451,525434.1957313512,10.0,False,main,Per-goal SIP (annual re-plan),2006,0,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,1,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2006,1,10
+Child marriage,FIXED,1.5,True,0.8434237058451908,0.15657629415480923,2806374.837277982,439411.7720302922,7.0,False,main,Per-goal SIP (annual re-plan),2006,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.9516608527734998,0.048339147226500234,10869744.831644451,525434.1957313512,10.0,False,main,Per-goal SIP (annual re-plan),2006,1,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,2,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2006,2,10
+Child marriage,FIXED,1.5,True,0.8434237058451908,0.15657629415480923,2806374.837277982,439411.7720302922,7.0,False,main,Per-goal SIP (annual re-plan),2006,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.9516608527734998,0.048339147226500234,10869744.831644451,525434.1957313512,10.0,False,main,Per-goal SIP (annual re-plan),2006,2,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,3,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2006,3,10
+Child marriage,FIXED,1.5,True,0.8434237058451908,0.15657629415480923,2806374.837277982,439411.7720302922,7.0,False,main,Per-goal SIP (annual re-plan),2006,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.9516608527734998,0.048339147226500234,10869744.831644451,525434.1957313512,10.0,False,main,Per-goal SIP (annual re-plan),2006,3,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,4,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2006,4,10
+Child marriage,FIXED,1.5,True,0.8434237058451908,0.15657629415480923,2806374.837277982,439411.7720302922,7.0,False,main,Per-goal SIP (annual re-plan),2006,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.9516608527734998,0.048339147226500234,10869744.831644451,525434.1957313512,10.0,False,main,Per-goal SIP (annual re-plan),2006,4,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,5,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,5,10
+Medical emergency,RANDOM,2.5,True,0.6791662342535897,0.3208337657464103,777310.901294342,249387.583618,5.0,True,main,Per-goal SIP (annual re-plan),2006,5,10
+Child marriage,FIXED,1.5,True,0.8514918936800162,0.1485081063199838,2806374.837277982,416769.41270820575,7.0,False,main,Per-goal SIP (annual re-plan),2006,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.9512199493094556,0.04878005069054436,10869744.831644451,530226.7038808989,10.0,False,main,Per-goal SIP (annual re-plan),2006,5,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,6,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2006,6,10
+Child marriage,FIXED,1.5,True,0.8434237058451908,0.15657629415480923,2806374.837277982,439411.7720302922,7.0,False,main,Per-goal SIP (annual re-plan),2006,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.9516608527734998,0.048339147226500234,10869744.831644451,525434.1957313512,10.0,False,main,Per-goal SIP (annual re-plan),2006,6,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,7,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Per-goal SIP (annual re-plan),2006,7,10
+Child marriage,FIXED,1.5,True,0.8434237058451908,0.15657629415480923,2806374.837277982,439411.7720302922,7.0,False,main,Per-goal SIP (annual re-plan),2006,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.9516608527734998,0.048339147226500234,10869744.831644451,525434.1957313512,10.0,False,main,Per-goal SIP (annual re-plan),2006,7,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,8,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,8,10
+Medical emergency,RANDOM,2.5,True,0.6987209964338899,0.30127900356611015,844537.8197411316,254441.51280550327,6.0,True,main,Per-goal SIP (annual re-plan),2006,8,10
+Child marriage,FIXED,1.5,True,0.8434237058451908,0.15657629415480923,2806374.837277982,439411.7720302922,7.0,False,main,Per-goal SIP (annual re-plan),2006,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.9513892055538421,0.0486107944461579,10869744.831644451,528386.9316932557,10.0,False,main,Per-goal SIP (annual re-plan),2006,8,10
+Child education,FIXED,3.0,True,0.6175968743537222,0.38240312564627776,2487394.8841418945,951187.5784124214,3.0,True,main,Per-goal SIP (annual re-plan),2006,9,10
+Home down payment,FLEXIBLE,2.0,True,0.5735419371662334,0.42645806283376664,3886554.50647171,1657452.5059277713,5.0,False,main,Per-goal SIP (annual re-plan),2006,9,10
+Medical emergency,RANDOM,2.5,True,0.4551003950182051,0.5448996049817949,621848.7210354736,338845.12245066394,3.0,True,main,Per-goal SIP (annual re-plan),2006,9,10
+Child marriage,FIXED,1.5,True,0.8666789956142622,0.1333210043857378,2806374.837277982,374148.711988762,7.0,False,main,Per-goal SIP (annual re-plan),2006,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.950264697657644,0.049735302342356014,10869744.831644451,540610.0455860985,10.0,False,main,Per-goal SIP (annual re-plan),2006,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Rolling SP,2002,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2002,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,0,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Rolling SP,2002,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2002,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Rolling SP,2002,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2002,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Rolling SP,2002,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2002,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,2932692.8652143613,-6.51188628622981e-10,4.0,False,main,Rolling SP,2002,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,538461.5880190543,0.0,2.0,True,main,Rolling SP,2002,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Rolling SP,2002,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2002,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,5,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,2932692.8652143613,-6.51188628622981e-10,4.0,False,main,Rolling SP,2002,6,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,538461.5880190543,0.0,2.0,True,main,Rolling SP,2002,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,2932692.8652143613,0.0,4.0,False,main,Rolling SP,2002,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2002,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,8,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,2932692.8652143613,3.255943143114905e-10,4.0,False,main,Rolling SP,2002,8,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,586538.5730428722,0.0,4.0,True,main,Rolling SP,2002,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,8,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2243590.0574540105,0.0,3.0,True,main,Rolling SP,2002,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,2932692.8652143613,-6.51188628622981e-10,4.0,False,main,Rolling SP,2002,9,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,538461.5880190543,0.0,2.0,True,main,Rolling SP,2002,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2188429.568908091,0.0,7.0,False,main,Rolling SP,2002,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,9638789.975471262,0.0,10.0,False,main,Rolling SP,2002,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2003,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,0,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2003,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2003,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2003,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2003,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2003,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,5,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2003,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2003,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2003,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,8,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2254620.2523651966,0.0,3.0,True,main,Rolling SP,2003,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3007739.2802492892,0.0,4.0,False,main,Rolling SP,2003,9,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,539014.3775304683,0.0,2.0,True,main,Rolling SP,2003,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2415664.343838355,0.0,7.0,False,main,Rolling SP,2003,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10259936.472785005,0.0,10.0,False,main,Rolling SP,2003,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Rolling SP,2004,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,544642.9105562463,0.0,2.0,True,main,Rolling SP,2004,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,0,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Rolling SP,2004,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2004,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Rolling SP,2004,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2004,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Rolling SP,2004,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,581257.5750868331,0.0,3.0,True,main,Rolling SP,2004,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Rolling SP,2004,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,677370.9947008791,0.0,5.0,True,main,Rolling SP,2004,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Rolling SP,2004,5,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2004,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,5,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Rolling SP,2004,6,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,677370.9947008791,0.0,5.0,True,main,Rolling SP,2004,6,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3135129.3791928436,-6.961385643917336e-10,4.0,False,main,Rolling SP,2004,7,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,581257.5750868331,0.0,3.0,True,main,Rolling SP,2004,7,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Rolling SP,2004,8,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2004,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,8,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2325030.3003473324,0.0,3.0,True,main,Rolling SP,2004,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3135129.3791928436,0.0,4.0,False,main,Rolling SP,2004,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2004,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2540141.2301282967,0.0,7.0,False,main,Rolling SP,2004,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10731409.278936902,0.0,10.0,False,main,Rolling SP,2004,9,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,0,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Rolling SP,2005,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,522857.16911089065,0.0,1.0,True,main,Rolling SP,2005,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Rolling SP,2005,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.9687228506612662,0.03127714933873382,10843421.368223628,339151.3094767479,10.0,False,main,Rolling SP,2005,0,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,1,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Rolling SP,2005,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2005,1,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Rolling SP,2005,1,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Rolling SP,2005,1,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,2,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Rolling SP,2005,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2005,2,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Rolling SP,2005,2,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Rolling SP,2005,2,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,3,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Rolling SP,2005,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2005,3,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Rolling SP,2005,3,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Rolling SP,2005,3,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,4,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Rolling SP,2005,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2005,4,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Rolling SP,2005,4,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Rolling SP,2005,4,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,5,10
+Home down payment,FLEXIBLE,2.0,True,1.0,0.0,3251380.6189583573,0.0,4.0,False,main,Rolling SP,2005,5,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,601944.8119969125,0.0,3.0,True,main,Rolling SP,2005,5,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Rolling SP,2005,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.9712094422378161,0.028790557762183866,10843421.368223628,312188.14924154116,10.0,False,main,Rolling SP,2005,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,6,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Rolling SP,2005,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2005,6,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Rolling SP,2005,6,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Rolling SP,2005,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,7,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Rolling SP,2005,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2005,7,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Rolling SP,2005,7,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Rolling SP,2005,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,8,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Rolling SP,2005,8,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,883145.3072738635,0.0,7.0,True,main,Rolling SP,2005,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2649435.92182159,0.0,7.0,False,main,Rolling SP,2005,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.9355282072822079,0.06447179271779213,10843421.368223628,699094.8148037917,10.0,False,main,Rolling SP,2005,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2407779.24798765,0.0,3.0,True,main,Rolling SP,2005,9,10
+Home down payment,FLEXIBLE,2.0,True,1.0000000000000002,-2.220446049250313e-16,3251380.6189583573,-7.219515249975122e-10,4.0,False,main,Rolling SP,2005,9,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2005,9,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2649435.92182159,-5.882929525350611e-10,7.0,False,main,Rolling SP,2005,9,10
+Retirement corpus,RETIREMENT,3.0,True,1.0,0.0,10843421.368223628,0.0,10.0,False,main,Rolling SP,2005,9,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2487394.8841418945,5.52312614341831e-10,3.0,True,main,Rolling SP,2006,0,10
+Home down payment,FLEXIBLE,2.0,True,0.9696432920325252,0.030356707967474805,3886554.50647171,117983.00015263486,5.0,False,main,Rolling SP,2006,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2006,0,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Rolling SP,2006,0,10
+Retirement corpus,RETIREMENT,3.0,True,0.8273046160530424,0.1726953839469576,10869744.831644451,1877154.7571062965,10.0,False,main,Rolling SP,2006,0,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2487394.8841418945,5.52312614341831e-10,3.0,True,main,Rolling SP,2006,1,10
+Home down payment,FLEXIBLE,2.0,True,0.9696432920325252,0.030356707967474805,3886554.50647171,117983.00015263486,5.0,False,main,Rolling SP,2006,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2006,1,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Rolling SP,2006,1,10
+Retirement corpus,RETIREMENT,3.0,True,0.8273046160530424,0.1726953839469576,10869744.831644451,1877154.7571062965,10.0,False,main,Rolling SP,2006,1,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2487394.8841418945,5.52312614341831e-10,3.0,True,main,Rolling SP,2006,2,10
+Home down payment,FLEXIBLE,2.0,True,0.9696432920325252,0.030356707967474805,3886554.50647171,117983.00015263486,5.0,False,main,Rolling SP,2006,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2006,2,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Rolling SP,2006,2,10
+Retirement corpus,RETIREMENT,3.0,True,0.8273046160530424,0.1726953839469576,10869744.831644451,1877154.7571062965,10.0,False,main,Rolling SP,2006,2,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2487394.8841418945,5.52312614341831e-10,3.0,True,main,Rolling SP,2006,3,10
+Home down payment,FLEXIBLE,2.0,True,0.9696432920325252,0.030356707967474805,3886554.50647171,117983.00015263486,5.0,False,main,Rolling SP,2006,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2006,3,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Rolling SP,2006,3,10
+Retirement corpus,RETIREMENT,3.0,True,0.8273046160530424,0.1726953839469576,10869744.831644451,1877154.7571062965,10.0,False,main,Rolling SP,2006,3,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2487394.8841418945,5.52312614341831e-10,3.0,True,main,Rolling SP,2006,4,10
+Home down payment,FLEXIBLE,2.0,True,0.9696432920325252,0.030356707967474805,3886554.50647171,117983.00015263486,5.0,False,main,Rolling SP,2006,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2006,4,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Rolling SP,2006,4,10
+Retirement corpus,RETIREMENT,3.0,True,0.8273046160530424,0.1726953839469576,10869744.831644451,1877154.7571062965,10.0,False,main,Rolling SP,2006,4,10
+Child education,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2487394.8841418945,5.52312614341831e-10,3.0,True,main,Rolling SP,2006,5,10
+Home down payment,FLEXIBLE,2.0,True,0.8694280221611443,0.13057197783885566,3886554.50647171,507475.10888852866,5.0,False,main,Rolling SP,2006,5,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,777310.901294342,0.0,5.0,True,main,Rolling SP,2006,5,10
+Child marriage,FIXED,1.5,True,0.9999999999999999,1.1102230246251565e-16,2806374.837277982,3.1157019600746926e-10,7.0,False,main,Rolling SP,2006,5,10
+Retirement corpus,RETIREMENT,3.0,True,0.7801535731817731,0.21984642681822686,10869744.831644451,2389674.5616629217,10.0,False,main,Rolling SP,2006,5,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Rolling SP,2006,6,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3886554.50647171,4.314942299545554e-10,5.0,False,main,Rolling SP,2006,6,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2006,6,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2806374.837277982,-6.231403920149385e-10,7.0,False,main,Rolling SP,2006,6,10
+Retirement corpus,RETIREMENT,3.0,True,0.845988194261007,0.15401180573899298,10869744.831644451,1674069.0294436482,10.0,False,main,Rolling SP,2006,6,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Rolling SP,2006,7,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3886554.50647171,4.314942299545554e-10,5.0,False,main,Rolling SP,2006,7,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,main,Rolling SP,2006,7,10
+Child marriage,FIXED,1.5,True,1.0000000000000002,-2.220446049250313e-16,2806374.837277982,-6.231403920149385e-10,7.0,False,main,Rolling SP,2006,7,10
+Retirement corpus,RETIREMENT,3.0,True,0.845988194261007,0.15401180573899298,10869744.831644451,1674069.0294436482,10.0,False,main,Rolling SP,2006,7,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Rolling SP,2006,8,10
+Home down payment,FLEXIBLE,2.0,True,0.9999999999999999,1.1102230246251565e-16,3886554.50647171,4.314942299545554e-10,5.0,False,main,Rolling SP,2006,8,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,844537.8197411316,0.0,6.0,True,main,Rolling SP,2006,8,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Rolling SP,2006,8,10
+Retirement corpus,RETIREMENT,3.0,True,0.7631607342380637,0.23683926576193626,10869744.831644451,2574382.384946273,10.0,False,main,Rolling SP,2006,8,10
+Child education,FIXED,3.0,True,1.0,0.0,2487394.8841418945,0.0,3.0,True,main,Rolling SP,2006,9,10
+Home down payment,FLEXIBLE,2.0,True,0.9295190295214714,0.07048097047852864,3886554.50647171,273928.13343382505,5.0,False,main,Rolling SP,2006,9,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,621848.7210354736,-1.3807815358545775e-10,3.0,True,main,Rolling SP,2006,9,10
+Child marriage,FIXED,1.5,True,1.0,0.0,2806374.837277982,0.0,7.0,False,main,Rolling SP,2006,9,10
+Retirement corpus,RETIREMENT,3.0,True,0.780016326019013,0.21998367398098695,10869744.831644451,2391166.403300991,10.0,False,main,Rolling SP,2006,9,10

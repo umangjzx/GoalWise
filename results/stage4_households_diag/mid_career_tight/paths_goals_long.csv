@@ -1,0 +1,1126 @@
+goal,type,priority,needed,funded,shortfall_frac,amount_due,shortfall_rupees,paid_year,high_priority,group,strategy,start,draw,K
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2481751.5908253063,-5.510595515068731e-10,2.0,True,mid_career_tight,Fixed 60/40,2008,0,10
+Education child 2,FIXED,3.0,True,0.9044242463655047,0.09557575363449533,4375276.482235818,418170.3471489719,6.0,True,mid_career_tight,Fixed 60/40,2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2008,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1950123.2320822503,0.0,5.0,False,mid_career_tight,Fixed 60/40,2008,0,10
+Early retirement,RETIREMENT,2.5,True,0.2538154859721272,0.7461845140278728,17379238.31073613,12968118.493071228,10.0,False,mid_career_tight,Fixed 60/40,2008,0,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2481751.5908253063,-5.510595515068731e-10,2.0,True,mid_career_tight,Fixed 60/40,2008,1,10
+Education child 2,FIXED,3.0,True,0.9044242463655047,0.09557575363449533,4375276.482235818,418170.3471489719,6.0,True,mid_career_tight,Fixed 60/40,2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2008,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1950123.2320822503,0.0,5.0,False,mid_career_tight,Fixed 60/40,2008,1,10
+Early retirement,RETIREMENT,2.5,True,0.2538154859721272,0.7461845140278728,17379238.31073613,12968118.493071228,10.0,False,mid_career_tight,Fixed 60/40,2008,1,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2481751.5908253063,-5.510595515068731e-10,2.0,True,mid_career_tight,Fixed 60/40,2008,2,10
+Education child 2,FIXED,3.0,True,0.9044242463655047,0.09557575363449533,4375276.482235818,418170.3471489719,6.0,True,mid_career_tight,Fixed 60/40,2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2008,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1950123.2320822503,0.0,5.0,False,mid_career_tight,Fixed 60/40,2008,2,10
+Early retirement,RETIREMENT,2.5,True,0.2538154859721272,0.7461845140278728,17379238.31073613,12968118.493071228,10.0,False,mid_career_tight,Fixed 60/40,2008,2,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2481751.5908253063,-5.510595515068731e-10,2.0,True,mid_career_tight,Fixed 60/40,2008,3,10
+Education child 2,FIXED,3.0,True,0.6195422045924036,0.3804577954075964,4375276.482235818,1664608.044730143,6.0,True,mid_career_tight,Fixed 60/40,2008,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,992700.6363301225,0.0,2.0,True,mid_career_tight,Fixed 60/40,2008,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1950123.2320822503,0.0,5.0,False,mid_career_tight,Fixed 60/40,2008,3,10
+Early retirement,RETIREMENT,2.5,True,0.2538154859721272,0.7461845140278728,17379238.31073613,12968118.493071228,10.0,False,mid_career_tight,Fixed 60/40,2008,3,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2481751.5908253063,-5.510595515068731e-10,2.0,True,mid_career_tight,Fixed 60/40,2008,4,10
+Education child 2,FIXED,3.0,True,0.9044242463655047,0.09557575363449533,4375276.482235818,418170.3471489719,6.0,True,mid_career_tight,Fixed 60/40,2008,4,10
+Medical emergency,RANDOM,2.5,True,0.6237723822467075,0.3762276177532925,1446325.9052049483,544147.7498101321,7.0,True,mid_career_tight,Fixed 60/40,2008,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1950123.2320822503,0.0,5.0,False,mid_career_tight,Fixed 60/40,2008,4,10
+Early retirement,RETIREMENT,2.5,True,0.191697241290212,0.808302758709788,17379238.31073613,14047686.27084285,10.0,False,mid_career_tight,Fixed 60/40,2008,4,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,Fixed 60/40,2009,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,Fixed 60/40,2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2009,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2035324.3932521103,0.0,5.0,False,mid_career_tight,Fixed 60/40,2009,0,10
+Early retirement,RETIREMENT,2.5,True,0.3405883211497171,0.6594116788502828,16547182.71097557,10911405.531686775,10.0,False,mid_career_tight,Fixed 60/40,2009,0,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,Fixed 60/40,2009,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,Fixed 60/40,2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2009,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2035324.3932521103,0.0,5.0,False,mid_career_tight,Fixed 60/40,2009,1,10
+Early retirement,RETIREMENT,2.5,True,0.3405883211497171,0.6594116788502828,16547182.71097557,10911405.531686775,10.0,False,mid_career_tight,Fixed 60/40,2009,1,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,Fixed 60/40,2009,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,Fixed 60/40,2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2009,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2035324.3932521103,0.0,5.0,False,mid_career_tight,Fixed 60/40,2009,2,10
+Early retirement,RETIREMENT,2.5,True,0.3405883211497171,0.6594116788502828,16547182.71097557,10911405.531686775,10.0,False,mid_career_tight,Fixed 60/40,2009,2,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,Fixed 60/40,2009,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,Fixed 60/40,2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2009,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2035324.3932521103,0.0,5.0,False,mid_career_tight,Fixed 60/40,2009,3,10
+Early retirement,RETIREMENT,2.5,True,0.3405883211497171,0.6594116788502828,16547182.71097557,10911405.531686775,10.0,False,mid_career_tight,Fixed 60/40,2009,3,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,Fixed 60/40,2009,4,10
+Education child 2,FIXED,3.0,True,0.8289869527078968,0.1710130472921032,4342995.249432601,742708.8519805969,6.0,True,mid_career_tight,Fixed 60/40,2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,mid_career_tight,Fixed 60/40,2009,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2035324.3932521103,0.0,5.0,False,mid_career_tight,Fixed 60/40,2009,4,10
+Early retirement,RETIREMENT,2.5,True,0.2746786454533348,0.7253213545466652,16547182.71097557,12002024.977855962,10.0,False,mid_career_tight,Fixed 60/40,2009,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,Fixed 60/40,2010,0,10
+Education child 2,FIXED,3.0,True,0.9733678971101838,0.02663210288981621,3995036.8381542834,106396.23212233091,6.0,True,mid_career_tight,Fixed 60/40,2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2010,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,Fixed 60/40,2010,0,10
+Early retirement,RETIREMENT,2.5,True,0.251701255524447,0.748298744475553,15247146.853550633,11409420.847346317,10.0,False,mid_career_tight,Fixed 60/40,2010,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,Fixed 60/40,2010,1,10
+Education child 2,FIXED,3.0,True,0.9733678971101838,0.02663210288981621,3995036.8381542834,106396.23212233091,6.0,True,mid_career_tight,Fixed 60/40,2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2010,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,Fixed 60/40,2010,1,10
+Early retirement,RETIREMENT,2.5,True,0.251701255524447,0.748298744475553,15247146.853550633,11409420.847346317,10.0,False,mid_career_tight,Fixed 60/40,2010,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,Fixed 60/40,2010,2,10
+Education child 2,FIXED,3.0,True,0.9733678971101838,0.02663210288981621,3995036.8381542834,106396.23212233091,6.0,True,mid_career_tight,Fixed 60/40,2010,2,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1227492.5883239692,1227492.5883239692,6.0,True,mid_career_tight,Fixed 60/40,2010,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,Fixed 60/40,2010,2,10
+Early retirement,RETIREMENT,2.5,True,0.251701255524447,0.748298744475553,15247146.853550633,11409420.847346317,10.0,False,mid_career_tight,Fixed 60/40,2010,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,Fixed 60/40,2010,3,10
+Education child 2,FIXED,3.0,True,0.9733678971101838,0.02663210288981621,3995036.8381542834,106396.23212233091,6.0,True,mid_career_tight,Fixed 60/40,2010,3,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1227492.5883239692,1227492.5883239692,6.0,True,mid_career_tight,Fixed 60/40,2010,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,Fixed 60/40,2010,3,10
+Early retirement,RETIREMENT,2.5,True,0.251701255524447,0.748298744475553,15247146.853550633,11409420.847346317,10.0,False,mid_career_tight,Fixed 60/40,2010,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,Fixed 60/40,2010,4,10
+Education child 2,FIXED,3.0,True,0.9733678971101838,0.02663210288981621,3995036.8381542834,106396.23212233091,6.0,True,mid_career_tight,Fixed 60/40,2010,4,10
+Medical emergency,RANDOM,2.5,True,0.7067966099295455,0.2932033900704545,1276432.4881025485,374254.3327077323,7.0,True,mid_career_tight,Fixed 60/40,2010,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,Fixed 60/40,2010,4,10
+Early retirement,RETIREMENT,2.5,True,0.18936408332930627,0.8106359166706938,15247146.853550633,12359884.866240703,10.0,False,mid_career_tight,Fixed 60/40,2010,4,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,Fixed 60/40,2011,0,10
+Education child 2,FIXED,3.0,True,0.6502654980410851,0.34973450195891487,3870726.1573627456,1353726.4848646042,6.0,True,mid_career_tight,Fixed 60/40,2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,962763.5763604797,0.0,2.0,True,mid_career_tight,Fixed 60/40,2011,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1796551.354891792,0.0,5.0,False,mid_career_tight,Fixed 60/40,2011,0,10
+Early retirement,RETIREMENT,2.5,True,0.3332462960213376,0.6667537039786624,14784035.607298974,9857310.500919025,10.0,False,mid_career_tight,Fixed 60/40,2011,0,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,Fixed 60/40,2011,1,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3870726.1573627456,4.297369301922977e-10,6.0,True,mid_career_tight,Fixed 60/40,2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1341811.5811620795,0.0,8.0,True,mid_career_tight,Fixed 60/40,2011,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1796551.354891792,0.0,5.0,False,mid_career_tight,Fixed 60/40,2011,1,10
+Early retirement,RETIREMENT,2.5,True,0.2274529326866286,0.7725470673133714,14784035.607298974,11421363.35147528,10.0,False,mid_career_tight,Fixed 60/40,2011,1,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,Fixed 60/40,2011,2,10
+Education child 2,FIXED,3.0,True,0.6502654980410851,0.34973450195891487,3870726.1573627456,1353726.4848646042,6.0,True,mid_career_tight,Fixed 60/40,2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,962763.5763604797,0.0,2.0,True,mid_career_tight,Fixed 60/40,2011,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1796551.354891792,0.0,5.0,False,mid_career_tight,Fixed 60/40,2011,2,10
+Early retirement,RETIREMENT,2.5,True,0.3332462960213376,0.6667537039786624,14784035.607298974,9857310.500919025,10.0,False,mid_career_tight,Fixed 60/40,2011,2,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,Fixed 60/40,2011,3,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3870726.1573627456,4.297369301922977e-10,6.0,True,mid_career_tight,Fixed 60/40,2011,3,10
+Medical emergency,RANDOM,2.5,True,0.7946202092826028,0.2053797907173972,1232594.359439585,253149.9715811462,7.0,True,mid_career_tight,Fixed 60/40,2011,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1796551.354891792,0.0,5.0,False,mid_career_tight,Fixed 60/40,2011,3,10
+Early retirement,RETIREMENT,2.5,True,0.24920193664337192,0.750798063356628,14784035.607298974,11099825.3025555,10.0,False,mid_career_tight,Fixed 60/40,2011,3,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,Fixed 60/40,2011,4,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3870726.1573627456,4.297369301922977e-10,6.0,True,mid_career_tight,Fixed 60/40,2011,4,10
+Medical emergency,RANDOM,2.5,True,0.7946202092826028,0.2053797907173972,1232594.359439585,253149.9715811462,7.0,True,mid_career_tight,Fixed 60/40,2011,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1796551.354891792,0.0,5.0,False,mid_career_tight,Fixed 60/40,2011,4,10
+Early retirement,RETIREMENT,2.5,True,0.24920193664337192,0.750798063356628,14784035.607298974,11099825.3025555,10.0,False,mid_career_tight,Fixed 60/40,2011,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,Fixed 60/40,2012,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3722366.756983897,0.0,6.0,True,mid_career_tight,Fixed 60/40,2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2012,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1735623.5935715083,0.0,5.0,False,mid_career_tight,Fixed 60/40,2012,0,10
+Early retirement,RETIREMENT,2.5,True,0.44093610291867247,0.5590638970813275,14553104.90202414,8136115.541158987,10.0,False,mid_career_tight,Fixed 60/40,2012,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,Fixed 60/40,2012,1,10
+Education child 2,FIXED,3.0,True,0.9335767770149215,0.06642322298507852,3722366.756983897,247251.597131385,6.0,True,mid_career_tight,Fixed 60/40,2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1079569.6652944083,0.0,5.0,True,mid_career_tight,Fixed 60/40,2012,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1735623.5935715083,0.0,5.0,False,mid_career_tight,Fixed 60/40,2012,1,10
+Early retirement,RETIREMENT,2.5,True,0.3409440645208899,0.6590559354791101,14553104.90202414,9591310.165329143,10.0,False,mid_career_tight,Fixed 60/40,2012,1,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2385722.9000411816,-5.297368988002441e-10,2.0,True,mid_career_tight,Fixed 60/40,2012,2,10
+Education child 2,FIXED,3.0,True,0.8667280392958638,0.13327196070413616,3722366.756983897,496087.1161631407,6.0,True,mid_career_tight,Fixed 60/40,2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,886125.6485867247,0.0,1.0,True,mid_career_tight,Fixed 60/40,2012,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1735623.5935715083,0.0,5.0,False,mid_career_tight,Fixed 60/40,2012,2,10
+Early retirement,RETIREMENT,2.5,True,0.3409440645208899,0.6590559354791101,14553104.90202414,9591310.165329143,10.0,False,mid_career_tight,Fixed 60/40,2012,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,Fixed 60/40,2012,3,10
+Education child 2,FIXED,3.0,True,0.9291525547224421,0.07084744527755793,3722366.756983897,263720.1751184174,6.0,True,mid_career_tight,Fixed 60/40,2012,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,985804.2248815136,0.0,3.0,True,mid_career_tight,Fixed 60/40,2012,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1735623.5935715083,0.0,5.0,False,mid_career_tight,Fixed 60/40,2012,3,10
+Early retirement,RETIREMENT,2.5,True,0.3409440645208899,0.6590559354791101,14553104.90202414,9591310.165329143,10.0,False,mid_career_tight,Fixed 60/40,2012,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,Fixed 60/40,2012,4,10
+Education child 2,FIXED,3.0,True,0.8867422075358973,0.11325779246410272,3722366.756983897,421587.0416377573,6.0,True,mid_career_tight,Fixed 60/40,2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,939343.8715237731,-2.0857623884124556e-10,2.0,True,mid_career_tight,Fixed 60/40,2012,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1735623.5935715083,0.0,5.0,False,mid_career_tight,Fixed 60/40,2012,4,10
+Early retirement,RETIREMENT,2.5,True,0.3409440645208899,0.6590559354791101,14553104.90202414,9591310.165329143,10.0,False,mid_career_tight,Fixed 60/40,2012,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,Fixed 60/40,2013,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,Fixed 60/40,2013,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,974642.5166825547,0.0,4.0,True,mid_career_tight,Fixed 60/40,2013,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1697211.1553784858,0.0,5.0,False,mid_career_tight,Fixed 60/40,2013,0,10
+Early retirement,RETIREMENT,2.5,True,0.37109594069206914,0.6289040593079309,13882925.546035962,8731028.23097179,10.0,False,mid_career_tight,Fixed 60/40,2013,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,Fixed 60/40,2013,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,Fixed 60/40,2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1406291.706387035,0.0,10.0,True,mid_career_tight,Fixed 60/40,2013,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1697211.1553784858,-3.768565804703718e-10,5.0,False,mid_career_tight,Fixed 60/40,2013,1,10
+Early retirement,RETIREMENT,2.5,True,0.3908862068040016,0.6091137931959985,13882925.546035962,8456281.440003593,10.0,False,mid_career_tight,Fixed 60/40,2013,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,Fixed 60/40,2013,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,Fixed 60/40,2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1114966.6348903717,0.0,6.0,True,mid_career_tight,Fixed 60/40,2013,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1697211.1553784858,-3.768565804703718e-10,5.0,False,mid_career_tight,Fixed 60/40,2013,2,10
+Early retirement,RETIREMENT,2.5,True,0.3759250428955875,0.6240749571044125,13882925.546035962,8663986.164626146,10.0,False,mid_career_tight,Fixed 60/40,2013,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,Fixed 60/40,2013,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,Fixed 60/40,2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2013,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1697211.1553784858,-3.768565804703718e-10,5.0,False,mid_career_tight,Fixed 60/40,2013,3,10
+Early retirement,RETIREMENT,2.5,True,0.49218270239664536,0.5078172976033546,13882925.546035962,7049989.733616558,10.0,False,mid_career_tight,Fixed 60/40,2013,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,Fixed 60/40,2013,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,Fixed 60/40,2013,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,937273.5938989515,0.0,3.0,True,mid_career_tight,Fixed 60/40,2013,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1697211.1553784858,0.0,5.0,False,mid_career_tight,Fixed 60/40,2013,4,10
+Early retirement,RETIREMENT,2.5,True,0.3598131233026681,0.6401868766973319,13882925.546035962,8887666.744738363,10.0,False,mid_career_tight,Fixed 60/40,2013,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,Fixed 60/40,2014,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,Fixed 60/40,2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2014,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,Fixed 60/40,2014,0,10
+Early retirement,RETIREMENT,2.5,True,0.4321522716716521,0.5678477283283478,13447741.194057906,7636269.2881933255,10.0,False,mid_career_tight,Fixed 60/40,2014,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,Fixed 60/40,2014,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,Fixed 60/40,2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2014,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,Fixed 60/40,2014,1,10
+Early retirement,RETIREMENT,2.5,True,0.4321522716716521,0.5678477283283478,13447741.194057906,7636269.2881933255,10.0,False,mid_career_tight,Fixed 60/40,2014,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,Fixed 60/40,2014,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,Fixed 60/40,2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2014,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,Fixed 60/40,2014,2,10
+Early retirement,RETIREMENT,2.5,True,0.4321522716716521,0.5678477283283478,13447741.194057906,7636269.2881933255,10.0,False,mid_career_tight,Fixed 60/40,2014,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,Fixed 60/40,2014,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,Fixed 60/40,2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2014,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,Fixed 60/40,2014,3,10
+Early retirement,RETIREMENT,2.5,True,0.4321522716716521,0.5678477283283478,13447741.194057906,7636269.2881933255,10.0,False,mid_career_tight,Fixed 60/40,2014,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,Fixed 60/40,2014,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,Fixed 60/40,2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2014,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,Fixed 60/40,2014,4,10
+Early retirement,RETIREMENT,2.5,True,0.4321522716716521,0.5678477283283478,13447741.194057906,7636269.2881933255,10.0,False,mid_career_tight,Fixed 60/40,2014,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,Fixed 60/40,2015,0,10
+Education child 2,FIXED,3.0,True,0.9879945146687393,0.012005485331260668,3334721.065778518,40034.94483904994,6.0,True,mid_career_tight,Fixed 60/40,2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1044044.5586975153,0.0,5.0,True,mid_career_tight,Fixed 60/40,2015,0,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999999,1.1102230246251565e-16,1563237.7740303543,1.735542569692277e-10,5.0,False,mid_career_tight,Fixed 60/40,2015,0,10
+Early retirement,RETIREMENT,2.5,True,0.33805794909740605,0.661942050902594,13236580.74588841,8761849.40587116,10.0,False,mid_career_tight,Fixed 60/40,2015,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,Fixed 60/40,2015,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3334721.065778518,0.0,6.0,True,mid_career_tight,Fixed 60/40,2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1108483.2904884322,0.0,6.0,True,mid_career_tight,Fixed 60/40,2015,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1563237.7740303543,0.0,5.0,False,mid_career_tight,Fixed 60/40,2015,1,10
+Early retirement,RETIREMENT,2.5,True,0.3736946061088376,0.6263053938911625,13236580.74588841,8290141.917825818,10.0,False,mid_career_tight,Fixed 60/40,2015,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,Fixed 60/40,2015,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3334721.065778518,0.0,6.0,True,mid_career_tight,Fixed 60/40,2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2015,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1563237.7740303543,0.0,5.0,False,mid_career_tight,Fixed 60/40,2015,2,10
+Early retirement,RETIREMENT,2.5,True,0.494376837737233,0.5056231622627669,13236580.74588841,6692721.814282552,10.0,False,mid_career_tight,Fixed 60/40,2015,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,Fixed 60/40,2015,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3334721.065778518,0.0,6.0,True,mid_career_tight,Fixed 60/40,2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1002227.9348757499,0.0,4.0,True,mid_career_tight,Fixed 60/40,2015,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1563237.7740303543,0.0,5.0,False,mid_career_tight,Fixed 60/40,2015,3,10
+Early retirement,RETIREMENT,2.5,True,0.35838679460489115,0.6416132053951089,13236580.74588841,8492765.000840645,10.0,False,mid_career_tight,Fixed 60/40,2015,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,Fixed 60/40,2015,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3334721.065778518,0.0,6.0,True,mid_career_tight,Fixed 60/40,2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,920651.2425021424,0.0,3.0,True,mid_career_tight,Fixed 60/40,2015,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1563237.7740303543,0.0,5.0,False,mid_career_tight,Fixed 60/40,2015,4,10
+Early retirement,RETIREMENT,2.5,True,0.356207428144575,0.6437925718554249,13236580.74588841,8521612.360967498,10.0,False,mid_career_tight,Fixed 60/40,2015,4,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2203309.6926713944,-4.892330302367119e-10,2.0,True,mid_career_tight,Fixed 60/40,2016,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3270291.5681639076,0.0,6.0,True,mid_career_tight,Fixed 60/40,2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1331063.8791785697,0.0,10.0,True,mid_career_tight,Fixed 60/40,2016,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1536269.01521217,0.0,5.0,False,mid_career_tight,Fixed 60/40,2016,0,10
+Early retirement,RETIREMENT,2.5,True,0.4709863083649083,0.5290136916350917,13056946.512754666,6907303.476194283,10.0,False,mid_career_tight,Fixed 60/40,2016,0,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2203309.6926713944,-4.892330302367119e-10,2.0,True,mid_career_tight,Fixed 60/40,2016,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3270291.5681639076,0.0,6.0,True,mid_career_tight,Fixed 60/40,2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,831895.8502847842,-1.847179854152579e-10,1.0,True,mid_career_tight,Fixed 60/40,2016,1,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999999,1.1102230246251565e-16,1536269.01521217,1.705601232706766e-10,5.0,False,mid_career_tight,Fixed 60/40,2016,1,10
+Early retirement,RETIREMENT,2.5,True,0.4364298258351107,0.5635701741648893,13056946.512754666,7358505.620254791,10.0,False,mid_career_tight,Fixed 60/40,2016,1,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2203309.6926713944,-4.892330302367119e-10,2.0,True,mid_career_tight,Fixed 60/40,2016,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3270291.5681639076,0.0,6.0,True,mid_career_tight,Fixed 60/40,2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1200325.4678600486,0.0,7.0,True,mid_career_tight,Fixed 60/40,2016,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1536269.01521217,0.0,5.0,False,mid_career_tight,Fixed 60/40,2016,2,10
+Early retirement,RETIREMENT,2.5,True,0.45883245011486307,0.5411675498851369,13056946.512754666,7065995.753288725,10.0,False,mid_career_tight,Fixed 60/40,2016,2,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2203309.6926713944,-4.892330302367119e-10,2.0,True,mid_career_tight,Fixed 60/40,2016,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3270291.5681639076,0.0,6.0,True,mid_career_tight,Fixed 60/40,2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,831895.8502847842,-1.847179854152579e-10,1.0,True,mid_career_tight,Fixed 60/40,2016,3,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999999,1.1102230246251565e-16,1536269.01521217,1.705601232706766e-10,5.0,False,mid_career_tight,Fixed 60/40,2016,3,10
+Early retirement,RETIREMENT,2.5,True,0.4364298258351107,0.5635701741648893,13056946.512754666,7358505.620254791,10.0,False,mid_career_tight,Fixed 60/40,2016,3,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2203309.6926713944,-4.892330302367119e-10,2.0,True,mid_career_tight,Fixed 60/40,2016,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3270291.5681639076,0.0,6.0,True,mid_career_tight,Fixed 60/40,2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,Fixed 60/40,2016,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1536269.01521217,0.0,5.0,False,mid_career_tight,Fixed 60/40,2016,4,10
+Early retirement,RETIREMENT,2.5,True,0.5729292762616,0.42707072373840005,13056946.512754666,5576239.597015713,10.0,False,mid_career_tight,Fixed 60/40,2016,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,0,10
+Education child 2,FIXED,3.0,True,0.9258638017486747,0.07413619825132534,4375276.482235818,324366.36469139595,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2008,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,0,10
+Early retirement,RETIREMENT,2.5,True,0.4123741641477046,0.5876258358522954,17379238.31073613,10212489.438822554,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,1,10
+Education child 2,FIXED,3.0,True,0.9258638017486747,0.07413619825132534,4375276.482235818,324366.36469139595,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2008,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,1,10
+Early retirement,RETIREMENT,2.5,True,0.4123741641477046,0.5876258358522954,17379238.31073613,10212489.438822554,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,2,10
+Education child 2,FIXED,3.0,True,0.9258638017486747,0.07413619825132534,4375276.482235818,324366.36469139595,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2008,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,2,10
+Early retirement,RETIREMENT,2.5,True,0.4123741641477046,0.5876258358522954,17379238.31073613,10212489.438822554,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,2,10
+Education child 1,FIXED,3.0,True,0.7499999999999997,0.25000000000000033,2481751.5908253063,620437.8977063274,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,3,10
+Education child 2,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,4375276.482235818,1093819.1205589555,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,3,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,992700.6363301225,-2.2042382060274923e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,3,10
+Early retirement,RETIREMENT,2.5,True,0.4454340863714436,0.5545659136285563,17379238.31073613,9637933.17196179,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,4,10
+Education child 2,FIXED,3.0,True,0.9258638017486747,0.07413619825132534,4375276.482235818,324366.36469139595,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1446325.9052049483,0.0,7.0,True,mid_career_tight,"SP: long-run, wealth 5",2008,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,4,10
+Early retirement,RETIREMENT,2.5,True,0.31256320451368513,0.6874367954863149,17379238.31073613,11947127.892325442,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2008,4,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2009,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,0,10
+Early retirement,RETIREMENT,2.5,True,0.6384731869351623,0.3615268130648377,16547182.71097557,5982250.2307005795,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,0,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2009,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,1,10
+Early retirement,RETIREMENT,2.5,True,0.6384731869351623,0.3615268130648377,16547182.71097557,5982250.2307005795,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,1,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2009,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,2,10
+Early retirement,RETIREMENT,2.5,True,0.6384731869351623,0.3615268130648377,16547182.71097557,5982250.2307005795,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,2,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2009,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,3,10
+Early retirement,RETIREMENT,2.5,True,0.6384731869351623,0.3615268130648377,16547182.71097557,5982250.2307005795,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,3,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2499999.9999999995,-5.551115123125782e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,mid_career_tight,"SP: long-run, wealth 5",2009,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,4,10
+Early retirement,RETIREMENT,2.5,True,0.5113338278039093,0.48866617219609065,16547182.71097557,8086048.436001763,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2009,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,0,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3995036.8381542834,4.4353818819445705e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2010,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,0,10
+Early retirement,RETIREMENT,2.5,True,0.3752347004394904,0.6247652995605095,15247146.853550633,9525888.271401642,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,1,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3995036.8381542834,4.4353818819445705e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2010,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,1,10
+Early retirement,RETIREMENT,2.5,True,0.3752347004394904,0.6247652995605095,15247146.853550633,9525888.271401642,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,2,10
+Education child 2,FIXED,3.0,True,0.9636413468932205,0.03635865310677955,3995036.8381542834,145254.158547257,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1227492.5883239692,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,2,10
+Early retirement,RETIREMENT,2.5,True,0.2939029381766901,0.7060970618233099,15247146.853550633,10765965.594480626,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,3,10
+Education child 2,FIXED,3.0,True,0.9636413468932205,0.03635865310677955,3995036.8381542834,145254.158547257,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1227492.5883239692,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,3,10
+Early retirement,RETIREMENT,2.5,True,0.2939029381766901,0.7060970618233099,15247146.853550633,10765965.594480626,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,4,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3995036.8381542834,4.4353818819445705e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1276432.4881025485,0.0,7.0,True,mid_career_tight,"SP: long-run, wealth 5",2010,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,4,10
+Early retirement,RETIREMENT,2.5,True,0.2944222292595681,0.7055777707404318,15247146.853550633,10758047.887080245,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2010,4,10
+Education child 1,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,2406908.9409011994,601727.2352253004,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3870726.1573627456,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,0,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,962763.5763604797,-2.1377645794917293e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,0,10
+Early retirement,RETIREMENT,2.5,True,0.5262240984873671,0.47377590151263294,14784035.607298974,7004319.7978429375,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,0,10
+Education child 1,FIXED,3.0,True,0.9031109448900412,0.09688905510995882,2406908.9409011994,233203.13301962893,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3870726.1573627456,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1341811.5811620795,0.0,8.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,1,10
+Early retirement,RETIREMENT,2.5,True,0.5101438741745353,0.48985612582546467,14784035.607298974,7242050.406657197,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,1,10
+Education child 1,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,2406908.9409011994,601727.2352253004,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3870726.1573627456,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,2,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,962763.5763604797,-2.1377645794917293e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,2,10
+Early retirement,RETIREMENT,2.5,True,0.5262240984873671,0.47377590151263294,14784035.607298974,7004319.7978429375,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,2,10
+Education child 1,FIXED,3.0,True,0.9031109448900412,0.09688905510995882,2406908.9409011994,233203.13301962893,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3870726.1573627456,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1232594.359439585,0.0,7.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,3,10
+Early retirement,RETIREMENT,2.5,True,0.5043435296461071,0.49565647035389293,14784035.607298974,7327802.906700081,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,3,10
+Education child 1,FIXED,3.0,True,0.9031109448900412,0.09688905510995882,2406908.9409011994,233203.13301962893,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3870726.1573627456,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1232594.359439585,0.0,7.0,True,mid_career_tight,"SP: long-run, wealth 5",2011,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,4,10
+Early retirement,RETIREMENT,2.5,True,0.5043435296461071,0.49565647035389293,14784035.607298974,7327802.906700081,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2011,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3722366.756983897,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2012,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1735623.5935715083,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,0,10
+Early retirement,RETIREMENT,2.5,True,0.5022484924567158,0.49775150754328423,14553104.90202414,7243829.904418075,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,1,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3722366.756983897,930591.6892459748,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1079569.6652944083,0.0,5.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,1,10
+Home renovation,FLEXIBLE,1.5,True,0.7401463610072166,0.25985363899278335,1735623.5935715083,451008.10671128804,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,1,10
+Early retirement,RETIREMENT,2.5,True,0.52781036531333,0.47218963468666997,14553104.90202414,6871825.287243565,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,1,10
+Education child 1,FIXED,3.0,True,0.7511935605483131,0.2488064394516869,2385722.9000411816,593583.2202775992,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,2,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3722366.756983897,4.1326572797027974e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,886125.6485867247,0.0,1.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,2,10
+Early retirement,RETIREMENT,2.5,True,0.6520935964748932,0.3479064035251068,14553104.90202414,5063118.386586821,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,3,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3722366.756983897,4.1326572797027974e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,985804.2248815136,0.0,3.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,3,10
+Early retirement,RETIREMENT,2.5,True,0.5878065764123609,0.4121934235876391,14553104.90202414,5998694.133395384,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,3,10
+Education child 1,FIXED,3.0,True,0.8824857133377815,0.11751428666221853,2385722.9000411816,280356.5247720587,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,4,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3722366.756983897,4.1326572797027974e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,939343.8715237731,-2.0857623884124556e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2012,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,4,10
+Early retirement,RETIREMENT,2.5,True,0.6095745550120791,0.39042544498792087,14553104.90202414,5681902.457328668,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2012,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,974642.5166825547,0.0,4.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,0,10
+Early retirement,RETIREMENT,2.5,True,0.6350145103678788,0.3649854896321212,13882925.546035962,5067066.377946219,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1406291.706387035,0.0,10.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1697211.1553784858,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,1,10
+Early retirement,RETIREMENT,2.5,True,0.4572801591513554,0.5427198408486447,13882925.546035962,7534539.14285822,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1114966.6348903717,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1697211.1553784858,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,2,10
+Early retirement,RETIREMENT,2.5,True,0.43896164484258765,0.5610383551574123,13882925.546035962,7788853.713120836,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2013,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1697211.1553784858,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,3,10
+Early retirement,RETIREMENT,2.5,True,0.5585766547439992,0.4414233452560008,13882925.546035962,6128247.436471186,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,4,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3612980.769230769,-8.022428875055818e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,937273.5938989515,0.0,3.0,True,mid_career_tight,"SP: long-run, wealth 5",2013,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,4,10
+Early retirement,RETIREMENT,2.5,True,0.6177357826485587,0.38226421735144134,13882925.546035962,5306945.668403769,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2013,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,0,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3484374.999999999,871093.7499999994,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2014,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,0,10
+Early retirement,RETIREMENT,2.5,True,0.5996371091700968,0.4003628908299032,13447741.194057906,5383976.539585398,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,1,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3484374.999999999,871093.7499999994,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2014,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,1,10
+Early retirement,RETIREMENT,2.5,True,0.5996371091700968,0.4003628908299032,13447741.194057906,5383976.539585398,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,2,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3484374.999999999,871093.7499999994,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2014,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,2,10
+Early retirement,RETIREMENT,2.5,True,0.5996371091700968,0.4003628908299032,13447741.194057906,5383976.539585398,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,3,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3484374.999999999,871093.7499999994,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2014,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,3,10
+Early retirement,RETIREMENT,2.5,True,0.5996371091700968,0.4003628908299032,13447741.194057906,5383976.539585398,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2266071.4285714286,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,4,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3484374.999999999,871093.7499999994,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2014,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,4,10
+Early retirement,RETIREMENT,2.5,True,0.5996371091700968,0.4003628908299032,13447741.194057906,5383976.539585398,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2014,4,10
+Education child 1,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2228143.2139883433,4.947471796664312e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3334721.065778518,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1044044.5586975153,0.0,5.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1672512.6475548062,0.0,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,0,10
+Early retirement,RETIREMENT,2.5,True,0.4484548791750608,0.5515451208249391,13236580.74588841,7300571.526800086,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,0,10
+Education child 1,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2228143.2139883433,4.947471796664312e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,1,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3334721.065778518,3.702284107929852e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,1,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,1108483.2904884322,2.4613273430250263e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1672512.6475548062,-3.7137241005842507e-10,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,1,10
+Early retirement,RETIREMENT,2.5,True,0.5053338926706847,0.49466610732931526,13236580.74588841,6547687.871918784,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,1,10
+Education child 1,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2228143.2139883433,4.947471796664312e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,2,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3334721.065778518,3.702284107929852e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2015,2,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999999,1.1102230246251565e-16,1672512.6475548062,1.8568620502921254e-10,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,2,10
+Early retirement,RETIREMENT,2.5,True,0.638917816522694,0.36108218347730603,13236580.74588841,4779493.477499055,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,2,10
+Education child 1,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2228143.2139883433,4.947471796664312e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3334721.065778518,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1002227.9348757499,0.0,4.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1672512.6475548062,0.0,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,3,10
+Early retirement,RETIREMENT,2.5,True,0.5034939334055759,0.4965060665944241,13236580.74588841,6572042.641300542,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,3,10
+Education child 1,FIXED,3.0,True,0.9999999999999998,2.220446049250313e-16,2228143.2139883433,4.947471796664312e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3334721.065778518,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,920651.2425021424,0.0,3.0,True,mid_career_tight,"SP: long-run, wealth 5",2015,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1672512.6475548062,0.0,7.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,4,10
+Early retirement,RETIREMENT,2.5,True,0.49566685979678904,0.504333140203211,13236580.74588841,6675646.333127262,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2015,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2203309.6926713944,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,0,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3270291.5681639076,-7.26150599242616e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1331063.8791785697,0.0,10.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1536269.01521217,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,0,10
+Early retirement,RETIREMENT,2.5,True,0.5443383484121365,0.45566165158786354,13056946.512754666,5949549.812696186,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,0,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2203309.6926713944,-4.892330302367119e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3270291.5681639076,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831895.8502847842,0.0,1.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1536269.01521217,-3.411202465413532e-10,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,1,10
+Early retirement,RETIREMENT,2.5,True,0.49470933809484596,0.505290661905154,13056946.512754666,6597553.1458899975,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2203309.6926713944,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,2,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3270291.5681639076,-7.26150599242616e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1200325.4678600486,0.0,7.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1536269.01521217,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,2,10
+Early retirement,RETIREMENT,2.5,True,0.5285379669227683,0.47146203307723167,13056946.512754666,6155854.548683985,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,2,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2203309.6926713944,-4.892330302367119e-10,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3270291.5681639076,0.0,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831895.8502847842,0.0,1.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1536269.01521217,-3.411202465413532e-10,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,3,10
+Early retirement,RETIREMENT,2.5,True,0.49470933809484596,0.505290661905154,13056946.512754666,6597553.1458899975,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2203309.6926713944,0.0,2.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,4,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3270291.5681639076,-7.26150599242616e-10,6.0,True,mid_career_tight,"SP: long-run, wealth 5",2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 5",2016,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1536269.01521217,0.0,5.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,4,10
+Early retirement,RETIREMENT,2.5,True,0.646281316308828,0.353718683691172,13056946.512754666,4618485.933517619,10.0,False,mid_career_tight,"SP: long-run, wealth 5",2016,4,10
+Education child 1,FIXED,3.0,True,0.75,0.25,2481751.5908253063,620437.8977063266,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,0,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,4375276.482235818,1093819.120558954,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2008,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,0,10
+Early retirement,RETIREMENT,2.5,True,0.5284956343287331,0.47150436567126686,17379238.31073613,8194386.735553419,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,0,10
+Education child 1,FIXED,3.0,True,0.75,0.25,2481751.5908253063,620437.8977063266,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,1,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,4375276.482235818,1093819.120558954,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2008,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,1,10
+Early retirement,RETIREMENT,2.5,True,0.5284956343287331,0.47150436567126686,17379238.31073613,8194386.735553419,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,1,10
+Education child 1,FIXED,3.0,True,0.75,0.25,2481751.5908253063,620437.8977063266,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,2,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,4375276.482235818,1093819.120558954,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2008,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,2,10
+Early retirement,RETIREMENT,2.5,True,0.5284956343287331,0.47150436567126686,17379238.31073613,8194386.735553419,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,2,10
+Education child 1,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,2481751.5908253063,620437.8977063271,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,3,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,4375276.482235818,1093819.120558955,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,3,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,992700.6363301225,248175.15908253074,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,3,10
+Early retirement,RETIREMENT,2.5,True,0.4411319805545515,0.5588680194454485,17379238.31073613,9712700.494191563,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,3,10
+Education child 1,FIXED,3.0,True,0.75,0.25,2481751.5908253063,620437.8977063266,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,4,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,4375276.482235818,1093819.120558954,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,4,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,1446325.9052049483,361581.47630123724,7.0,True,mid_career_tight,"SP: long-run, wealth 50",2008,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,4,10
+Early retirement,RETIREMENT,2.5,True,0.4537684037301327,0.5462315962698673,17379238.31073613,9493089.084427828,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2008,4,10
+Education child 1,FIXED,3.0,True,0.7500000000000003,0.24999999999999967,2499999.9999999995,624999.9999999991,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,0,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,4342995.249432601,1085748.8123581498,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2009,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,0,10
+Early retirement,RETIREMENT,2.5,True,0.8404166487852842,0.15958335121471579,16547182.71097557,2640654.870179687,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,0,10
+Education child 1,FIXED,3.0,True,0.7500000000000003,0.24999999999999967,2499999.9999999995,624999.9999999991,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,1,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,4342995.249432601,1085748.8123581498,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2009,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,1,10
+Early retirement,RETIREMENT,2.5,True,0.8404166487852842,0.15958335121471579,16547182.71097557,2640654.870179687,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,1,10
+Education child 1,FIXED,3.0,True,0.7500000000000003,0.24999999999999967,2499999.9999999995,624999.9999999991,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,2,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,4342995.249432601,1085748.8123581498,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2009,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,2,10
+Early retirement,RETIREMENT,2.5,True,0.8404166487852842,0.15958335121471579,16547182.71097557,2640654.870179687,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,2,10
+Education child 1,FIXED,3.0,True,0.7500000000000003,0.24999999999999967,2499999.9999999995,624999.9999999991,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,3,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,4342995.249432601,1085748.8123581498,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2009,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,3,10
+Early retirement,RETIREMENT,2.5,True,0.8404166487852842,0.15958335121471579,16547182.71097557,2640654.870179687,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,3,10
+Education child 1,FIXED,3.0,True,0.7500000000000003,0.24999999999999967,2499999.9999999995,624999.9999999991,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,4,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,4342995.249432601,1085748.8123581507,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,4,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,1086486.5246773798,271621.63116934506,3.0,True,mid_career_tight,"SP: long-run, wealth 50",2009,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,4,10
+Early retirement,RETIREMENT,2.5,True,0.7339610704340475,0.26603892956595254,16547182.71097557,4402194.7757601775,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2009,4,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2364706.103064603,591176.5257661506,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,0,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3995036.8381542834,998759.2095385699,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2010,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,0,10
+Early retirement,RETIREMENT,2.5,True,0.488078174918701,0.511921825081299,15247146.853550633,7805347.244552226,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,0,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2364706.103064603,591176.5257661506,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,1,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3995036.8381542834,998759.2095385699,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2010,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,1,10
+Early retirement,RETIREMENT,2.5,True,0.488078174918701,0.511921825081299,15247146.853550633,7805347.244552226,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,1,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2364706.103064603,591176.5257661506,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,2,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3995036.8381542834,998759.2095385704,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,2,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999998,0.2500000000000002,1227492.5883239692,306873.1470809926,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,2,10
+Early retirement,RETIREMENT,2.5,True,0.41971726571002604,0.5802827342899739,15247146.853550633,8847656.066299133,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,2,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2364706.103064603,591176.5257661506,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,3,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3995036.8381542834,998759.2095385704,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,3,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999998,0.2500000000000002,1227492.5883239692,306873.1470809926,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,3,10
+Early retirement,RETIREMENT,2.5,True,0.41971726571002604,0.5802827342899739,15247146.853550633,8847656.066299133,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,3,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2364706.103064603,591176.5257661506,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,4,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3995036.8381542834,998759.2095385699,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,4,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,1276432.4881025485,319108.12202563725,7.0,True,mid_career_tight,"SP: long-run, wealth 50",2010,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,4,10
+Early retirement,RETIREMENT,2.5,True,0.42744628565623016,0.5725537143437698,15247146.853550633,8729810.564145338,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2010,4,10
+Education child 1,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,2406908.9409011994,601727.2352253004,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,0,10
+Education child 2,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,3870726.1573627456,967681.5393406872,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,0,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999998,0.2500000000000002,962763.5763604797,240690.89409012013,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,0,10
+Early retirement,RETIREMENT,2.5,True,0.6543163595471584,0.3456836404528416,14784035.607298974,5110599.249315547,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,0,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2406908.9409011994,601727.2352252993,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,1,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3870726.1573627456,967681.5393406856,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,1,10
+Medical emergency,RANDOM,2.5,True,0.7500000000000001,0.2499999999999999,1341811.5811620795,335452.8952905197,8.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,1,10
+Early retirement,RETIREMENT,2.5,True,0.6930428420014871,0.30695715799851286,14784035.607298974,4538065.553765311,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,1,10
+Education child 1,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,2406908.9409011994,601727.2352253004,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,2,10
+Education child 2,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,3870726.1573627456,967681.5393406872,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,2,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999998,0.2500000000000002,962763.5763604797,240690.89409012013,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,2,10
+Early retirement,RETIREMENT,2.5,True,0.6543163595471584,0.3456836404528416,14784035.607298974,5110599.249315547,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,2,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2406908.9409011994,601727.2352252993,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,3,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3870726.1573627456,967681.5393406856,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,3,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,1232594.359439585,308148.58985989634,7.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,3,10
+Early retirement,RETIREMENT,2.5,True,0.6888053074612072,0.31119469253879284,14784035.607298974,4600713.41529597,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,3,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2406908.9409011994,601727.2352252993,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,4,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3870726.1573627456,967681.5393406856,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,4,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,1232594.359439585,308148.58985989634,7.0,True,mid_career_tight,"SP: long-run, wealth 50",2011,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,4,10
+Early retirement,RETIREMENT,2.5,True,0.6888053074612072,0.31119469253879284,14784035.607298974,4600713.41529597,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2011,4,10
+Education child 1,FIXED,3.0,True,0.75,0.25,2385722.9000411816,596430.7250102954,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,0,10
+Education child 2,FIXED,3.0,True,0.7500000000000003,0.24999999999999967,3722366.756983897,930591.689245973,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2012,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,0,10
+Early retirement,RETIREMENT,2.5,True,0.9684222112680393,0.03157778873196071,14553104.90202414,459554.87199018005,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,0,10
+Education child 1,FIXED,3.0,True,0.75,0.25,2385722.9000411816,596430.7250102954,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,1,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3722366.756983897,930591.6892459748,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,1,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,1079569.6652944083,269892.4163236022,5.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,1,10
+Early retirement,RETIREMENT,2.5,True,0.8649673766781791,0.13503262332182087,14553104.90202414,1965143.9323979705,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,1,10
+Education child 1,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,2385722.9000411816,596430.725010296,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,2,10
+Education child 2,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,3722366.756983897,930591.6892459751,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,2,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,886125.6485867247,221531.41214668125,1.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,2,10
+Early retirement,RETIREMENT,2.5,True,0.8312210777068042,0.1687789222931958,14553104.90202414,2456257.361383459,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,2,10
+Education child 1,FIXED,3.0,True,0.75,0.25,2385722.9000411816,596430.7250102954,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,3,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3722366.756983897,930591.6892459748,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,3,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,985804.2248815136,246451.05622037852,3.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,3,10
+Early retirement,RETIREMENT,2.5,True,0.865349220883477,0.134650779116523,14553104.90202414,1959586.9136220408,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,3,10
+Education child 1,FIXED,3.0,True,0.7499999999999998,0.2500000000000002,2385722.9000411816,596430.725010296,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,4,10
+Education child 2,FIXED,3.0,True,0.75,0.25,3722366.756983897,930591.6892459743,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,4,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,939343.8715237731,234835.96788094338,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2012,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,4,10
+Early retirement,RETIREMENT,2.5,True,0.8434904943289738,0.15650950567102617,14553104.90202414,2277699.254194386,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2012,4,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2309615.3846153845,577403.8461538457,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,0,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3612980.769230769,903245.1923076926,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,0,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,974642.5166825547,243660.6291706388,4.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,0,10
+Early retirement,RETIREMENT,2.5,True,0.8918298146590432,0.10817018534095679,13882925.546035962,1501718.6293894139,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,0,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2309615.3846153845,577403.8461538457,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,1,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3612980.769230769,903245.1923076919,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1406291.706387035,0.0,10.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,1,10
+Early retirement,RETIREMENT,2.5,True,0.8883146277054057,0.1116853722945943,13882925.546035962,1550519.7081471602,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,1,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2309615.3846153845,577403.8461538457,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,2,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3612980.769230769,903245.1923076926,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,2,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999998,0.2500000000000002,1114966.6348903717,278741.65872259316,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,2,10
+Early retirement,RETIREMENT,2.5,True,0.8999298612117198,0.1000701387882802,13882925.546035962,1389266.2861791793,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,2,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2309615.3846153845,577403.8461538457,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,3,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3612980.769230769,903245.1923076919,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2013,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,3,10
+Early retirement,RETIREMENT,2.5,True,0.9896111232980496,0.010388876701950434,13882925.546035962,144228.0017601255,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,3,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2309615.3846153845,577403.8461538457,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,4,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3612980.769230769,903245.1923076926,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,4,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,937273.5938989515,234318.398474738,3.0,True,mid_career_tight,"SP: long-run, wealth 50",2013,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,4,10
+Early retirement,RETIREMENT,2.5,True,0.878784586061586,0.12121541393841395,13882925.546035962,1682824.5667389308,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2013,4,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2266071.4285714286,566517.8571428569,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,0,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3484374.999999999,871093.749999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2014,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,0,10
+Early retirement,RETIREMENT,2.5,True,0.9365377499127756,0.06346225008722439,13447741.194057906,853423.9147655724,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,0,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2266071.4285714286,566517.8571428569,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,1,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3484374.999999999,871093.749999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2014,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,1,10
+Early retirement,RETIREMENT,2.5,True,0.9365377499127756,0.06346225008722439,13447741.194057906,853423.9147655724,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,1,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2266071.4285714286,566517.8571428569,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,2,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3484374.999999999,871093.749999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2014,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,2,10
+Early retirement,RETIREMENT,2.5,True,0.9365377499127756,0.06346225008722439,13447741.194057906,853423.9147655724,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,2,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2266071.4285714286,566517.8571428569,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,3,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3484374.999999999,871093.749999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2014,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,3,10
+Early retirement,RETIREMENT,2.5,True,0.9365377499127756,0.06346225008722439,13447741.194057906,853423.9147655724,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,3,10
+Education child 1,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,2266071.4285714286,566517.8571428569,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,4,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3484374.999999999,871093.749999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2014,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,4,10
+Early retirement,RETIREMENT,2.5,True,0.9365377499127756,0.06346225008722439,13447741.194057906,853423.9147655724,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2014,4,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2228143.2139883433,557035.8034970853,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,0,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3334721.065778518,833680.2664446299,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,0,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,1044044.5586975153,261011.13967437894,5.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,0,10
+Early retirement,RETIREMENT,2.5,True,0.8776867950305801,0.12231320496941989,13236580.74588841,1619008.613866126,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,0,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2228143.2139883433,557035.8034970853,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,1,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3334721.065778518,833680.2664446299,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,1,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999998,0.2500000000000002,1108483.2904884322,277120.8226221083,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,1,10
+Early retirement,RETIREMENT,2.5,True,0.9310768814144158,0.0689231185855842,13236580.74588841,912306.4244165274,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,1,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2228143.2139883433,557035.8034970853,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,2,10
+Education child 2,FIXED,3.0,True,0.7500000000000001,0.2499999999999999,3334721.065778518,833680.2664446292,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2015,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,2,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13236580.74588841,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,2,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2228143.2139883433,557035.8034970853,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,3,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3334721.065778518,833680.2664446299,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,3,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,1002227.9348757499,250556.98371893758,4.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,3,10
+Early retirement,RETIREMENT,2.5,True,0.9194854169208897,0.0805145830791103,13236580.74588841,1065737.7801481842,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,3,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2228143.2139883433,557035.8034970853,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,4,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3334721.065778518,833680.2664446299,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,4,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,920651.2425021424,230162.81062553573,3.0,True,mid_career_tight,"SP: long-run, wealth 50",2015,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,4,10
+Early retirement,RETIREMENT,2.5,True,0.9134101856506393,0.08658981434936075,13236580.74588841,1146153.0694068004,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2015,4,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2203309.6926713944,550827.4231678481,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,0,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3270291.5681639076,817572.8920409762,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1331063.8791785697,0.0,10.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,0,10
+Early retirement,RETIREMENT,2.5,True,0.915783685673249,0.08421631432675103,13056946.512754666,1099607.9116657227,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,0,10
+Education child 1,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,2203309.6926713944,550827.4231678488,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,1,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3270291.5681639076,817572.8920409773,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,1,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,831895.8502847842,207973.96257119614,1.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,1,10
+Early retirement,RETIREMENT,2.5,True,0.902755412264551,0.09724458773544897,13056946.512754666,1269717.3807166356,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,1,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2203309.6926713944,550827.4231678481,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,2,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3270291.5681639076,817572.8920409762,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,2,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,1200325.4678600486,300081.3669650123,7.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,2,10
+Early retirement,RETIREMENT,2.5,True,0.9297398479699169,0.07026015203008307,13056946.512754666,917383.0470348058,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,2,10
+Education child 1,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,2203309.6926713944,550827.4231678488,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,3,10
+Education child 2,FIXED,3.0,True,0.7499999999999999,0.2500000000000001,3270291.5681639076,817572.8920409773,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,3,10
+Medical emergency,RANDOM,2.5,True,0.7499999999999999,0.2500000000000001,831895.8502847842,207973.96257119614,1.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,3,10
+Early retirement,RETIREMENT,2.5,True,0.902755412264551,0.09724458773544897,13056946.512754666,1269717.3807166356,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,3,10
+Education child 1,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,2203309.6926713944,550827.4231678481,2.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,4,10
+Education child 2,FIXED,3.0,True,0.7500000000000002,0.24999999999999978,3270291.5681639076,817572.8920409762,6.0,True,mid_career_tight,"SP: long-run, wealth 50",2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50",2016,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,4,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13056946.512754666,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50",2016,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4375276.482235818,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2303631.6267425786,0.0,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,0,10
+Early retirement,RETIREMENT,2.5,True,0.20027150538410085,0.7997284946158991,17379238.31073613,13898672.091815967,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4375276.482235818,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2303631.6267425786,0.0,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,1,10
+Early retirement,RETIREMENT,2.5,True,0.20027150538410085,0.7997284946158991,17379238.31073613,13898672.091815967,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,2,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,4375276.482235818,-9.71506537935833e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2303631.6267425786,0.0,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,2,10
+Early retirement,RETIREMENT,2.5,True,0.2002715053838274,0.7997284946161726,17379238.31073613,13898672.09182072,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,3,10
+Education child 2,FIXED,3.0,True,0.8966408489272087,0.10335915107279126,4375276.482235818,452224.8629126426,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,3,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,992700.6363301225,2.2042382060274923e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,3,10
+Home renovation,FLEXIBLE,1.5,True,0.9225322344328135,0.07746776556718649,2303631.6267425786,178457.1948136505,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,3,10
+Early retirement,RETIREMENT,2.5,True,0.19682059998946444,0.8031794000105356,17379238.31073613,13958646.19905716,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4375276.482235818,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,4,10
+Medical emergency,RANDOM,2.5,True,1.0000000000000002,-2.220446049250313e-16,1446325.9052049483,-3.21148864214071e-10,7.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2008,4,10
+Home renovation,FLEXIBLE,1.5,True,0.39384451071791493,0.6061554892820851,2303631.6267425786,1396358.9558338332,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,4,10
+Early retirement,RETIREMENT,2.5,True,0.19682059998946444,0.8031794000105356,17379238.31073613,13958646.19905716,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2008,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2499999.9999999995,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2035324.3932521103,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,0,10
+Early retirement,RETIREMENT,2.5,True,0.3505445289792041,0.6494554710207959,16547182.71097557,10746658.34162381,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2499999.9999999995,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2035324.3932521103,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,1,10
+Early retirement,RETIREMENT,2.5,True,0.3505445289792041,0.6494554710207959,16547182.71097557,10746658.34162381,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2499999.9999999995,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2035324.3932521103,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,2,10
+Early retirement,RETIREMENT,2.5,True,0.3505445289792041,0.6494554710207959,16547182.71097557,10746658.34162381,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2499999.9999999995,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2035324.3932521103,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,3,10
+Early retirement,RETIREMENT,2.5,True,0.3505445289792041,0.6494554710207959,16547182.71097557,10746658.34162381,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2499999.9999999995,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,4342995.249432601,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1086486.5246773798,0.0,3.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2009,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,2245689.1936147395,0.0,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,4,10
+Early retirement,RETIREMENT,2.5,True,0.21358214483631222,0.7864178551636878,16547182.71097557,13012999.936567064,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2009,4,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2364706.103064603,-5.250702324187902e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,0,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3995036.8381542834,4.4353818819445705e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,0,10
+Early retirement,RETIREMENT,2.5,True,0.2430639613836691,0.7569360386163309,15247146.853550633,11541114.93952807,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,0,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2364706.103064603,-5.250702324187902e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,1,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3995036.8381542834,4.4353818819445705e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,1,10
+Early retirement,RETIREMENT,2.5,True,0.2430639613836691,0.7569360386163309,15247146.853550633,11541114.93952807,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,1,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2364706.103064603,-5.250702324187902e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,2,10
+Education child 2,FIXED,3.0,True,0.7615396786107255,0.23846032138927453,3995036.8381542834,952657.7683882616,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1227492.5883239692,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,2,10
+Early retirement,RETIREMENT,2.5,True,0.2309205819155686,0.7690794180844314,15247146.853550633,11726266.82957659,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,2,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2364706.103064603,-5.250702324187902e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,3,10
+Education child 2,FIXED,3.0,True,0.7320727859418344,0.26792721405816555,3995036.8381542834,1070379.0901064195,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,3,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999997,3.3306690738754696e-16,1227492.5883239692,4.088371602341997e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,3,10
+Early retirement,RETIREMENT,2.5,True,0.2309205819155686,0.7690794180844314,15247146.853550633,11726266.82957659,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,3,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2364706.103064603,-5.250702324187902e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,4,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3995036.8381542834,4.4353818819445705e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,4,10
+Medical emergency,RANDOM,2.5,True,0.8512838713076437,0.1487161286923563,1276432.4881025485,189826.09816776315,7.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2010,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1856456.2507051772,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,4,10
+Early retirement,RETIREMENT,2.5,True,0.1740652604816928,0.8259347395183072,15247146.853550633,12593148.26488472,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2010,4,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,0,10
+Education child 2,FIXED,3.0,True,0.967059097364122,0.03294090263587801,3870726.1573627456,127505.21347983243,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,0,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999999,1.1102230246251565e-16,962763.5763604797,1.0688822897458646e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,0,10
+Home renovation,FLEXIBLE,1.5,True,0.8275202806239359,0.1724797193760641,2042516.3522388653,352292.64725518157,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,0,10
+Early retirement,RETIREMENT,2.5,True,0.2645054998232593,0.7354945001767407,14784035.607298974,10873576.879585495,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,0,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,1,10
+Education child 2,FIXED,3.0,True,0.985754467818536,0.01424553218146396,3870726.1573627456,55140.55404034533,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1341811.5811620795,0.0,8.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,1,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999998,2.220446049250313e-16,1885731.6463275733,4.187165384034349e-10,6.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,1,10
+Early retirement,RETIREMENT,2.5,True,0.23832541128483462,0.7616745887151654,14784035.607298974,11260624.240739806,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,1,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,2,10
+Education child 2,FIXED,3.0,True,0.967059097364122,0.03294090263587801,3870726.1573627456,127505.21347983243,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,2,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999999,1.1102230246251565e-16,962763.5763604797,1.0688822897458646e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,2,10
+Home renovation,FLEXIBLE,1.5,True,0.8275202806239359,0.1724797193760641,2042516.3522388653,352292.64725518157,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,2,10
+Early retirement,RETIREMENT,2.5,True,0.2645054998232593,0.7354945001767407,14784035.607298974,10873576.879585495,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,2,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,3,10
+Education child 2,FIXED,3.0,True,0.985754467818536,0.01424553218146396,3870726.1573627456,55140.55404034533,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,3,10
+Medical emergency,RANDOM,2.5,True,0.7319343533302061,0.26806564666979393,1232594.359439585,330416.20404471277,7.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,3,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999998,2.220446049250313e-16,1885731.6463275733,4.187165384034349e-10,6.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,3,10
+Early retirement,RETIREMENT,2.5,True,0.2645054998232593,0.7354945001767407,14784035.607298974,10873576.879585495,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,3,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2406908.9409011994,-5.344411448729323e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,4,10
+Education child 2,FIXED,3.0,True,0.985754467818536,0.01424553218146396,3870726.1573627456,55140.55404034533,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,4,10
+Medical emergency,RANDOM,2.5,True,0.7319343533302061,0.26806564666979393,1232594.359439585,330416.20404471277,7.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2011,4,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999998,2.220446049250313e-16,1885731.6463275733,4.187165384034349e-10,6.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,4,10
+Early retirement,RETIREMENT,2.5,True,0.2645054998232593,0.7354945001767407,14784035.607298974,10873576.879585495,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2011,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,0,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3722366.756983897,-8.265314559405595e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,0,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999809,1.9095836023552692e-14,1735623.5935715083,3.3143183541450786e-08,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,0,10
+Early retirement,RETIREMENT,2.5,True,0.44651504144918375,0.5534849585508163,14553104.90202414,8054924.663482512,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3722366.756983897,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1079569.6652944083,0.0,5.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1973785.5768298055,-4.382684386138992e-10,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,1,10
+Early retirement,RETIREMENT,2.5,True,0.3213356915936794,0.6786643084063206,14553104.90202414,9876672.873496847,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3722366.756983897,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,886125.6485867247,0.0,1.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1973785.5768298055,0.0,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,2,10
+Early retirement,RETIREMENT,2.5,True,0.3488118068752107,0.6511881931247894,14553104.90202414,9476810.085504616,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3722366.756983897,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,3,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999999,1.1102230246251565e-16,985804.2248815136,1.094462548236212e-10,3.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1973785.5768298055,-4.382684386138992e-10,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,3,10
+Early retirement,RETIREMENT,2.5,True,0.32687861722514017,0.6731213827748599,14553104.90202414,9796006.09531808,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2385722.9000411816,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3722366.756983897,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,939343.8715237731,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2012,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1973785.5768298055,-4.382684386138992e-10,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,4,10
+Early retirement,RETIREMENT,2.5,True,0.3026702329218268,0.6973297670781732,14553104.90202414,10148313.251592714,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2012,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3612980.769230769,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,974642.5166825547,0.0,4.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,0,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999993,6.661338147750939e-16,1697211.1553784858,1.1305697414111154e-09,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,0,10
+Early retirement,RETIREMENT,2.5,True,0.3700961730207355,0.6299038269792645,13882925.546035962,8744907.931116248,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,1,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3612980.769230769,4.011214437527909e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1406291.706387035,0.0,10.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,1,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999999,1.1102230246251565e-16,1697211.1553784858,1.884282902351859e-10,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,1,10
+Early retirement,RETIREMENT,2.5,True,0.422496982778807,0.577503017221193,13882925.546035962,8017431.3906929465,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,2,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3612980.769230769,4.011214437527909e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,2,10
+Medical emergency,RANDOM,2.5,True,0.9999999999999998,2.220446049250313e-16,1114966.6348903717,2.475723259488242e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,2,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999999,1.1102230246251565e-16,1697211.1553784858,1.884282902351859e-10,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,2,10
+Early retirement,RETIREMENT,2.5,True,0.4042834302657374,0.5957165697342626,13882925.546035962,8270288.784160707,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,3,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3612980.769230769,4.011214437527909e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,3,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999999,1.1102230246251565e-16,1697211.1553784858,1.884282902351859e-10,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,3,10
+Early retirement,RETIREMENT,2.5,True,0.523793478371451,0.47620652162854904,13882925.546035962,6611139.68430591,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2309615.3846153845,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,4,10
+Education child 2,FIXED,3.0,True,0.9836671442241157,0.01633285577588428,3612980.769230769,59010.293824889595,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,937273.5938989515,0.0,3.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2013,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1697211.1553784858,-3.768565804703718e-10,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,4,10
+Early retirement,RETIREMENT,2.5,True,0.35630452913374766,0.6436954708662523,13882925.546035962,8936376.296356741,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2013,4,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2266071.4285714286,-5.031689350890442e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,0,10
+Early retirement,RETIREMENT,2.5,True,0.44862480696466844,0.5513751930353316,13447741.194057906,7414750.896762858,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,0,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2266071.4285714286,-5.031689350890442e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,1,10
+Early retirement,RETIREMENT,2.5,True,0.44862480696466844,0.5513751930353316,13447741.194057906,7414750.896762858,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,1,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2266071.4285714286,-5.031689350890442e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,2,10
+Early retirement,RETIREMENT,2.5,True,0.44862480696466844,0.5513751930353316,13447741.194057906,7414750.896762858,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,2,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2266071.4285714286,-5.031689350890442e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,3,10
+Early retirement,RETIREMENT,2.5,True,0.44862480696466844,0.5513751930353316,13447741.194057906,7414750.896762858,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,3,10
+Education child 1,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,2266071.4285714286,-5.031689350890442e-10,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,4,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3484374.999999999,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2014,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1580454.2796258722,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,4,10
+Early retirement,RETIREMENT,2.5,True,0.44862480696466844,0.5513751930353316,13447741.194057906,7414750.896762858,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2014,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,0,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3334721.065778518,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1044044.5586975153,0.0,5.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,0,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999999,1.1102230246251565e-16,1672512.6475548062,1.8568620502921254e-10,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,0,10
+Early retirement,RETIREMENT,2.5,True,0.34363988702007703,0.656360112979923,13236580.74588841,8687963.63383919,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,1,10
+Education child 2,FIXED,3.0,True,0.8810820050318217,0.11891799496817834,3334721.065778518,396558.34292052814,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1108483.2904884322,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,1,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999994,5.551115123125783e-16,1563237.7740303543,8.677712848461384e-10,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,1,10
+Early retirement,RETIREMENT,2.5,True,0.3485258336222022,0.6514741663777979,13236580.74588841,8623290.407120062,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,2,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3334721.065778518,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,2,10
+Home renovation,FLEXIBLE,1.5,True,0.9999999999999994,5.551115123125783e-16,1563237.7740303543,8.677712848461384e-10,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,2,10
+Early retirement,RETIREMENT,2.5,True,0.4334583398579392,0.5665416601420608,13236580.74588841,7499074.430380057,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,3,10
+Education child 2,FIXED,3.0,True,0.9999999999999999,1.1102230246251565e-16,3334721.065778518,3.702284107929852e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1002227.9348757499,0.0,4.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1672512.6475548062,0.0,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,3,10
+Early retirement,RETIREMENT,2.5,True,0.3508413042714341,0.6491586957285659,13236580.74588841,8592641.492906768,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2228143.2139883433,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,4,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3334721.065778518,-7.404568215859704e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,4,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,920651.2425021424,0.0,3.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2015,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1672512.6475548062,0.0,7.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,4,10
+Early retirement,RETIREMENT,2.5,True,0.34781885682041236,0.6521811431795876,13236580.74588841,8632648.362642422,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2015,4,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2203309.6926713944,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,0,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3270291.5681639076,-7.26150599242616e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1331063.8791785697,0.0,10.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,0,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1536269.01521217,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,0,10
+Early retirement,RETIREMENT,2.5,True,0.42892372216224994,0.5710762778377501,13056946.512754666,7456512.414430525,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,0,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2203309.6926713944,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,1,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3270291.5681639076,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831895.8502847842,0.0,1.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,1,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1536269.01521217,-3.411202465413532e-10,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,1,10
+Early retirement,RETIREMENT,2.5,True,0.449641719554768,0.550358280445232,13056946.512754666,7185998.630625027,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,1,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2203309.6926713944,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,2,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3270291.5681639076,-7.26150599242616e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,2,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1200325.4678600486,0.0,7.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,2,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1536269.01521217,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,2,10
+Early retirement,RETIREMENT,2.5,True,0.41322464725875735,0.5867753527412427,13056946.512754666,7661494.395745158,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,2,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2203309.6926713944,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,3,10
+Education child 2,FIXED,3.0,True,1.0,0.0,3270291.5681639076,0.0,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,3,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,831895.8502847842,0.0,1.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,3,10
+Home renovation,FLEXIBLE,1.5,True,1.0000000000000002,-2.220446049250313e-16,1536269.01521217,-3.411202465413532e-10,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,3,10
+Early retirement,RETIREMENT,2.5,True,0.449641719554768,0.550358280445232,13056946.512754666,7185998.630625027,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,3,10
+Education child 1,FIXED,3.0,True,1.0,0.0,2203309.6926713944,0.0,2.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,4,10
+Education child 2,FIXED,3.0,True,1.0000000000000002,-2.220446049250313e-16,3270291.5681639076,-7.26150599242616e-10,6.0,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, no CVaR limit",2016,4,10
+Home renovation,FLEXIBLE,1.5,True,1.0,0.0,1536269.01521217,0.0,5.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,4,10
+Early retirement,RETIREMENT,2.5,True,0.5308666900589416,0.4691333099410584,13056946.512754666,6125448.535251956,10.0,False,mid_career_tight,"SP: long-run, no CVaR limit",2016,4,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2481751.5908253063,2481751.5908253063,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,0,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4375276.482235818,4375276.482235818,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,0,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,17379238.31073613,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,0,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2481751.5908253063,2481751.5908253063,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,1,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4375276.482235818,4375276.482235818,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,1,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,17379238.31073613,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,1,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2481751.5908253063,2481751.5908253063,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,2,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4375276.482235818,4375276.482235818,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,2,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,17379238.31073613,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,2,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2481751.5908253063,2481751.5908253063,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,3,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4375276.482235818,4375276.482235818,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,3,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,992700.6363301225,992700.6363301225,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,3,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,17379238.31073613,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,3,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2481751.5908253063,2481751.5908253063,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,4,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4375276.482235818,4375276.482235818,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,4,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1446325.9052049483,1446325.9052049483,7.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2303631.6267425786,2303631.6267425786,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,4,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,17379238.31073613,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2008,4,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2499999.9999999995,2499999.9999999995,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,0,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4342995.249432601,4342995.249432601,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,0,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,16547182.71097557,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,0,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2499999.9999999995,2499999.9999999995,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,1,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4342995.249432601,4342995.249432601,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,1,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,16547182.71097557,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,1,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2499999.9999999995,2499999.9999999995,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,2,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4342995.249432601,4342995.249432601,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,2,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,16547182.71097557,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,2,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2499999.9999999995,2499999.9999999995,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,3,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4342995.249432601,4342995.249432601,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,3,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,16547182.71097557,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,3,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2499999.9999999995,2499999.9999999995,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,4,10
+Education child 2,FIXED,3.0,True,0.0,1.0,4342995.249432601,4342995.249432601,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,4,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1086486.5246773798,1086486.5246773798,3.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2245689.1936147395,2245689.1936147395,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,4,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,16547182.71097557,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2009,4,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2364706.103064603,2364706.103064603,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,0,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3995036.8381542834,3995036.8381542834,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,0,10
+Early retirement,RETIREMENT,2.5,True,0.9006704520974939,0.09932954790250614,15247146.853550633,1514492.2037663034,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,0,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2364706.103064603,2364706.103064603,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,1,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3995036.8381542834,3995036.8381542834,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,1,10
+Early retirement,RETIREMENT,2.5,True,0.9006704520974939,0.09932954790250614,15247146.853550633,1514492.2037663034,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,1,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2364706.103064603,2364706.103064603,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,2,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3995036.8381542834,3995036.8381542834,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,2,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1227492.5883239692,1227492.5883239692,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,2,10
+Early retirement,RETIREMENT,2.5,True,0.9006704520974939,0.09932954790250614,15247146.853550633,1514492.2037663034,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,2,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2364706.103064603,2364706.103064603,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,3,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3995036.8381542834,3995036.8381542834,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,3,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1227492.5883239692,1227492.5883239692,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,3,10
+Early retirement,RETIREMENT,2.5,True,0.9006704520974939,0.09932954790250614,15247146.853550633,1514492.2037663034,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,3,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2364706.103064603,2364706.103064603,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,4,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3995036.8381542834,3995036.8381542834,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,4,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1276432.4881025485,1276432.4881025485,7.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2052119.8521707319,2052119.8521707319,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,4,10
+Early retirement,RETIREMENT,2.5,True,0.9006704520974939,0.09932954790250614,15247146.853550633,1514492.2037663034,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2010,4,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2406908.9409011994,2406908.9409011994,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,0,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3870726.1573627456,3870726.1573627456,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,0,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,962763.5763604797,962763.5763604797,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,0,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14784035.607298974,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,0,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2406908.9409011994,2406908.9409011994,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,1,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3870726.1573627456,3870726.1573627456,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,1,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1341811.5811620795,1341811.5811620795,8.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,1,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14784035.607298974,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,1,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2406908.9409011994,2406908.9409011994,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,2,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3870726.1573627456,3870726.1573627456,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,2,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,962763.5763604797,962763.5763604797,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,2,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14784035.607298974,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,2,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2406908.9409011994,2406908.9409011994,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,3,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3870726.1573627456,3870726.1573627456,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,3,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1232594.359439585,1232594.359439585,7.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,3,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14784035.607298974,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,3,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2406908.9409011994,2406908.9409011994,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,4,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3870726.1573627456,3870726.1573627456,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,4,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1232594.359439585,1232594.359439585,7.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,2042516.3522388653,2042516.3522388653,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,4,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14784035.607298974,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2011,4,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2385722.9000411816,2385722.9000411816,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,0,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3722366.756983897,3722366.756983897,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,0,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14553104.90202414,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,0,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2385722.9000411816,2385722.9000411816,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,1,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3722366.756983897,3722366.756983897,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,1,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1079569.6652944083,1079569.6652944083,5.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,1,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14553104.90202414,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,1,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2385722.9000411816,2385722.9000411816,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,2,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3722366.756983897,3722366.756983897,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,2,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,886125.6485867247,886125.6485867247,1.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,2,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14553104.90202414,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,2,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2385722.9000411816,2385722.9000411816,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,3,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3722366.756983897,3722366.756983897,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,3,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,985804.2248815136,985804.2248815136,3.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,3,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14553104.90202414,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,3,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2385722.9000411816,2385722.9000411816,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,4,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3722366.756983897,3722366.756983897,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,4,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,939343.8715237731,939343.8715237731,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1973785.5768298055,1973785.5768298055,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,4,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,14553104.90202414,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2012,4,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2309615.3846153845,2309615.3846153845,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,0,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3612980.769230769,3612980.769230769,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,0,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,974642.5166825547,974642.5166825547,4.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,0,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13882925.546035962,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,0,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2309615.3846153845,2309615.3846153845,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,1,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3612980.769230769,3612980.769230769,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,1,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1406291.706387035,0.0,10.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,1,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13882925.546035962,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,1,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2309615.3846153845,2309615.3846153845,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,2,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3612980.769230769,3612980.769230769,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,2,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1114966.6348903717,1114966.6348903717,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,2,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13882925.546035962,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,2,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2309615.3846153845,2309615.3846153845,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,3,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3612980.769230769,3612980.769230769,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,3,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13882925.546035962,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,3,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2309615.3846153845,2309615.3846153845,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,4,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3612980.769230769,3612980.769230769,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,4,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,937273.5938989515,937273.5938989515,3.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1846613.5458167333,1846613.5458167333,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,4,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13882925.546035962,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2013,4,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2266071.4285714286,2266071.4285714286,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,0,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3484374.999999999,3484374.999999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,0,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,0,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13447741.194057906,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,0,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2266071.4285714286,2266071.4285714286,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,1,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3484374.999999999,3484374.999999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,1,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,1,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13447741.194057906,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,1,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2266071.4285714286,2266071.4285714286,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,2,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3484374.999999999,3484374.999999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,2,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13447741.194057906,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,2,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2266071.4285714286,2266071.4285714286,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,3,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3484374.999999999,3484374.999999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,3,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,3,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13447741.194057906,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,3,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2266071.4285714286,2266071.4285714286,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,4,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3484374.999999999,3484374.999999999,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1695053.003533569,1695053.003533569,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,4,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13447741.194057906,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2014,4,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2228143.2139883433,2228143.2139883433,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,0,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3334721.065778518,3334721.065778518,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,0,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1044044.5586975153,1044044.5586975153,5.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,0,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13236580.74588841,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,0,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2228143.2139883433,2228143.2139883433,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,1,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3334721.065778518,3334721.065778518,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,1,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1108483.2904884322,1108483.2904884322,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,1,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13236580.74588841,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,1,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2228143.2139883433,2228143.2139883433,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,2,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3334721.065778518,3334721.065778518,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,2,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,2,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13236580.74588841,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,2,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2228143.2139883433,2228143.2139883433,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,3,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3334721.065778518,3334721.065778518,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,3,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1002227.9348757499,1002227.9348757499,4.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,3,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13236580.74588841,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,3,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2228143.2139883433,2228143.2139883433,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,4,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3334721.065778518,3334721.065778518,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,4,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,920651.2425021424,920651.2425021424,3.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1672512.6475548062,1672512.6475548062,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,4,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13236580.74588841,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2015,4,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2203309.6926713944,2203309.6926713944,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,0,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3270291.5681639076,3270291.5681639076,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,0,10
+Medical emergency,RANDOM,2.5,True,1.0,0.0,1331063.8791785697,0.0,10.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,0,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,0,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13056946.512754666,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,0,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2203309.6926713944,2203309.6926713944,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,1,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3270291.5681639076,3270291.5681639076,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,1,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,831895.8502847842,831895.8502847842,1.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,1,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,1,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13056946.512754666,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,1,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2203309.6926713944,2203309.6926713944,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,2,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3270291.5681639076,3270291.5681639076,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,2,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,1200325.4678600486,1200325.4678600486,7.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,2,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,2,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13056946.512754666,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,2,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2203309.6926713944,2203309.6926713944,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,3,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3270291.5681639076,3270291.5681639076,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,3,10
+Medical emergency,RANDOM,2.5,True,0.0,1.0,831895.8502847842,831895.8502847842,1.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,3,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,3,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13056946.512754666,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,3,10
+Education child 1,FIXED,3.0,True,0.0,1.0,2203309.6926713944,2203309.6926713944,2.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,4,10
+Education child 2,FIXED,3.0,True,0.0,1.0,3270291.5681639076,3270291.5681639076,6.0,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,4,10
+Medical emergency,RANDOM,2.5,False,1.0,0.0,0.0,0.0,,True,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,4,10
+Home renovation,FLEXIBLE,1.5,True,0.0,1.0,1666933.5468374689,1666933.5468374689,7.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,4,10
+Early retirement,RETIREMENT,2.5,True,1.0,0.0,13056946.512754666,0.0,10.0,False,mid_career_tight,"SP: long-run, wealth 50, no CVaR limit",2016,4,10

@@ -1,0 +1,5 @@
+strategy,versus,mean_diff,win_rate,tie_rate,se_across_starts,starts
+Rolling SP,Fixed 60/40,-0.008254230150312791,0.0,0.5,0.008254230150312791,2
+Rolling SP,Age glide path,-0.008254230150312791,0.0,0.5,0.008254230150312791,2
+Rolling SP,Per-goal SIP plans,0.3303604405311704,1.0,0.0,0.024380602147460764,2
+Rolling SP,Per-goal SIP (annual re-plan),0.17037018259502582,1.0,0.0,0.010092110534700854,2

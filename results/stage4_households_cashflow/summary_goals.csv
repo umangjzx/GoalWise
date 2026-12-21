@@ -1,0 +1,36 @@
+household,strategy,goal,type,priority,success_rate,mean_funded
+career_break_and_home_loan,Fixed 60/40,Child education,FIXED,3.0,1.0,1.0
+career_break_and_home_loan,Fixed 60/40,Car,FLEXIBLE,1.0,1.0,1.0
+career_break_and_home_loan,Fixed 60/40,Medical emergency,RANDOM,2.5,1.0,1.0
+career_break_and_home_loan,Age glide path,Child education,FIXED,3.0,1.0,1.0
+career_break_and_home_loan,Age glide path,Car,FLEXIBLE,1.0,1.0,1.0
+career_break_and_home_loan,Age glide path,Medical emergency,RANDOM,2.5,1.0,1.0
+career_break_and_home_loan,Per-goal SIP plans,Child education,FIXED,3.0,0.0,0.7929281361016421
+career_break_and_home_loan,Per-goal SIP plans,Car,FLEXIBLE,1.0,0.0,0.8615819510455776
+career_break_and_home_loan,Per-goal SIP plans,Medical emergency,RANDOM,2.5,0.0,0.8411111873945684
+career_break_and_home_loan,Per-goal SIP (annual re-plan),Child education,FIXED,3.0,0.0,0.9448352039735144
+career_break_and_home_loan,Per-goal SIP (annual re-plan),Car,FLEXIBLE,1.0,0.0,0.8860451298437624
+career_break_and_home_loan,Per-goal SIP (annual re-plan),Medical emergency,RANDOM,2.5,0.041666666666666664,0.8446193439276023
+career_break_and_home_loan,Rolling SP,Child education,FIXED,3.0,1.0,1.0
+career_break_and_home_loan,Rolling SP,Car,FLEXIBLE,1.0,1.0,1.0
+career_break_and_home_loan,Rolling SP,Medical emergency,RANDOM,2.5,1.0,1.0
+loan_and_provident_funds,Fixed 60/40,Education,FIXED,3.0,1.0,1.0
+loan_and_provident_funds,Fixed 60/40,Home upgrade,FLEXIBLE,2.0,1.0,1.0
+loan_and_provident_funds,Fixed 60/40,Medical emergency,RANDOM,2.5,1.0,1.0
+loan_and_provident_funds,Fixed 60/40,Retirement,RETIREMENT,2.5,0.24444444444444444,0.8528115986446203
+loan_and_provident_funds,Age glide path,Education,FIXED,3.0,1.0,1.0
+loan_and_provident_funds,Age glide path,Home upgrade,FLEXIBLE,2.0,1.0,1.0
+loan_and_provident_funds,Age glide path,Medical emergency,RANDOM,2.5,1.0,1.0
+loan_and_provident_funds,Age glide path,Retirement,RETIREMENT,2.5,0.2222222222222222,0.84618054985358
+loan_and_provident_funds,Per-goal SIP plans,Education,FIXED,3.0,0.0,0.4068609055858841
+loan_and_provident_funds,Per-goal SIP plans,Home upgrade,FLEXIBLE,2.0,0.0,0.40130953580934636
+loan_and_provident_funds,Per-goal SIP plans,Medical emergency,RANDOM,2.5,0.0,0.40613727919018494
+loan_and_provident_funds,Per-goal SIP plans,Retirement,RETIREMENT,2.5,0.0,0.3828132787405565
+loan_and_provident_funds,Per-goal SIP (annual re-plan),Education,FIXED,3.0,0.0,0.5304427614347115
+loan_and_provident_funds,Per-goal SIP (annual re-plan),Home upgrade,FLEXIBLE,2.0,0.0,0.6049998107610085
+loan_and_provident_funds,Per-goal SIP (annual re-plan),Medical emergency,RANDOM,2.5,0.0,0.5473791673657429
+loan_and_provident_funds,Per-goal SIP (annual re-plan),Retirement,RETIREMENT,2.5,0.0,0.7907996945414493
+loan_and_provident_funds,Rolling SP,Education,FIXED,3.0,1.0,1.0
+loan_and_provident_funds,Rolling SP,Home upgrade,FLEXIBLE,2.0,1.0,1.0
+loan_and_provident_funds,Rolling SP,Medical emergency,RANDOM,2.5,1.0,1.0
+loan_and_provident_funds,Rolling SP,Retirement,RETIREMENT,2.5,0.2222222222222222,0.7908464930969262

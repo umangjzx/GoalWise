@@ -1,0 +1,20 @@
+# Age 42, two children's education, early retirement at 52: needs clearly exceed resources, so trade-offs are forced.
+household:
+  age: 42
+  surplus: 600000
+  step_up: 0.06
+  initial_wealth: {equity: 1000000, debt: 800000, gold: 200000}
+  initial_basis:  {equity: 1000000, debt: 800000, gold: 200000}
+
+model:
+  alpha: 0.90
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+
+goals:
+  - {name: "Education child 1", type: FIXED, year: 2, target: 2000000, inflation: education, priority: 3.0, high_priority: true}
+  - {name: "Education child 2", type: FIXED, year: 6, target: 2500000, inflation: education, priority: 3.0, high_priority: true}
+  - {name: "Medical emergency", type: RANDOM, annual_prob: 0.06, target: 800000, inflation: health, priority: 2.5, high_priority: true}
+  - {name: "Home renovation", type: FLEXIBLE, year: 5, max_postpone: 2, postpone_penalty: 0.10, target: 1200000, inflation: housing, priority: 1.5}
+  - {name: "Early retirement", type: RETIREMENT, year: 10, target: 400000, inflation: general, priority: 2.5, retire_age: 52}

@@ -1,0 +1,2 @@
+strategy,versus,mean_diff,win_rate,tie_rate,se_across_starts,starts
+"SP: long-run, wealth 0.25",Fixed 60/40,0.011526553642140596,0.5555555555555556,0.0,0.006738768461893421,9

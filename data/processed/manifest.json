@@ -1,0 +1,18 @@
+{
+  "version": "18edca751e86",
+  "previous_version": null,
+  "returns_to": "2026-11",
+  "inflation_to": "2026-10",
+  "months": 356,
+  "funds": {
+    "equity": "2026-12-11",
+    "debt": "2026-12-11",
+    "gold": "2026-12-11"
+  },
+  "inflation_note": "Inflation is not refreshed automatically: the MoSPI tables are downloaded by hand into data/raw/cpi. Market returns are refreshed from the fund price histories.",
+  "new_months": [],
+  "revised_months": 0,
+  "max_revision": 0.0,
+  "refreshed_at": "2026-12-14T11:46:46",
+  "checked_at": "2026-12-14T11:46:46"
+}

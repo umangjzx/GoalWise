@@ -1,0 +1,697 @@
+{
+ "intake": {
+  "cases": [
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "baseline",
+    "seconds": 19.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "young, wedding",
+    "seconds": 14.0,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 8,
+    "expected": 8,
+    "invented": 0,
+    "problems": [],
+    "case": "two kids, growth",
+    "seconds": 20.8,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "crore, one goal",
+    "seconds": 15.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 1,
+    "expected": 1,
+    "invented": 0,
+    "problems": [],
+    "case": "says nothing",
+    "seconds": 12.4,
+    "valid": false,
+    "flagged": 3,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "calendar year",
+    "seconds": 14.2,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "number words",
+    "seconds": 14.5,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "medical reserve",
+    "seconds": 20.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "loan distractor",
+    "seconds": 16.0,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "yearly, gold",
+    "seconds": 17.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "hinglish",
+    "seconds": 15.5,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "salary distractors",
+    "seconds": 20.6,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "short",
+    "seconds": 10.7,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "near retirement",
+    "seconds": 16.6,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   }
+  ],
+  "accuracy": 1.0,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 16.0
+ },
+ "explain": {
+  "rows": [
+   {
+    "plan": 0,
+    "language": "en",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (7). The plain summary is shown instead.",
+    "seconds": 55.8
+   },
+   {
+    "plan": 0,
+    "language": "hi",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (7). The plain summary is shown instead.",
+    "seconds": 55.8
+   },
+   {
+    "plan": 1,
+    "language": "en",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (7, 9). The plain summary is shown instead.",
+    "seconds": 50.5
+   },
+   {
+    "plan": 1,
+    "language": "hi",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (7). The plain summary is shown instead.",
+    "seconds": 51.9
+   },
+   {
+    "plan": 2,
+    "language": "en",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (100000, 3, 7). The plain summary is shown instead.",
+    "seconds": 48.7
+   },
+   {
+    "plan": 2,
+    "language": "hi",
+    "passed": false,
+    "note": "The assistant's wording was not used because it contained numbers that are not in the results (3, 7, 8). The plain summary is shown instead.",
+    "seconds": 51.2
+   }
+  ],
+  "english_pass": 0,
+  "hindi_pass": 0,
+  "plans": 3,
+  "english_seconds": 51.7,
+  "hindi_texts": [
+   "The plan looks at 5 goals across 36 simulated futures of markets and inflation. 1 of them is fully funded in at least 90% of those futures. Education child 1 (priority 3): fully funded in 60% of futures, which is below the 90% line. In the other 40% of futures it falls short. Education child 2 (priority 3): fully funded in 54% of futures, which is below the 90% line. In the other 46% of futures it falls short. Medical emergency (a possible event, priority 2.5): if it happens, it is fully covered in 100% of futures. Early retirement (priority 2.5): fully funded in 0% of futures, which is below the 90% line. In the other 100% of futures it falls short. Home renovation (priority 1.5): fully funded in 74% of futures, which is below the 90% line. In the other 26% of futures it falls short. This year the plan puts ₹6 lakh to work: 58% in equity, 0% in debt and 42% in gold. Treat this as a range, not an exact answer. If markets go badly, Early retirement is the goal the plan lets slip first. Only 36 simulated futures: with so few, the suggested asset split can change noticeably if the random seed changes. Use at least 100 futures (for example 6, 5, 4) for a steadier answer. Early retirement: the corpus this goal aims for is an average. If you retired with exactly that, the money would run out before death in 23% of simulated lives; about 123% of it gives 90% confidence. These figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice.",
+   "The plan looks at 4 goals across 36 simulated futures of markets and inflation. 3 of them are fully funded in at least 90% of those futures. Retirement (priority 3): fully funded in 53% of futures, which is below the 90% line. In the other 47% of futures it falls short. Medical emergency (a possible event, priority 3): if it happens, it is fully covered in 100% of futures. Child marriage (priority 2): fully funded in 100% of futures, which is on track. Home upgrade (priority 1): fully funded in 100% of futures, which is on track. This year the plan puts ₹8 lakh to work: 29% in equity, 22% in debt and 50% in gold. Treat this as a range, not an exact answer. If markets go badly, Retirement is the goal the plan lets slip first. Only 36 simulated futures: with so few, the suggested asset split can change noticeably if the random seed changes. Use at least 100 futures (for example 6, 5, 4) for a steadier answer. Retirement: the corpus this goal aims for is an average. If you retired with exactly that, the money would run out before death in 31% of simulated lives; about 133% of it gives 90% confidence. These figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice.",
+   "The plan looks at 4 goals across 36 simulated futures of markets and inflation. 4 of them are fully funded in at least 90% of those futures. Home down payment (priority 2.5): fully funded in 100% of futures, which is on track. Medical emergency (a possible event, priority 2.5): if it happens, it is fully covered in 100% of futures. Wedding (priority 2): fully funded in 98% of futures, which is on track. In the other 2% of futures it falls short. Car (priority 1): fully funded in 100% of futures, which is on track. This year the plan puts ₹4 lakh to work: 0% in equity, 99% in debt and 1% in gold. Treat this as a range, not an exact answer. If markets go badly, Wedding is the goal the plan lets slip first. Only 36 simulated futures: with so few, the suggested asset split can change noticeably if the random seed changes. Use at least 100 futures (for example 6, 5, 4) for a steadier answer. These figures come from simulations on past Indian market and inflation data. They are not guarantees and not investment advice."
+  ]
+ },
+ "fresh": {
+  "cases": [
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: abroad master's",
+    "seconds": 17.2,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: car and wedding",
+    "seconds": 20.0,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: couple, medical",
+    "seconds": 17.1,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: fees and flat",
+    "seconds": 19.7,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 3,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: unsure surplus",
+    "seconds": 15.3,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "fresh: words and home",
+    "seconds": 16.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   }
+  ],
+  "accuracy": 1.0,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 17.2
+ },
+ "heldout": {
+  "cases": [
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: stocks and gold",
+    "seconds": 17.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: trip and flat",
+    "seconds": 20.8,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 7,
+    "expected": 7,
+    "invented": 0,
+    "problems": [],
+    "case": "held: growth and pension",
+    "seconds": 17.6,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: fd saver",
+    "seconds": 16.3,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "held: spouse age",
+    "seconds": 16.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 2,
+    "expected": 2,
+    "invented": 0,
+    "problems": [],
+    "case": "held: vague",
+    "seconds": 9.4,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   }
+  ],
+  "accuracy": 1.0,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 17.0
+ },
+ "unseen": {
+  "cases": [
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "unseen: teacher",
+    "seconds": 16.3,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "unseen: startup",
+    "seconds": 17.5,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "unseen: couple 38",
+    "seconds": 16.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "unseen: crore",
+    "seconds": 16.5,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "unseen: no savings yet",
+    "seconds": 19.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "unseen: hinglish 2",
+    "seconds": 16.7,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "unseen: school and EMI",
+    "seconds": 20.5,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 2,
+    "expected": 2,
+    "invented": 0,
+    "problems": [],
+    "case": "unseen: vague 2",
+    "seconds": 9.3,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   }
+  ],
+  "accuracy": 1.0,
+  "invented": 0,
+  "failures": 0,
+  "seconds_median": 16.9
+ },
+ "unseen2": {
+  "cases": [
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: words",
+    "seconds": 15.6,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: yearly",
+    "seconds": 15.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: L and cr",
+    "seconds": 16.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: absolute year",
+    "seconds": 19.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: house not investable",
+    "seconds": 12.8,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: two education goals",
+    "seconds": 20.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: retire in N years",
+    "seconds": 12.0,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: step up percent",
+    "seconds": 15.1,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 3,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: goal without amount",
+    "seconds": 14.9,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: spouse age",
+    "seconds": 12.0,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 3,
+    "expected": 3,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: salary vs invest",
+    "seconds": 11.8,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 6,
+    "expected": 6,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: three goals",
+    "seconds": 24.8,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: crore retirement",
+    "seconds": 13.3,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 1,
+    "expected": 1,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: nothing",
+    "seconds": 15.0,
+    "valid": false,
+    "flagged": 9,
+    "error": null
+   },
+   {
+    "right": 2,
+    "expected": 2,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: only age",
+    "seconds": 9.6,
+    "valid": false,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 2,
+    "expected": 4,
+    "invented": 0,
+    "problems": [
+     "surplus: got 360000, wanted 960000",
+     "goal ('marriage', 2800000, 9) not found"
+    ],
+    "case": "u2: monthly and lump",
+    "seconds": 15.9,
+    "valid": false,
+    "flagged": 3,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: emi distractor",
+    "seconds": 12.0,
+    "valid": true,
+    "flagged": 1,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 4,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: hinglish 3",
+    "seconds": 15.9,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 4,
+    "expected": 5,
+    "invented": 1,
+    "problems": [
+     "goal ('medical', 600000, 1) not found",
+     "extra goal ('medical', 600000, None)"
+    ],
+    "case": "u2: next year",
+    "seconds": 15.4,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   },
+   {
+    "right": 5,
+    "expected": 5,
+    "invented": 0,
+    "problems": [],
+    "case": "u2: long ramble",
+    "seconds": 17.7,
+    "valid": true,
+    "flagged": 0,
+    "error": null
+   }
+  ],
+  "accuracy": 0.964,
+  "invented": 1,
+  "failures": 0,
+  "seconds_median": 15.4
+ }
+}

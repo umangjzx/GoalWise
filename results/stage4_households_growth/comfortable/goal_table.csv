@@ -1,0 +1,13 @@
+strategy,goal,type,priority,paths,success_rate,mean_funded,cvar_shortfall,mean_shortfall_rupees
+Fixed 60/40,Education,FIXED,3.0,18,1.0,1.0,1.1102230246251565e-16,-4.969680367202807e-11
+Fixed 60/40,Home,FLEXIBLE,2.0,18,1.0,1.0,1.1102230246251565e-16,-1.209024937284353e-10
+Fixed 60/40,Medical emergency,RANDOM,2.5,8,1.0,1.0,0.0,0.0
+Fixed 60/40,Retirement,RETIREMENT,3.0,18,1.0,1.0,0.0,0.0
+SP: prior-mean returns,Education,FIXED,3.0,18,1.0,1.0,1.1102230246251565e-16,7.217584816502765e-11
+SP: prior-mean returns,Home,FLEXIBLE,2.0,18,1.0,1.0,3.3306690738754696e-16,-4.3081138834810164e-11
+SP: prior-mean returns,Medical emergency,RANDOM,2.5,8,1.0,1.0,0.0,0.0
+SP: prior-mean returns,Retirement,RETIREMENT,3.0,18,1.0,1.0,0.0,0.0
+"SP: goals first, then growth (2%)",Education,FIXED,3.0,18,1.0,1.0,1.1102230246251565e-16,9.23923411969226e-11
+"SP: goals first, then growth (2%)",Home,FLEXIBLE,2.0,18,1.0,0.9999999,1.0000000005838672e-07,0.7292245846067396
+"SP: goals first, then growth (2%)",Medical emergency,RANDOM,2.5,8,1.0,0.999999975,9.999999994736442e-08,0.022971514409632354
+"SP: goals first, then growth (2%)",Retirement,RETIREMENT,3.0,18,1.0,1.0,0.0,0.0

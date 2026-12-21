@@ -1,0 +1,20 @@
+# Example household for the Stage 3 report. All money in rupees; targets in today's rupees.
+household:
+  age: 38
+  surplus: 900000            # investable surplus this year
+  step_up: 0.07              # yearly growth of the surplus (SIP step-up)
+  initial_wealth: {equity: 600000, debt: 400000, gold: 0}
+  initial_basis:  {equity: 400000, debt: 300000, gold: 0}
+
+model:
+  alpha: 0.90                # CVaR confidence level
+  default_cvar_limit: 0.25   # bound on CVaR of the shortfall fraction for high-priority goals
+  terminal_return: 0.07
+  retirement_real_gap: 0.014 # (terminal return - expected inflation), used for the retirement corpus factor
+
+goals:
+  - {name: "Child education", type: FIXED, year: 4, target: 2000000, inflation: education, priority: 3.0, high_priority: true}
+  - {name: "Home down payment", type: FLEXIBLE, year: 3, max_postpone: 1, postpone_penalty: 0.10, target: 2500000, inflation: housing, priority: 2.0}
+  - {name: "Medical emergency", type: RANDOM, annual_prob: 0.05, target: 500000, inflation: health, priority: 2.5, high_priority: true}
+  - {name: "Child marriage", type: FIXED, year: 12, target: 1500000, inflation: general, priority: 1.5}
+  - {name: "Retirement", type: RETIREMENT, year: 22, target: 600000, inflation: general, priority: 3.0, retire_age: 60}

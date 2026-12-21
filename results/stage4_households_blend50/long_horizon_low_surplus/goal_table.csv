@@ -1,0 +1,7 @@
+strategy,goal,type,priority,paths,success_rate,mean_funded,cvar_shortfall,mean_shortfall_rupees
+Fixed 60/40,Education,FIXED,3.0,45,1.0,1.0,2.220446049250313e-16,7.515931259308018e-11
+Fixed 60/40,Marriage,FIXED,2.0,45,1.0,1.0,2.220446049250313e-16,8.311691074590869e-11
+Fixed 60/40,Medical emergency,RANDOM,2.5,24,1.0,1.0,2.220446049250313e-16,1.75189357088109e-11
+SP: blended returns (50%),Education,FIXED,3.0,45,1.0,1.0,2.220446049250313e-16,2.6310550450870217e-11
+SP: blended returns (50%),Marriage,FIXED,2.0,45,1.0,1.0,2.220446049250313e-16,6.810583629023966e-11
+SP: blended returns (50%),Medical emergency,RANDOM,2.5,24,1.0,1.0,1.5728159515523052e-16,-2.071176600821005e-11

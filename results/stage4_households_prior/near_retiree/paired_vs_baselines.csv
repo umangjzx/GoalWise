@@ -1,0 +1,2 @@
+strategy,versus,mean_diff,win_rate,tie_rate,se_across_starts,starts
+SP: prior-mean returns,Fixed 60/40,-7.97353569668122e-05,0.4222222222222222,0.13333333333333333,0.005371273216711121,9

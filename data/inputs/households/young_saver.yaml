@@ -1,0 +1,19 @@
+# Age 28, high savings growth, four goals within 6 years (wedding, home, car, medical); resources comfortably exceed needs.
+household:
+  age: 28
+  surplus: 400000
+  step_up: 0.1
+  initial_wealth: {equity: 200000, debt: 100000, gold: 0}
+  initial_basis:  {equity: 200000, debt: 100000, gold: 0}
+
+model:
+  alpha: 0.90
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+
+goals:
+  - {name: "Wedding", type: FIXED, year: 3, target: 800000, inflation: general, priority: 2.0, high_priority: true}
+  - {name: "Home down payment", type: FLEXIBLE, year: 6, max_postpone: 2, postpone_penalty: 0.10, target: 1500000, inflation: housing, priority: 2.5}
+  - {name: "Car", type: FLEXIBLE, year: 4, max_postpone: 2, postpone_penalty: 0.10, target: 600000, inflation: general, priority: 1.0}
+  - {name: "Medical emergency", type: RANDOM, annual_prob: 0.04, target: 300000, inflation: health, priority: 2.5, high_priority: true}
