@@ -309,7 +309,7 @@ python -m uvicorn src.api.main:app --port 8000     # API (docs at http://localho
 cd web && npm install && npm run dev                # app at http://localhost:3000
 ```
 
-The browser only talks to the Next.js server, which proxies `/api/*` to FastAPI (`BACKEND_URL`, default
+The browser only talks to the Next.js server, which proxies `/api/*` to FastAPI (`BACKEND_URL`, read when `next build` runs, so set it before building; default
 `http://127.0.0.1:8000`). Offline: the API reads the Stage 1 data cache and the Stage 4 result tables.
 
 | Endpoint | |
