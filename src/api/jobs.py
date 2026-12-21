@@ -78,7 +78,14 @@ class JobStore:
             if job is None:
                 return None
             now = time.time()
-            ahead = sum(1 for j in self._jobs.values() if j["status"] in ("queued", "running") and j["created"] < job["created"])
+            # Count by submission order, not timestamp: time.time() has ~15 ms resolution on Windows, so two jobs
+            # submitted back to back can share a `created` value and a timestamp comparison would miss one.
+            ahead = 0
+            for other_id, other in self._jobs.items():
+                if other_id == jid:
+                    break
+                if other["status"] in ("queued", "running"):
+                    ahead += 1
             public = {k: v for k, v in job.items() if not k.startswith("_")}
             return dict(public, elapsed=round((job["finished"] or now) - (job["started"] or job["created"]), 1),
                         queue_position=ahead if job["status"] == "queued" else 0)
