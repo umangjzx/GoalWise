@@ -5,8 +5,8 @@ Multistage stochastic optimisation for priority-based, multi-goal household inve
 
 > **Disclaimer.** This is a planning and research tool, not personalised financial advice.
 
-Status: **Stages 1 (data), 2 (scenarios) and 3 (optimisation model) complete.** Stages 4-6 (backtests, app,
-paper support) are not built yet.
+Status: **Stages 1-5 complete:** data, scenarios, optimisation model, baselines and rolling out-of-sample backtest,
+and the FastAPI + Next.js web app. **Stage 6 (paper support) is not built yet.**
 
 ## Quick start
 
