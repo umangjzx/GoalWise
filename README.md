@@ -8,6 +8,42 @@ Multistage stochastic optimisation for priority-based, multi-goal household inve
 Status: **Stages 1-5 complete:** data, scenarios, optimisation model, baselines and rolling out-of-sample backtest,
 and the FastAPI + Next.js web app. **Stage 6 (paper support) is not built yet.**
 
+## Architecture
+
+```mermaid
+flowchart LR
+    User["User (browser)"] --> WEB["Next.js app (web/)"]
+    WEB -->|"rewrites /api/*"| API["FastAPI (src/api/main.py)"]
+    subgraph apisvc["FastAPI service"]
+        API --> JOBS["JobStore: queued, running, done"]
+        JOBS --> POOL["ProcessRunner: solver worker processes"]
+        POOL --> SVC["service.solve_plan"]
+        SVC --> TREE["scenarios: build_tree"]
+        SVC --> OPT["model: Pyomo + HiGHS optimiser"]
+        API --> QUICK["model: quickcheck, decisions calculators"]
+        API --> EXP["export: xlsx or csv zip"]
+        API --> LLM["llm.py: optional OllamaClient"]
+    end
+    DATA[("data/processed Parquet, data/rates.yaml")] --> TREE
+    DATA --> API
+    BT[("results/stage4 CSV tables")] --> API
+    API --> MFAPI["MFapi.in fund history"]
+    LLM --> OLL["Local Ollama server (optional)"]
+    subgraph pipe["Offline data pipeline (src/data, scripts/)"]
+        NAV["AMFI NAV via MFapi"] --> PROC["pipeline: clean and annualise"]
+        PX["FRED proxies"] --> PROC
+        CPI["CPI and life tables"] --> PROC
+    end
+    PROC --> DATA
+```
+
+- **Web app**: `web/` (`app/` pages, `components/`); `/api/*` is proxied to FastAPI in `web/next.config.*`.
+- **API, job queue and workers**: `src/api/` (`main.py`, `jobs.py`, `pool.py`, `service.py`, `export.py`, `llm.py`).
+- **Scenarios and optimiser**: `src/scenarios/` and `src/model/` (`stochastic.py` Pyomo model solved with HiGHS).
+- **Data pipeline**: `src/data/`, `scripts/refresh_data.py`, `config.yaml`; outputs in `data/processed/`.
+- **Backtest results served by the API**: `src/backtest/`, `scripts/stage4_report.py`, `results/stage4/`.
+- **Deployment**: `docker-compose.yml`, `Dockerfile.api`, `web/Dockerfile`.
+
 ## Quick start
 
 ```powershell
