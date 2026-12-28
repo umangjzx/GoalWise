@@ -1,5 +1,7 @@
 # goalwise
 
+[![Tests](https://github.com/umangjzx/GoalWise/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/umangjzx/GoalWise/actions/workflows/tests.yml)
+
 Multistage stochastic optimisation for priority-based, multi-goal household investing in India
 (M.Sc. Decision & Computing Sciences research project).
 

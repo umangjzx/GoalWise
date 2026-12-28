@@ -1,0 +1,63 @@
+# Runs on every push and pull request: the Python tests in three parallel parts, and the web app checks.
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  python:
+    name: Python (${{ matrix.part }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - part: api
+            args: tests/test_api.py tests/test_jobs.py tests/test_pool.py tests/test_assistant.py
+          - part: model and backtest
+            args: tests/test_model.py tests/test_backtest.py
+          # Everything not named above, so a new test file is picked up without editing this workflow.
+          - part: everything else
+            args: >-
+              tests
+              --ignore=tests/test_api.py --ignore=tests/test_jobs.py --ignore=tests/test_pool.py
+              --ignore=tests/test_assistant.py --ignore=tests/test_model.py --ignore=tests/test_backtest.py
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12" # same as Dockerfile.api
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-api.txt "pytest>=7.4" "httpx>=0.27"
+      - run: python -m pytest -q ${{ matrix.args }}
+
+  web:
+    name: Web app (types, lint, build)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22" # same as web/Dockerfile
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npx eslint .
+      - run: npm run build
+      - run: npx tsc --noEmit
