@@ -1,0 +1,115 @@
+group,strategy,start,draw,goal,year,due,paid_share,available
+long_horizon_low_surplus,A,2008,0,Education,8,2974406.7085485286,1.0,5950158.766670254
+long_horizon_low_surplus,A,2008,1,Education,8,2974406.7085485286,1.0,5950158.766670254
+long_horizon_low_surplus,A,2008,2,Education,8,2974406.7085485286,1.0,5950158.766670254
+long_horizon_low_surplus,A,2009,0,Education,8,2903044.6180220586,1.0,6542092.321794741
+long_horizon_low_surplus,A,2009,1,Education,8,2903044.6180220586,1.0,6542092.321794741
+long_horizon_low_surplus,A,2009,2,Education,8,2903044.6180220586,1.0,6542092.321794741
+long_horizon_low_surplus,A,2010,0,Education,8,2640691.016425384,1.0,5601350.351347462
+long_horizon_low_surplus,A,2010,1,Education,8,2640691.016425384,1.0,5601350.351347462
+long_horizon_low_surplus,A,2010,2,Medical emergency,6,613746.2941619846,1.0,4532674.356011632
+long_horizon_low_surplus,A,2010,2,Education,8,2640691.016425384,1.0,4929562.291951736
+long_horizon_low_surplus,A,2011,0,Medical emergency,2,481381.78818023985,1.0,2792545.8668664396
+long_horizon_low_surplus,A,2011,0,Education,8,2608834.7150296886,1.0,4720816.207678821
+long_horizon_low_surplus,A,2011,1,Education,8,2608834.7150296886,1.0,5366359.871070826
+long_horizon_low_surplus,A,2011,1,Medical emergency,8,670905.7905810397,1.0,5366359.871070826
+long_horizon_low_surplus,A,2011,2,Medical emergency,2,481381.78818023985,1.0,2792545.8668664396
+long_horizon_low_surplus,A,2011,2,Education,8,2608834.7150296886,1.0,4720816.207678821
+long_horizon_low_surplus,A,2012,0,Education,8,2493825.9689492974,1.0,4743214.754729528
+long_horizon_low_surplus,A,2012,1,Medical emergency,5,539784.8326472042,1.0,3763199.947902333
+long_horizon_low_surplus,A,2012,1,Education,8,2493825.9689492974,1.0,4081369.473906159
+long_horizon_low_surplus,A,2012,2,Medical emergency,1,443062.8242933623,1.0,2411894.1873741564
+long_horizon_low_surplus,A,2012,2,Education,8,2493825.9689492974,1.0,4069221.4377748873
+long_horizon_low_surplus,A,2013,0,Education,8,2310576.923076923,1.0,5756240.391402441
+long_horizon_low_surplus,A,2013,1,Education,8,2310576.923076923,1.0,5756240.391402441
+long_horizon_low_surplus,A,2013,2,Medical emergency,6,557483.3174451859,1.0,4335889.536910135
+long_horizon_low_surplus,A,2013,2,Education,8,2310576.923076923,1.0,5064785.209839786
+long_horizon_low_surplus,A,2014,0,Education,8,2223214.285714285,1.0,6021144.325021692
+long_horizon_low_surplus,A,2014,1,Education,8,2223214.285714285,1.0,6021144.325021692
+long_horizon_low_surplus,A,2014,2,Education,8,2223214.285714285,1.0,6021144.325021692
+long_horizon_low_surplus,A,2015,0,Medical emergency,5,522022.27934875764,1.0,3442847.0323090837
+long_horizon_low_surplus,A,2015,0,Education,8,2185678.6011656956,1.0,4612738.942488695
+long_horizon_low_surplus,A,2015,1,Medical emergency,6,554241.6452442161,1.0,4234116.794284111
+long_horizon_low_surplus,A,2015,1,Education,8,2185678.6011656956,1.0,4562888.272607598
+long_horizon_low_surplus,A,2015,2,Education,8,2185678.6011656956,1.0,5216377.835814066
+long_horizon_low_surplus,A,2016,0,Education,8,2165484.6335697393,1.0,6757406.293077703
+long_horizon_low_surplus,A,2016,1,Medical emergency,1,415947.9251423921,1.0,2469904.1436628224
+long_horizon_low_surplus,A,2016,1,Education,8,2165484.6335697393,1.0,6158699.197574002
+long_horizon_low_surplus,A,2016,2,Medical emergency,7,600162.7339300243,1.0,5391163.31989919
+long_horizon_low_surplus,A,2016,2,Education,8,2165484.6335697393,1.0,6034085.18749535
+long_horizon_low_surplus,B,2008,0,Education,8,2974406.7085485286,1.0,5950158.766670254
+long_horizon_low_surplus,B,2008,1,Education,8,2974406.7085485286,1.0,5950158.766670254
+long_horizon_low_surplus,B,2008,2,Education,8,2974406.7085485286,1.0,5950158.766670254
+long_horizon_low_surplus,B,2009,0,Education,8,2903044.6180220586,1.0,6542092.321794741
+long_horizon_low_surplus,B,2009,1,Education,8,2903044.6180220586,1.0,6542092.321794741
+long_horizon_low_surplus,B,2009,2,Education,8,2903044.6180220586,1.0,6542092.321794741
+long_horizon_low_surplus,B,2010,0,Education,8,2640691.016425384,1.0,5601350.351347462
+long_horizon_low_surplus,B,2010,1,Education,8,2640691.016425384,1.0,5601350.351347462
+long_horizon_low_surplus,B,2010,2,Medical emergency,6,613746.2941619846,1.0,4532674.356011632
+long_horizon_low_surplus,B,2010,2,Education,8,2640691.016425384,1.0,4929562.291951736
+long_horizon_low_surplus,B,2011,0,Medical emergency,2,481381.78818023985,1.0,2792545.8668664396
+long_horizon_low_surplus,B,2011,0,Education,8,2608834.7150296886,1.0,4720816.207678821
+long_horizon_low_surplus,B,2011,1,Education,8,2608834.7150296886,1.0,5366359.871070826
+long_horizon_low_surplus,B,2011,1,Medical emergency,8,670905.7905810397,1.0,5366359.871070826
+long_horizon_low_surplus,B,2011,2,Medical emergency,2,481381.78818023985,1.0,2792545.8668664396
+long_horizon_low_surplus,B,2011,2,Education,8,2608834.7150296886,1.0,4720816.207678821
+long_horizon_low_surplus,B,2012,0,Education,8,2493825.9689492974,1.0,4743214.754729528
+long_horizon_low_surplus,B,2012,1,Medical emergency,5,539784.8326472042,1.0,3763199.947902333
+long_horizon_low_surplus,B,2012,1,Education,8,2493825.9689492974,1.0,4081369.473906159
+long_horizon_low_surplus,B,2012,2,Medical emergency,1,443062.8242933623,1.0,2411894.1873741564
+long_horizon_low_surplus,B,2012,2,Education,8,2493825.9689492974,1.0,4069221.4377748873
+long_horizon_low_surplus,B,2013,0,Education,8,2310576.923076923,1.0,5756240.391402441
+long_horizon_low_surplus,B,2013,1,Education,8,2310576.923076923,1.0,5756240.391402441
+long_horizon_low_surplus,B,2013,2,Medical emergency,6,557483.3174451859,1.0,4335889.536910135
+long_horizon_low_surplus,B,2013,2,Education,8,2310576.923076923,1.0,5064785.209839786
+long_horizon_low_surplus,B,2014,0,Education,8,2223214.285714285,1.0,6021144.325021692
+long_horizon_low_surplus,B,2014,1,Education,8,2223214.285714285,1.0,6021144.325021692
+long_horizon_low_surplus,B,2014,2,Education,8,2223214.285714285,1.0,6021144.325021692
+long_horizon_low_surplus,B,2015,0,Medical emergency,5,522022.27934875764,1.0,3442847.0323090837
+long_horizon_low_surplus,B,2015,0,Education,8,2185678.6011656956,1.0,4612738.942488695
+long_horizon_low_surplus,B,2015,1,Medical emergency,6,554241.6452442161,1.0,4234116.794284111
+long_horizon_low_surplus,B,2015,1,Education,8,2185678.6011656956,1.0,4562888.272607598
+long_horizon_low_surplus,B,2015,2,Education,8,2185678.6011656956,1.0,5216377.835814066
+long_horizon_low_surplus,B,2016,0,Education,8,2165484.6335697393,1.0,6757406.293077703
+long_horizon_low_surplus,B,2016,1,Medical emergency,1,415947.9251423921,1.0,2469904.1436628224
+long_horizon_low_surplus,B,2016,1,Education,8,2165484.6335697393,1.0,6158699.197574002
+long_horizon_low_surplus,B,2016,2,Medical emergency,7,600162.7339300243,1.0,5391163.31989919
+long_horizon_low_surplus,B,2016,2,Education,8,2165484.6335697393,1.0,6034085.18749535
+long_horizon_low_surplus,D,2008,0,Education,8,2974406.7085485286,1.0,6203699.593269345
+long_horizon_low_surplus,D,2008,1,Education,8,2974406.7085485286,1.0,6203699.593269345
+long_horizon_low_surplus,D,2008,2,Education,8,2974406.7085485286,1.0,6203699.593269345
+long_horizon_low_surplus,D,2009,0,Education,8,2903044.6180220586,1.0,5345478.469454304
+long_horizon_low_surplus,D,2009,1,Education,8,2903044.6180220586,1.0,5345478.469454304
+long_horizon_low_surplus,D,2009,2,Education,8,2903044.6180220586,1.0,5345478.469454304
+long_horizon_low_surplus,D,2010,0,Education,8,2640691.016425384,1.0,5561431.435784558
+long_horizon_low_surplus,D,2010,1,Education,8,2640691.016425384,1.0,5561431.435784558
+long_horizon_low_surplus,D,2010,2,Medical emergency,6,613746.2941619846,1.0,4524558.226414331
+long_horizon_low_surplus,D,2010,2,Education,8,2640691.016425384,1.0,4855408.785912984
+long_horizon_low_surplus,D,2011,0,Medical emergency,2,481381.78818023985,1.0,3185523.4143427843
+long_horizon_low_surplus,D,2011,0,Education,8,2608834.7150296886,1.0,4744787.912189866
+long_horizon_low_surplus,D,2011,1,Education,8,2608834.7150296886,1.0,5450943.359279228
+long_horizon_low_surplus,D,2011,1,Medical emergency,8,670905.7905810397,1.0,5450943.359279228
+long_horizon_low_surplus,D,2011,2,Medical emergency,2,481381.78818023985,1.0,3185523.4143427843
+long_horizon_low_surplus,D,2011,2,Education,8,2608834.7150296886,1.0,4744787.912189866
+long_horizon_low_surplus,D,2012,0,Education,8,2493825.9689492974,1.0,5107930.203121342
+long_horizon_low_surplus,D,2012,1,Medical emergency,5,539784.8326472042,1.0,3745498.8129300363
+long_horizon_low_surplus,D,2012,1,Education,8,2493825.9689492974,1.0,4408631.861216411
+long_horizon_low_surplus,D,2012,2,Medical emergency,1,443062.8242933623,1.0,2389370.3740113853
+long_horizon_low_surplus,D,2012,2,Education,8,2493825.9689492974,1.0,4473913.524599238
+long_horizon_low_surplus,D,2013,0,Education,8,2310576.923076923,1.0,5543315.503691905
+long_horizon_low_surplus,D,2013,1,Education,8,2310576.923076923,1.0,5543315.503691905
+long_horizon_low_surplus,D,2013,2,Medical emergency,6,557483.3174451859,1.0,4283094.649554242
+long_horizon_low_surplus,D,2013,2,Education,8,2310576.923076923,1.0,4795285.445573599
+long_horizon_low_surplus,D,2014,0,Education,8,2223214.285714285,1.0,5807790.564447153
+long_horizon_low_surplus,D,2014,1,Education,8,2223214.285714285,1.0,5807790.564447153
+long_horizon_low_surplus,D,2014,2,Education,8,2223214.285714285,1.0,5807790.564447153
+long_horizon_low_surplus,D,2015,0,Medical emergency,5,522022.27934875764,1.0,3496615.910046413
+long_horizon_low_surplus,D,2015,0,Education,8,2185678.6011656956,1.0,4257097.6557430215
+long_horizon_low_surplus,D,2015,1,Medical emergency,6,554241.6452442161,1.0,4142860.027033474
+long_horizon_low_surplus,D,2015,1,Education,8,2185678.6011656956,1.0,4466365.714648484
+long_horizon_low_surplus,D,2015,2,Education,8,2185678.6011656956,1.0,5162422.383748237
+long_horizon_low_surplus,D,2016,0,Education,8,2165484.6335697393,1.0,6229508.631836292
+long_horizon_low_surplus,D,2016,1,Medical emergency,1,415947.9251423921,1.0,2489491.609540564
+long_horizon_low_surplus,D,2016,1,Education,8,2165484.6335697393,1.0,5474084.910636035
+long_horizon_low_surplus,D,2016,2,Medical emergency,7,600162.7339300243,1.0,5247500.477889871
+long_horizon_low_surplus,D,2016,2,Education,8,2165484.6335697393,1.0,5532541.142978648
