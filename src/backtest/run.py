@@ -65,7 +65,8 @@ def make_policy(spec: dict):
         target = bt["prior_means"] if spec.get("prior_means") or "prior_weight" in spec else None
         return RollingSP(_G["ds"], _G["cfg"]["scenarios"], branching=spec.get("branching", bt["branching"]), params=params, name=spec["name"],
                          goal_specific=spec.get("goal_specific", True), planning_priorities=spec.get("planning_priorities"),
-                         target_annual=target, prior_weight=spec.get("prior_weight", 1.0), time_limit=bt["time_limit"], mip_gap=bt["mip_gap"], seed=bt["seed"])
+                         target_annual=target, prior_weight=spec.get("prior_weight", 1.0), time_limit=bt["time_limit"], mip_gap=bt["mip_gap"], seed=bt["seed"],
+                         due_now_strict=spec.get("due_now_strict", False), bayes_stein=spec.get("bayes_stein", False))
     raise ValueError(kind)
 
 
@@ -77,7 +78,8 @@ def run_task(task: dict) -> dict:
     pol = make_policy(spec)
     res = run_path(_G["R"], start, K, _G["hh"], goals, pol, events, _G["params"].tax)
     res.strategy = spec["name"]
-    extra = dict(failures=getattr(pol, "failures", 0), relaxed=getattr(pol, "relaxed", 0), solve_seconds=getattr(pol, "solve_seconds", 0.0))
+    extra = dict(failures=getattr(pol, "failures", 0), relaxed=getattr(pol, "relaxed", 0), solve_seconds=getattr(pol, "solve_seconds", 0.0),
+                 bills=getattr(pol, "bills", []))
     return dict(task=task, result=res, events=events, **extra)
 
 

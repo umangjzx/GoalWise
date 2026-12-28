@@ -80,6 +80,10 @@ seed 20261228, saved before any run, and never edited or replaced:
   (4% to 8% a year), and for half of them a RETIREMENT goal in year 10
 - goal amounts scaled so that total need is 0.7, 1.0 or 1.4 times total resources, four households each
 
+Settled while writing the generator, before any run (details in `scripts/make_test_households.py`): the medical bill is 0.4 to 2.7 times the yearly
+surplus, the range in the existing six. A first draft shared need evenly across goals and gave medical bills of up to Rs 2 crore; it was discarded
+without being simulated. RETIREMENT goes to the six oldest.
+
 The existing six are re-run as a secondary check and reported separately.
 
 **Windows.** Starts FY2008 to FY2016, 10 years, 3 event draws per start.

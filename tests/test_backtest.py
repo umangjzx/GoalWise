@@ -250,3 +250,53 @@ def test_cashflow_households_load_and_can_be_backtested():
         assert hh.has_cashflows and hh.emergency_reserve == 0, f.stem      # the backtest supports everything but the reserve
         assert hh.first_negative_year(cfg["backtest"]["years"]) is None, f.stem
         assert all((g.year or 0) <= cfg["backtest"]["years"] for g in goals if g.type != GoalType.RANDOM), f.stem
+
+
+# ---------------------------------------------------------------------------------------------- engine test (docs/engine-test-plan.md)
+def _monthly(seed=0, n=240):
+    rng = np.random.default_rng(seed)
+    X = rng.normal([0.013, 0.006, 0.012], [0.06, 0.006, 0.045], size=(n, 3))
+    return pd.DataFrame(X, columns=["equity", "debt", "gold"])
+
+
+def test_bayes_stein_pulls_means_together_and_the_shift_hits_them_without_changing_risk():
+    from src.scenarios.bootstrap import _annual_windows, bayes_stein_means, shift_to_arithmetic_means
+    df = _monthly()
+    cols = list(df.columns)
+    raw = _annual_windows(df).mean(0)
+    est, w = bayes_stein_means(df, cols)
+    post = np.array([est[c] for c in cols])
+    assert 0.0 < w < 1.0
+    assert np.ptp(post) == pytest.approx((1 - w) * np.ptp(raw))               # the spread shrinks by exactly 1 - w
+    out = shift_to_arithmetic_means(df, est)
+    assert _annual_windows(out).mean(0) == pytest.approx(post, abs=1e-8)
+    assert out.std().to_numpy() == pytest.approx(df.std().to_numpy())         # volatility and correlation are untouched
+    assert out.corr().to_numpy() == pytest.approx(df.corr().to_numpy())
+
+
+def test_bayes_stein_trusts_a_longer_history_more():
+    from src.scenarios.bootstrap import bayes_stein_means
+    df = _monthly()
+    w1 = bayes_stein_means(df, list(df.columns))[1]
+    w4 = bayes_stein_means(pd.concat([df] * 4, ignore_index=True), list(df.columns))[1]
+    assert w4 < w1
+
+
+def _ctx(goals, k, event=None):
+    from src.backtest.engine import Context, GoalState
+    states = [GoalState(g, event_year=event if g.type == GoalType.RANDOM else None) for g in goals]
+    return Context(k=k, start=2010, K=10, accounts={}, states=states, surplus=0.0,
+                   cum_infl={s: 1.0 for s in ("general", "education", "health", "housing")}, household=Household(1e5), tau=TAU,
+                   realised=realised(), account_of={})
+
+
+def test_due_now_strict_only_changes_high_priority_bills_in_hand():
+    from src.backtest.policies import RollingSP
+    goals = [Goal("Medical", 5e5, GoalType.RANDOM, annual_prob=0.05, high_priority=True),
+             Goal("School", 1e6, GoalType.FIXED, year=3, high_priority=True, cvar_limit=0.4),
+             Goal("Trip", 1e5, GoalType.FIXED, year=5)]
+    lim = lambda strict, k, ev=None: {g.name: g.cvar_limit for g in RollingSP(None, {}, due_now_strict=strict)._plan_goals(_ctx(goals, k, ev))}
+    assert lim(True, 1, ev=1) == {"Medical": 0.0, "School": 0.4, "Trip": None}   # the bill is in hand; the rest keep their limits
+    assert lim(True, 1, ev=5)["Medical"] is None                                 # not happened yet
+    assert lim(True, 3)["School"] == 0.0                                         # due this year
+    assert lim(False, 1, ev=1)["Medical"] is None                                # off by default

@@ -45,6 +45,42 @@ def mean_shift(df: pd.DataFrame, target_annual: dict[str, float], weight: float 
     return out
 
 
+def _annual_windows(df: pd.DataFrame) -> np.ndarray:
+    """Every circular 12-month window compounded to a year, ``(N, d)``: the exact distribution of a one-year draw
+    from the block bootstrap with 12-month blocks."""
+    X = df.to_numpy(float)
+    N = len(X)
+    return np.prod(1.0 + X[(np.arange(N)[:, None] + np.arange(12)[None, :]) % N], axis=1) - 1.0
+
+
+def bayes_stein_means(df: pd.DataFrame, cols: list[str]) -> tuple[dict[str, float], float]:
+    """Bayes-Stein estimate (Jorion, 1986) of the arithmetic mean annual return of ``cols``, and the shrinkage weight.
+
+    The sample means are pulled towards the mean return of the minimum-variance mix by
+    ``w = (n + 2) / ((n + 2) + T d' S^-1 d)`` (``n`` assets, ``T`` years of data, ``S`` the annual covariance, ``d``
+    the gap between the sample means and that common value). Everything comes from ``df``, so there is no outside assumption.
+    """
+    A = _annual_windows(df[list(cols)])
+    n, T = len(cols), len(df) / 12.0
+    mu, inv, one = A.mean(0), np.linalg.inv(np.cov(A.T)), np.ones(len(cols))
+    common = float(one @ inv @ mu / (one @ inv @ one))
+    d = mu - common
+    w = float((n + 2) / ((n + 2) + T * d @ inv @ d))
+    return dict(zip(cols, (1.0 - w) * mu + w * common)), w
+
+
+def shift_to_arithmetic_means(df: pd.DataFrame, target: dict[str, float], iters: int = 25) -> pd.DataFrame:
+    """Add a constant to each named monthly column so its arithmetic mean annual return equals ``target``."""
+    out = df.copy()
+    for col, tgt in target.items():
+        for _ in range(iters):
+            gap = tgt - float(_annual_windows(out[[col]]).mean())
+            if abs(gap) < 1e-10:
+                break
+            out[col] = out[col] + gap / 12.0
+    return out
+
+
 @dataclass
 class BlockBootstrap:
     data: np.ndarray            # (N, d) monthly simple returns / inflation rates

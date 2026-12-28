@@ -1,0 +1,55 @@
+# Engine test household h01 (seed 20261228): age 55, need about 1 times resources. Do not edit.
+household:
+  age: 55
+  surplus: 620000.0
+  step_up: 0.037
+  initial_wealth:
+    equity: 540000.0
+    debt: 300000.0
+    gold: 70000.0
+  initial_basis:
+    equity: 540000.0
+    debt: 300000.0
+    gold: 70000.0
+model:
+  alpha: 0.9
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+goals:
+- name: Education 1
+  type: FIXED
+  year: 5
+  inflation: education
+  priority: 3.0
+  high_priority: true
+  target: 2670000.0
+- name: Education 2
+  type: FIXED
+  year: 8
+  inflation: education
+  priority: 3.0
+  high_priority: true
+  target: 2360000.0
+- name: Home
+  type: FLEXIBLE
+  year: 4
+  max_postpone: 2
+  postpone_penalty: 0.1
+  inflation: housing
+  priority: 1.5
+  target: 930000.0
+- name: Medical emergency
+  type: RANDOM
+  annual_prob: 0.063
+  inflation: health
+  priority: 2.5
+  high_priority: true
+  target: 510000.0
+- name: Retirement
+  type: RETIREMENT
+  year: 10
+  inflation: general
+  priority: 3.0
+  retire_age: 65
+  target: 80000.0

@@ -175,7 +175,8 @@ class RollingSP(Policy):
 
     def __init__(self, ds, sc_cfg: dict, branching=(4, 3, 3), params: ModelParams | None = None, name: str = "Rolling SP",
                  goal_specific: bool = True, planning_priorities: str | None = None, target_annual: dict | None = None,
-                 prior_weight: float = 1.0, time_limit: float = 30.0, mip_gap: float = 0.02, seed: int = 2026):
+                 prior_weight: float = 1.0, time_limit: float = 30.0, mip_gap: float = 0.02, seed: int = 2026,
+                 due_now_strict: bool = False, bayes_stein: bool = False):
         self.ds, self.sc_cfg = ds, sc_cfg
         self.branching = list(branching)
         self.params = params or ModelParams()
@@ -186,11 +187,15 @@ class RollingSP(Policy):
         self.prior_weight = prior_weight
         self.kw = dict(time_limit=time_limit, mip_gap=mip_gap)
         self.seed = seed
+        self.due_now_strict = due_now_strict     # a high-priority goal due this year gets a 0% shortfall limit
+        self.bayes_stein = bayes_stein           # mean returns by Bayes-Stein shrinkage of the data so far
+        self.bills: list[dict] = []              # high-priority goals due at a decision: amount, money available, share paid
         self.failures = 0
         self.relaxed = 0           # years solved with continuous postponement because the exact solve found nothing
         self.solve_seconds = 0.0
 
     def reset(self) -> None:
+        self.bills = []
         self.failures = 0
         self.relaxed = 0
         self.solve_seconds = 0.0
@@ -223,6 +228,8 @@ class RollingSP(Policy):
                     out.append(replace(g, **kw))
             else:                                                 # RETIREMENT
                 out.append(replace(g, year=g.year - k, **kw))
+        if self.due_now_strict:
+            out = [replace(g, cvar_limit=0.0) if g.high_priority and g.type == GoalType.FIXED and g.year == 0 else g for g in out]
         return out
 
     def decide(self, ctx: Context) -> Decision:
@@ -241,7 +248,7 @@ class RollingSP(Policy):
         asof = pd.Timestamp(f"{ctx.start + k}-03-31")
         try:
             gen, _ = fit_generator(self.ds, asof, self.sc_cfg, self.goal_specific, self.target_annual, seed=self.seed + k,
-                                    prior_weight=self.prior_weight)
+                                    prior_weight=self.prior_weight, bayes_stein=self.bayes_stein)
             tree = build_tree(gen, branching, np.random.default_rng(self.seed + 31 * k), match=True)
             dt = build_decision_tree(tree, goals)
             try:
@@ -274,4 +281,8 @@ class RollingSP(Policy):
                 postpone.add(g.name)
             else:
                 pay[g.name] = f
+        for st in ctx.states:
+            if st.goal.high_priority and st.goal.name in pay:
+                self.bills.append(dict(goal=st.goal.name, year=k, due=ctx.amount_due(st), paid_share=pay[st.goal.name],
+                                       available=pool.net_liquid(ctx.tau) + ctx.surplus))
         return Decision({POOL: min(invest, ctx.surplus)}, {POOL: weights}, pay, postpone)
