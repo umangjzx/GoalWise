@@ -372,7 +372,7 @@ function GoalEditor({
           options={INFLATION_OPTIONS}
           help={
             <HelpTip label="cost inflation">
-              Different costs rise at different speeds. Education and healthcare often outpace general prices.
+              Education, healthcare and housing prices move differently from general prices from year to year. In the official CPI their averages were close to general inflation (about 5% a year, FY2013 to FY2025).
             </HelpTip>
           }
         />

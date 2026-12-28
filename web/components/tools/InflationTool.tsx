@@ -5,11 +5,13 @@ import { inr, pct } from "@/lib/format";
 import Plot from "../Plot";
 import { Card, Chip, MoneyField, RangeField, Stat } from "../ui";
 
+// Average yearly change in the official MoSPI CPI over FY2013 to FY2025 (docs_phase3/eda_results.json), except the stress test.
 const BENCHMARKS = [
-  { id: "general", label: "General CPI (~5.5%)", rate: 0.055, note: "Everyday household living expenses" },
-  { id: "housing", label: "Housing (~6.5%)", rate: 0.065, note: "Urban home prices & construction" },
-  { id: "education", label: "Education (~9.0%)", rate: 0.09, note: "College tuition & private schooling" },
-  { id: "health", label: "Healthcare (~10.5%)", rate: 0.105, note: "Hospitalisation & medical costs" },
+  { id: "general", label: "General CPI (5.0%)", rate: 0.05, note: "Official CPI, all items" },
+  { id: "education", label: "Education (5.0%)", rate: 0.05, note: "Official CPI, education group" },
+  { id: "housing", label: "Housing (5.0%)", rate: 0.05, note: "Official CPI, housing group. This is not a home-price index" },
+  { id: "health", label: "Healthcare (5.3%)", rate: 0.053, note: "Official CPI, health group" },
+  { id: "stress", label: "Stress test (9.0%)", rate: 0.09, note: "An assumption, not data: try it if your college or hospital costs rise faster than the average" },
 ] as const;
 
 const LAKH = 1e5;
@@ -17,7 +19,8 @@ const LAKH = 1e5;
 export default function InflationTool() {
   const [costToday, setCostToday] = useState(1_000_000);
   const [years, setYears] = useState(10);
-  const [rate, setRate] = useState(0.09);
+  const [rate, setRate] = useState(0.05);
+  const [preset, setPreset] = useState<string | null>("education");
 
   const safeCost = Number.isFinite(costToday) && costToday > 0 ? costToday : 100_000;
   const futureCost = safeCost * Math.pow(1 + rate, years);
@@ -62,16 +65,20 @@ export default function InflationTool() {
     <div className="space-y-5">
       <Card
         title="Goal-Specific Inflation & Purchasing Power Lab"
-        subtitle="Indian education and medical costs compound much faster than general CPI. See what today's cost turns into — and why idle cash falls behind."
+        subtitle="See what today's cost turns into, and why idle cash falls behind. The presets are official CPI averages for FY2013 to FY2025; your own college or hospital costs may rise faster, so try the stress test too."
       >
         <div className="mb-4 flex flex-wrap gap-2">
           {BENCHMARKS.map((b) => (
             <button
               key={b.id}
               type="button"
-              onClick={() => setRate(b.rate)}
+              aria-pressed={preset === b.id}
+              onClick={() => {
+                setRate(b.rate);
+                setPreset(b.id);
+              }}
               className={`rounded-full border px-3 py-1 text-xs font-semibold transition ${
-                Math.abs(rate - b.rate) < 0.001
+                preset === b.id
                   ? "border-blue-600 bg-blue-50 text-blue-800"
                   : "border-slate-200 bg-slate-50 text-slate-700 hover:border-slate-300"
               }`}
@@ -84,7 +91,7 @@ export default function InflationTool() {
         <div className="grid gap-5 sm:grid-cols-3">
           <MoneyField label="Cost in today's prices" value={costToday} onChange={setCostToday} />
           <RangeField label="Years until needed" value={years} onChange={setYears} min={1} max={30} step={1} formatValue={(v) => `${v} yrs`} />
-          <RangeField label="Inflation rate" value={rate} onChange={setRate} min={0.03} max={0.14} step={0.005} formatValue={(v) => `${(v * 100).toFixed(1)}%`} />
+          <RangeField label="Inflation rate" value={rate} onChange={(v) => { setRate(v); setPreset(null); }} min={0.03} max={0.14} step={0.001} formatValue={(v) => `${(v * 100).toFixed(1)}%`} />
         </div>
       </Card>
 
@@ -112,7 +119,7 @@ export default function InflationTool() {
 
       <Card
         title="Goal cost vs. where your money sits"
-        subtitle="Nominal rupees over time. Notice how quickly high-inflation goals outpace a savings account."
+        subtitle="Nominal rupees over time. Notice how the cost of the goal pulls ahead of a savings account."
         action={<Chip tone="amber">{pct(rate, 1)} inflation</Chip>}
       >
         <Plot
