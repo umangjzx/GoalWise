@@ -442,3 +442,34 @@ def test_feedback_is_saved_as_one_line_without_inputs_and_bad_values_are_refused
     for bad in ({"page": "x", "clear": "yes"}, {"page": "plan", "clear": "maybe"}, {"page": "plan", "clear": "yes", "comment": "a" * 501},
                 {"page": "plan", "clear": "yes", "loan": 5}):
         assert client.post("/api/feedback", json=bad).status_code == 422
+
+
+def _limits(year=0, **goal):
+    """The shortfall limit the app gives a hospital bill (None = the default for protected goals)."""
+    from types import SimpleNamespace
+    from src.api.service import build_case
+    g = {"name": "Bill", "type": "FIXED", "year": year, "target": 500_000, "priority": 2.5, "high_priority": True, **goal}
+    ctx = SimpleNamespace(life=LifeTable("total", np.concatenate([np.full(60, 0.002), np.linspace(0.01, 1.0, 51)])))
+    return build_case(PlanRequest(household=HOUSEHOLD, goals=[g]), ctx)[1][0].cvar_limit
+
+
+def test_only_a_protected_fixed_cost_due_now_loses_its_shortfall_tolerance():
+    assert _limits() == 0.0
+    assert _limits(year=1) is None
+    assert _limits(high_priority=False) is None
+    assert _limits(type="FLEXIBLE") is None
+    assert _limits(cvar_limit=0.4) == 0.4                                    # an explicit limit is the user's own choice
+
+
+def test_a_protected_bill_due_now_is_paid_in_full_when_a_later_goal_competes(client):
+    """With the general 25% tolerance the optimiser pays exactly 75% of the bill and keeps the rest for education."""
+    paid = {}
+    for name, extra in (("tolerance", {"cvar_limit": 0.25}), ("app", {})):
+        goals = [{"name": "Bill", "type": "FIXED", "year": 0, "target": 500_000, "priority": 2.5, "high_priority": True, **extra},
+                 {"name": "Education", "type": "FIXED", "year": 2, "target": 4_000_000, "priority": 3, "high_priority": True}]
+        r = client.post("/api/plans", json={"household": HOUSEHOLD, "goals": goals, "settings": FAST})
+        job = wait(client, r.json()["id"])
+        assert job["status"] == "done", job.get("error")
+        paid[name] = 1 - next(g for g in job["result"]["goals"] if g["goal"] == "Bill")["exp_shortfall_frac"]
+    assert paid["tolerance"] == pytest.approx(0.75, abs=0.01)
+    assert paid["app"] == pytest.approx(1.0, abs=1e-4)

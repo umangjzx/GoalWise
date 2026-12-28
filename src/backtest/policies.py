@@ -53,6 +53,54 @@ class FixedMix(Policy):
         return Decision({POOL: ctx.surplus}, {POOL: self.w})
 
 
+class ReservedMix(FixedMix):
+    """The same fixed mix run by a careful family: goals that matter less are paid only from money that the more important
+    ones do not need (docs/engine-test-plan-2.md). No simulation, only today's costs, wealth and SIP-calculator arithmetic.
+
+    High-priority goals are paid when due, as far as the money goes. Any other lump-sum goal waits for, or in its last year is
+    limited to, the free money: what is available now minus the amount to hold back for every unsettled goal that is
+    high-priority or has a higher priority number. That amount is the largest, over those goals' due dates, of the needs due by
+    then less the savings still to come by then, both in present value. One full RANDOM bill is held back until it happens.
+    """
+
+    INFLATION, RETURN = 0.06, 0.08
+
+    def __init__(self, name: str = "60/40, important first"):
+        super().__init__(0.6, 0.4, name=name)
+
+    def hold_back(self, ctx: Context, st: GoalState) -> float:
+        k, needs = ctx.k, []                                             # (years from now, present value)
+        for o in ctx.states:
+            g = o.goal
+            if o is st or o.settled or not (g.high_priority or g.priority > st.goal.priority):
+                continue
+            if g.type == GoalType.RANDOM:
+                needs.append((0, ctx.amount_due(o)))
+            else:
+                n = max(g.year - k, 0)
+                amount = ctx.corpus(o) if g.type == GoalType.RETIREMENT else ctx.amount_due(o)
+                needs.append((n, amount * ((1 + self.INFLATION) / (1 + self.RETURN)) ** n))
+        worst = 0.0
+        for n, _ in needs:
+            saved = sum(ctx.household.surplus_at(k + j) / (1 + self.RETURN) ** j for j in range(1, n + 1))
+            worst = max(worst, sum(v for m, v in needs if m <= n) - saved)
+        return worst
+
+    def decide(self, ctx: Context) -> Decision:
+        d = super().decide(ctx)
+        have = ctx.accounts[POOL].net_liquid(ctx.tau) + ctx.surplus
+        due = [st for st in ctx.states if st.due_now(ctx.k) and not st.goal.high_priority]
+        for st in sorted(due, key=lambda s: -s.goal.priority):
+            D = ctx.amount_due(st)
+            f = 1.0 if D <= 0 else float(np.clip((have - self.hold_back(ctx, st)) / D, 0.0, 1.0))
+            if f < 1.0 - 1e-9 and not st.last_chance(ctx.k):
+                d.postpone.add(st.goal.name)
+                continue
+            d.pay[st.goal.name] = f
+            have -= f * D
+        return d
+
+
 class GlidePath(Policy):
     """Equity share = (100 - age)/100 clipped to [20%, 80%] (the rest in debt); age = start age + years elapsed."""
 
@@ -175,7 +223,9 @@ class RollingSP(Policy):
 
     def __init__(self, ds, sc_cfg: dict, branching=(4, 3, 3), params: ModelParams | None = None, name: str = "Rolling SP",
                  goal_specific: bool = True, planning_priorities: str | None = None, target_annual: dict | None = None,
-                 prior_weight: float = 1.0, time_limit: float = 30.0, mip_gap: float = 0.02, seed: int = 2026):
+                 prior_weight: float = 1.0, time_limit: float = 30.0, mip_gap: float = 0.02, seed: int = 2026,
+                 due_now_strict: bool = False, bayes_stein: bool = False,
+                 retry_time_limit: float | None = None, cache: dict | None = None):
         self.ds, self.sc_cfg = ds, sc_cfg
         self.branching = list(branching)
         self.params = params or ModelParams()
@@ -186,11 +236,17 @@ class RollingSP(Policy):
         self.prior_weight = prior_weight
         self.kw = dict(time_limit=time_limit, mip_gap=mip_gap)
         self.seed = seed
+        self.due_now_strict = due_now_strict     # a high-priority goal due this year gets a 0% shortfall limit
+        self.bayes_stein = bayes_stein           # mean returns by Bayes-Stein shrinkage of the data so far
+        self.retry_time_limit = retry_time_limit # seconds for the continuous-postponement retry (None = time_limit)
+        self.cache = cache                       # solves shared between paths whose inputs are exactly the same (None = off)
+        self.bills: list[dict] = []              # high-priority goals due at a decision: amount, money available, share paid
         self.failures = 0
         self.relaxed = 0           # years solved with continuous postponement because the exact solve found nothing
         self.solve_seconds = 0.0
 
     def reset(self) -> None:
+        self.bills = []
         self.failures = 0
         self.relaxed = 0
         self.solve_seconds = 0.0
@@ -223,6 +279,8 @@ class RollingSP(Policy):
                     out.append(replace(g, **kw))
             else:                                                 # RETIREMENT
                 out.append(replace(g, year=g.year - k, **kw))
+        if self.due_now_strict:
+            out = [replace(g, cvar_limit=0.0) if g.high_priority and g.type == GoalType.FIXED and g.year == 0 else g for g in out]
         return out
 
     def decide(self, ctx: Context) -> Decision:
@@ -239,11 +297,22 @@ class RollingSP(Policy):
         R = ctx.K - k
         branching = self.branching[: max(1, min(R, len(self.branching)))]
         asof = pd.Timestamp(f"{ctx.start + k}-03-31")
+        key = None
+        if self.cache is not None:
+            key = repr((asof, self.seed, k, branching, goals, hh, [list(map(float, h)) for h in (pool.value, pool.basis)], self.params,
+                        self.goal_specific, self.target_annual, self.prior_weight, self.bayes_stein, self.kw, self.retry_time_limit))
         try:
+            if key is not None and key in self.cache:
+                sol, was_relaxed = self.cache[key]
+                if sol is None:
+                    raise RuntimeError("the same problem already failed")
+                self.relaxed += was_relaxed
+                return self._apply(ctx, goals, sol)
             gen, _ = fit_generator(self.ds, asof, self.sc_cfg, self.goal_specific, self.target_annual, seed=self.seed + k,
-                                    prior_weight=self.prior_weight)
+                                    prior_weight=self.prior_weight, bayes_stein=self.bayes_stein)
             tree = build_tree(gen, branching, np.random.default_rng(self.seed + 31 * k), match=True)
             dt = build_decision_tree(tree, goals)
+            was_relaxed = 0
             try:
                 sol = solve(dt, build_schedules(dt, goals, self.params, hh), hh, self.params, **self.kw)
             except Exception as exc:
@@ -252,13 +321,24 @@ class RollingSP(Policy):
                 # the integer plan and far better than ignoring the optimiser.
                 log.warning("exact solve failed at year %d (%s); retrying with continuous postponement", k, str(exc)[:80])
                 relaxed = replace(self.params, binary_postponement=False)
-                sol = solve(dt, build_schedules(dt, goals, relaxed, hh), hh, relaxed, **self.kw)
-                self.relaxed += 1
+                kw = dict(self.kw, time_limit=self.retry_time_limit or self.kw["time_limit"])
+                sol = solve(dt, build_schedules(dt, goals, relaxed, hh), hh, relaxed, **kw)
+                was_relaxed = 1
+            self.relaxed += was_relaxed
+            if key is not None:
+                self.cache[key] = (sol, was_relaxed)
         except Exception as exc:                                  # fall back to a neutral 60/40 + default settlement
             log.warning("optimiser failed at year %d (%s); using 60/40", k, exc)
             self.failures += 1
+            if key is not None:
+                self.cache[key] = (None, 0)
             return Decision({POOL: ctx.surplus}, {POOL: _w(0.6, 0.4)})
         self.solve_seconds += sol.seconds
+        return self._apply(ctx, goals, sol)
+
+    def _apply(self, ctx: Context, goals: list[Goal], sol) -> Decision:
+        """First-stage decision of a solved plan, and the payments due now."""
+        k, pool = ctx.k, ctx.accounts[POOL]
         tot = sol.x[0].sum(0)
         weights = tot / tot.sum() if tot.sum() > 1e-9 else _w(0.0, 1.0)
         invest = float(sol.c[0].sum())
@@ -274,4 +354,8 @@ class RollingSP(Policy):
                 postpone.add(g.name)
             else:
                 pay[g.name] = f
+        for st in ctx.states:
+            if st.goal.high_priority and st.goal.name in pay:
+                self.bills.append(dict(goal=st.goal.name, year=k, due=ctx.amount_due(st), paid_share=pay[st.goal.name],
+                                       available=pool.net_liquid(ctx.tau) + ctx.surplus))
         return Decision({POOL: min(invest, ctx.surplus)}, {POOL: weights}, pay, postpone)

@@ -1,0 +1,109 @@
+goal,type,priority,needed,funded,shortfall_frac,amount_due,shortfall_rupees,paid_year,high_priority,group,strategy,start,draw,K
+Retirement,RETIREMENT,3.0,True,0.8986698328018108,0.10133016719818921,21081251.398232013,2136166.72892991,5.0,False,near_retiree,"60/40, important first",2008,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,near_retiree,"60/40, important first",2008,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"60/40, important first",2008,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.0,1.0,4875308.080205626,4875308.080205626,5.0,False,near_retiree,"60/40, important first",2008,0,10
+Retirement,RETIREMENT,3.0,True,0.8986698328018108,0.10133016719818921,21081251.398232013,2136166.72892991,5.0,False,near_retiree,"60/40, important first",2008,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,near_retiree,"60/40, important first",2008,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"60/40, important first",2008,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.0,1.0,4875308.080205626,4875308.080205626,5.0,False,near_retiree,"60/40, important first",2008,1,10
+Retirement,RETIREMENT,3.0,True,0.8986698328018108,0.10133016719818921,21081251.398232013,2136166.72892991,5.0,False,near_retiree,"60/40, important first",2008,2,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2481751.5908253063,0.0,2.0,True,near_retiree,"60/40, important first",2008,2,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"60/40, important first",2008,2,10
+Home upgrade,FLEXIBLE,1.0,True,0.0,1.0,4875308.080205626,4875308.080205626,5.0,False,near_retiree,"60/40, important first",2008,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21123646.889497712,0.0,5.0,False,near_retiree,"60/40, important first",2009,0,10
+Child marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2499999.9999999995,5.551115123125782e-10,2.0,True,near_retiree,"60/40, important first",2009,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1504318.0880632491,0.0,4.0,True,near_retiree,"60/40, important first",2009,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.27126610371654947,0.7287338962834505,5088310.983130276,3708024.688238401,5.0,False,near_retiree,"60/40, important first",2009,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21123646.889497712,0.0,5.0,False,near_retiree,"60/40, important first",2009,1,10
+Child marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2499999.9999999995,5.551115123125782e-10,2.0,True,near_retiree,"60/40, important first",2009,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"60/40, important first",2009,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.28981306720850636,0.7101869327914936,5088310.983130276,3613651.97019856,5.0,False,near_retiree,"60/40, important first",2009,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,21123646.889497712,0.0,5.0,False,near_retiree,"60/40, important first",2009,2,10
+Child marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2499999.9999999995,5.551115123125782e-10,2.0,True,near_retiree,"60/40, important first",2009,2,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"60/40, important first",2009,2,10
+Home upgrade,FLEXIBLE,1.0,True,0.28981306720850636,0.7101869327914936,5088310.983130276,3613651.97019856,5.0,False,near_retiree,"60/40, important first",2009,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,19356199.16401678,0.0,5.0,False,near_retiree,"60/40, important first",2010,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,near_retiree,"60/40, important first",2010,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"60/40, important first",2010,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.054090316512726326,0.9459096834872737,4641140.626762943,4390099.861281263,5.0,False,near_retiree,"60/40, important first",2010,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,19356199.16401678,0.0,5.0,False,near_retiree,"60/40, important first",2010,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,near_retiree,"60/40, important first",2010,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1088235.3574365664,0.0,1.0,True,near_retiree,"60/40, important first",2010,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.043913613828585205,0.9560863861714148,4641140.626762943,4437331.369555118,5.0,False,near_retiree,"60/40, important first",2010,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,19356199.16401678,0.0,5.0,False,near_retiree,"60/40, important first",2010,2,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2364706.103064603,0.0,2.0,True,near_retiree,"60/40, important first",2010,2,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1534365.7354049613,0.0,6.0,True,near_retiree,"60/40, important first",2010,2,10
+Home upgrade,FLEXIBLE,1.0,True,0.054090316512726326,0.9459096834872737,4641140.626762943,4390099.861281263,5.0,False,near_retiree,"60/40, important first",2010,2,10
+Retirement,RETIREMENT,3.0,True,0.9485373629145424,0.05146263708545762,18645040.336789582,959522.9442959208,5.0,False,near_retiree,"60/40, important first",2011,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2406908.9409011994,0.0,2.0,True,near_retiree,"60/40, important first",2011,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1203454.4704505997,0.0,2.0,True,near_retiree,"60/40, important first",2011,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.0,1.0,4491378.38722948,4491378.38722948,5.0,False,near_retiree,"60/40, important first",2011,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,18645040.336789582,0.0,5.0,False,near_retiree,"60/40, important first",2011,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2406908.9409011994,0.0,2.0,True,near_retiree,"60/40, important first",2011,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1677264.4764525995,0.0,8.0,True,near_retiree,"60/40, important first",2011,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.0,1.0,4491378.38722948,4491378.38722948,5.0,False,near_retiree,"60/40, important first",2011,1,10
+Retirement,RETIREMENT,3.0,True,0.9485373629145424,0.05146263708545762,18645040.336789582,959522.9442959208,5.0,False,near_retiree,"60/40, important first",2011,2,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2406908.9409011994,0.0,2.0,True,near_retiree,"60/40, important first",2011,2,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1203454.4704505997,0.0,2.0,True,near_retiree,"60/40, important first",2011,2,10
+Home upgrade,FLEXIBLE,1.0,True,0.0,1.0,4491378.38722948,4491378.38722948,5.0,False,near_retiree,"60/40, important first",2011,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,17828224.09557963,0.0,5.0,False,near_retiree,"60/40, important first",2012,0,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2397998.7930948804,-5.324626946234546e-10,2.0,True,near_retiree,"60/40, important first",2012,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1349462.0816180103,0.0,5.0,True,near_retiree,"60/40, important first",2012,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.7251223339383109,0.27487766606168906,4339058.983928771,1192710.4064063446,5.0,False,near_retiree,"60/40, important first",2012,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,17828224.09557963,0.0,5.0,False,near_retiree,"60/40, important first",2012,1,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2397998.7930948804,-5.324626946234546e-10,2.0,True,near_retiree,"60/40, important first",2012,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1349462.0816180103,0.0,5.0,True,near_retiree,"60/40, important first",2012,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.7251223339383109,0.27487766606168906,4339058.983928771,1192710.4064063446,5.0,False,near_retiree,"60/40, important first",2012,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,17828224.09557963,0.0,5.0,False,near_retiree,"60/40, important first",2012,2,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2397998.7930948804,0.0,2.0,True,near_retiree,"60/40, important first",2012,2,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1107657.0607334056,0.0,1.0,True,near_retiree,"60/40, important first",2012,2,10
+Home upgrade,FLEXIBLE,1.0,True,0.6595755008745158,0.3404244991254842,4339058.983928771,1477121.9812798842,5.0,False,near_retiree,"60/40, important first",2012,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16784011.521953,0.0,5.0,False,near_retiree,"60/40, important first",2013,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2278672.985781991,0.0,2.0,True,near_retiree,"60/40, important first",2013,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1218303.1458531935,0.0,4.0,True,near_retiree,"60/40, important first",2013,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3917330.6772908387,0.0,4.0,False,near_retiree,"60/40, important first",2013,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16784011.521953,0.0,5.0,False,near_retiree,"60/40, important first",2013,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2278672.985781991,0.0,2.0,True,near_retiree,"60/40, important first",2013,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1757864.632983794,0.0,10.0,True,near_retiree,"60/40, important first",2013,1,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3917330.6772908387,0.0,4.0,False,near_retiree,"60/40, important first",2013,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16784011.521953,0.0,5.0,False,near_retiree,"60/40, important first",2013,2,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2278672.985781991,0.0,2.0,True,near_retiree,"60/40, important first",2013,2,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1393708.2936129645,0.0,6.0,True,near_retiree,"60/40, important first",2013,2,10
+Home upgrade,FLEXIBLE,1.0,True,1.0,0.0,3917330.6772908387,0.0,4.0,False,near_retiree,"60/40, important first",2013,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,15948380.22526332,0.0,5.0,False,near_retiree,"60/40, important first",2014,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2206654.9912434327,0.0,2.0,True,near_retiree,"60/40, important first",2014,0,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"60/40, important first",2014,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3951135.6990646804,4.386641826520022e-10,5.0,False,near_retiree,"60/40, important first",2014,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,15948380.22526332,0.0,5.0,False,near_retiree,"60/40, important first",2014,1,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2206654.9912434327,0.0,2.0,True,near_retiree,"60/40, important first",2014,1,10
+Medical emergency,RANDOM,3.0,False,1.0,0.0,0.0,0.0,,True,near_retiree,"60/40, important first",2014,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3951135.6990646804,4.386641826520022e-10,5.0,False,near_retiree,"60/40, important first",2014,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,15948380.22526332,0.0,5.0,False,near_retiree,"60/40, important first",2014,2,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2206654.9912434327,0.0,2.0,True,near_retiree,"60/40, important first",2014,2,10
+Medical emergency,RANDOM,3.0,True,0.9999999999999999,1.1102230246251565e-16,1729316.54676259,1.9199270470810937e-10,10.0,True,near_retiree,"60/40, important first",2014,2,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3951135.6990646804,4.386641826520022e-10,5.0,False,near_retiree,"60/40, important first",2014,2,10
+Retirement,RETIREMENT,3.0,True,0.9894269069891153,0.010573093010884715,16037250.725781437,169563.34356256554,5.0,False,near_retiree,"60/40, important first",2015,0,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2178036.605657238,-4.836212776154176e-10,2.0,True,near_retiree,"60/40, important first",2015,0,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1305055.6983718942,0.0,5.0,True,near_retiree,"60/40, important first",2015,0,10
+Home upgrade,FLEXIBLE,1.0,True,0.0,1.0,3908094.4350758856,3908094.4350758856,5.0,False,near_retiree,"60/40, important first",2015,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16037250.725781437,0.0,5.0,False,near_retiree,"60/40, important first",2015,1,10
+Child marriage,FIXED,2.0,True,1.0000000000000002,-2.220446049250313e-16,2178036.605657238,-4.836212776154176e-10,2.0,True,near_retiree,"60/40, important first",2015,1,10
+Medical emergency,RANDOM,3.0,True,0.9999999999999998,2.220446049250313e-16,1385604.1131105402,3.076659178781283e-10,6.0,True,near_retiree,"60/40, important first",2015,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.0,1.0,3908094.4350758856,3908094.4350758856,5.0,False,near_retiree,"60/40, important first",2015,1,10
+Retirement,RETIREMENT,3.0,True,0.9921748910115477,0.007825108988452345,16037250.725781437,125493.23480437622,5.0,False,near_retiree,"60/40, important first",2015,2,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2178036.605657238,0.0,2.0,True,near_retiree,"60/40, important first",2015,2,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1053127.677806341,0.0,1.0,True,near_retiree,"60/40, important first",2015,2,10
+Home upgrade,FLEXIBLE,1.0,True,0.0,1.0,3908094.4350758856,3908094.4350758856,5.0,False,near_retiree,"60/40, important first",2015,2,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16143254.38692687,0.0,5.0,False,near_retiree,"60/40, important first",2016,0,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2166666.6666666665,0.0,2.0,True,near_retiree,"60/40, important first",2016,0,10
+Medical emergency,RANDOM,3.0,True,1.0000000000000002,-2.220446049250313e-16,1663829.848973212,-3.694444414777314e-10,10.0,True,near_retiree,"60/40, important first",2016,0,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,3581013.299712745,-7.951446833659992e-10,3.0,False,near_retiree,"60/40, important first",2016,0,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16143254.38692687,0.0,5.0,False,near_retiree,"60/40, important first",2016,1,10
+Child marriage,FIXED,2.0,True,0.9999999999999998,2.220446049250313e-16,2166666.6666666665,4.810966440042345e-10,2.0,True,near_retiree,"60/40, important first",2016,1,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1039869.8128559802,0.0,1.0,True,near_retiree,"60/40, important first",2016,1,10
+Home upgrade,FLEXIBLE,1.0,True,0.9999999999999999,1.1102230246251565e-16,3581013.299712745,3.975723416829996e-10,3.0,False,near_retiree,"60/40, important first",2016,1,10
+Retirement,RETIREMENT,3.0,True,1.0,0.0,16143254.38692687,0.0,5.0,False,near_retiree,"60/40, important first",2016,2,10
+Child marriage,FIXED,2.0,True,1.0,0.0,2166666.6666666665,0.0,2.0,True,near_retiree,"60/40, important first",2016,2,10
+Medical emergency,RANDOM,3.0,True,1.0,0.0,1500406.8348250608,0.0,7.0,True,near_retiree,"60/40, important first",2016,2,10
+Home upgrade,FLEXIBLE,1.0,True,1.0000000000000002,-2.220446049250313e-16,3581013.299712745,-7.951446833659992e-10,3.0,False,near_retiree,"60/40, important first",2016,2,10

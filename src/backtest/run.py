@@ -21,7 +21,7 @@ from src.model.goals import ModelParams
 
 from .data import realised_paths
 from .engine import draw_event_years, run_path
-from .policies import FixedMix, GlidePath, RollingSP, SIPPlan, SIPReplan
+from .policies import FixedMix, GlidePath, ReservedMix, RollingSP, SIPPlan, SIPReplan
 
 _G: dict = {}          # per-process globals (dataset, realised paths, household, goals, config)
 
@@ -46,6 +46,8 @@ def make_policy(spec: dict):
     kind, bt = spec["kind"], _G["cfg"]["backtest"]
     if kind == "fixed":
         return FixedMix(0.6, 0.4)
+    if kind == "reserved":
+        return ReservedMix()
     if kind == "glide":
         return GlidePath()
     if kind == "sip":
@@ -65,7 +67,9 @@ def make_policy(spec: dict):
         target = bt["prior_means"] if spec.get("prior_means") or "prior_weight" in spec else None
         return RollingSP(_G["ds"], _G["cfg"]["scenarios"], branching=spec.get("branching", bt["branching"]), params=params, name=spec["name"],
                          goal_specific=spec.get("goal_specific", True), planning_priorities=spec.get("planning_priorities"),
-                         target_annual=target, prior_weight=spec.get("prior_weight", 1.0), time_limit=bt["time_limit"], mip_gap=bt["mip_gap"], seed=bt["seed"])
+                         target_annual=target, prior_weight=spec.get("prior_weight", 1.0), time_limit=bt["time_limit"], mip_gap=bt["mip_gap"], seed=bt["seed"],
+                         due_now_strict=spec.get("due_now_strict", False), bayes_stein=spec.get("bayes_stein", False),
+                         retry_time_limit=spec.get("retry_time_limit"), cache=_G.get("cache"))
     raise ValueError(kind)
 
 
@@ -77,7 +81,8 @@ def run_task(task: dict) -> dict:
     pol = make_policy(spec)
     res = run_path(_G["R"], start, K, _G["hh"], goals, pol, events, _G["params"].tax)
     res.strategy = spec["name"]
-    extra = dict(failures=getattr(pol, "failures", 0), relaxed=getattr(pol, "relaxed", 0), solve_seconds=getattr(pol, "solve_seconds", 0.0))
+    extra = dict(failures=getattr(pol, "failures", 0), relaxed=getattr(pol, "relaxed", 0), solve_seconds=getattr(pol, "solve_seconds", 0.0),
+                 bills=getattr(pol, "bills", []))
     return dict(task=task, result=res, events=events, **extra)
 
 

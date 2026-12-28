@@ -101,6 +101,8 @@ def build_case(req: PlanRequest, ctx: ScenarioContext) -> tuple[Household, list,
             d["retire_age"] = max(h.age + int(g.year or 0), 40)
         if g.type == "RETIREMENT" and d["retire_age"] > ctx.life.max_age:
             raise ValueError(f"{g.name}: retire_age must be at most {ctx.life.max_age}")
+        if g.high_priority and g.type == "FIXED" and g.year == 0 and g.cvar_limit is None:
+            d["cvar_limit"] = 0.0        # a protected cost due now gets no shortfall tolerance (docs/engine-test-2-results.md)
         goals.append(goal_from_dict(d, ctx.life, h.age, req.settings.retirement_real_gap))
     s = req.settings
     params = ModelParams(alpha=s.alpha, default_cvar_limit=s.default_cvar_limit, equity_cap=s.equity_cap,

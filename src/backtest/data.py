@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 from src.data.pipeline import ASSETS, Dataset
-from src.scenarios.bootstrap import BlockBootstrap
+from src.scenarios.bootstrap import BlockBootstrap, bayes_stein_means, shift_to_arithmetic_means
 from src.scenarios.generators import BootstrapGenerator
 from src.scenarios.joint import augment_debt_proxy, build_joint_monthly
 
@@ -47,16 +47,22 @@ def usable_subindices(ds_t: Dataset, min_months: int = 36) -> list[str]:
 def fit_generator(
     ds: Dataset, asof: str | pd.Timestamp, sc_cfg: dict, goal_specific: bool = True,
     target_annual: dict[str, float] | None = None, seed: int = 0, prior_weight: float = 1.0,
+    bayes_stein: bool = False,
 ) -> tuple[BootstrapGenerator, list[str]]:
     """Fit the block-bootstrap generator on data up to ``asof`` only. Returns it and the inflation series used.
 
     Sub-index inflation is included only when the training window already holds at least 36 months of it
     (spread-over-general imputation for the earlier months, as in Stage 2); otherwise general inflation only.
+    ``bayes_stein`` replaces the historical mean asset returns by their Bayes-Stein estimates from the same window.
     """
     ds_t = truncate_dataset(ds, asof)
     series = ["general"] + (usable_subindices(ds_t) if goal_specific else [])
     J = build_joint_monthly(ds_t, series, sc_cfg.get("train_start"), subindex="spread", seed=seed)
     if sc_cfg.get("augment_debt_noise", True):
         J, _ = augment_debt_proxy(J, ds_t, seed=seed)
+    if bayes_stein:
+        if target_annual:
+            raise ValueError("bayes_stein and target_annual both set the mean returns; use one")
+        J = shift_to_arithmetic_means(J, bayes_stein_means(J, list(ASSETS))[0])
     boot = BlockBootstrap.from_frame(J, sc_cfg.get("block_months", 12), target_annual=target_annual, prior_weight=prior_weight)
     return BootstrapGenerator(boot), series

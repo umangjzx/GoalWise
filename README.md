@@ -130,7 +130,8 @@ python scripts/stage3_report.py     # offline; writes results/stage3/
 Model in one paragraph. Decisions at every node: money added and holdings per goal sub-portfolio and asset,
 transfers between sub-portfolios, the fraction of each due amount that is paid, and (FLEXIBLE goals) a binary for
 the year of payment. Constraints: wealth balance, no short selling or borrowing, surplus limit, equity cap, tax on
-realised gains, and a soft Rockafellar-Uryasev CVaR limit on the shortfall *fraction* of each high-priority goal.
+realised gains, and a soft Rockafellar-Uryasev CVaR limit on the shortfall *fraction* of each high-priority goal
+(25% by default; 0% for a fixed-date high-priority goal due this year, adopted after `docs/engine-test-2-results.md`).
 Objective: expected priority-weighted funded fractions minus shortfall, postponement and CVaR-violation penalties
 (plus a tiny reward for terminal wealth so unspent surplus is not left arbitrary).
 
