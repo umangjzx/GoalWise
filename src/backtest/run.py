@@ -21,7 +21,7 @@ from src.model.goals import ModelParams
 
 from .data import realised_paths
 from .engine import draw_event_years, run_path
-from .policies import FixedMix, GlidePath, RollingSP, SIPPlan, SIPReplan
+from .policies import FixedMix, GlidePath, ReservedMix, RollingSP, SIPPlan, SIPReplan
 
 _G: dict = {}          # per-process globals (dataset, realised paths, household, goals, config)
 
@@ -46,6 +46,8 @@ def make_policy(spec: dict):
     kind, bt = spec["kind"], _G["cfg"]["backtest"]
     if kind == "fixed":
         return FixedMix(0.6, 0.4)
+    if kind == "reserved":
+        return ReservedMix()
     if kind == "glide":
         return GlidePath()
     if kind == "sip":

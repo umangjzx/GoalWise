@@ -1,10 +1,11 @@
-"""Generate the 12 households of docs/engine-test-plan.md (Part 3) from its fixed rules and seed.
+"""Generate the test households of docs/engine-test-plan.md (12) and docs/engine-test-plan-2.md (24) from fixed rules and seeds.
 
     python scripts/make_test_households.py        # writes data/inputs/households_enginetest/*.yaml; refuses to overwrite
+    python scripts/make_test_households.py 2      # the 24 of the second test, in households_enginetest2/
 
 Details the plan leaves open, settled here before any run: resources = starting wealth + the surpluses of years 0-10 in today's
 rupees at 5% inflation; need = the goal amounts, with the medical goal weighted by its chance of happening within 10 years and
-retirement by its corpus; RETIREMENT goes to the six oldest; the medical bill is 0.4 to 2.7 times the yearly surplus, the range in
+retirement by its corpus; RETIREMENT goes to the older half; the medical bill is 0.4 to 2.7 times the yearly surplus, the range in
 the six existing households; the other goals share the remaining need at random; amounts are rounded to Rs 10,000.
 """
 from __future__ import annotations
@@ -22,11 +23,10 @@ from src.data.config import load_config, resolve
 from src.data.lifetable import read_life_table
 from src.model.goals import retirement_factor
 
-SEED, N = 20261228, 12
-OUT = ROOT / "data/inputs/households_enginetest"
+SETS = {"1": (20261228, 12, "h", "households_enginetest"), "2": (20261229, 24, "k", "households_enginetest2")}
 
 
-def households() -> list[dict]:
+def households(SEED: int, N: int, prefix: str) -> list[dict]:
     cfg = load_config()
     life = read_life_table(resolve(cfg, cfg["lifetable"]["csv"]), "total", cfg["lifetable"]["max_age"])
     rng = np.random.default_rng(SEED)
@@ -58,17 +58,19 @@ def households() -> list[dict]:
         for k, x in zip(others, rng.dirichlet(np.full(len(others), 4.0))):
             goals[k]["target"] = float(max(np.round(x * rest / weight[k], -4), 1e4))
         w = dict(zip(("equity", "debt", "gold"), map(float, wealth)))
-        out.append(dict(name=f"h{i + 1:02d}", ratio=ratio, case=dict(
+        out.append(dict(name=f"{prefix}{i + 1:02d}", ratio=ratio, case=dict(
             household=dict(age=age, surplus=surplus, step_up=step, initial_wealth=w, initial_basis=dict(w)),
             model=dict(alpha=0.90, default_cvar_limit=0.25, terminal_return=0.07, retirement_real_gap=0.014), goals=goals)))
     return out
 
 
 def main() -> int:
+    SEED, N, prefix, folder = SETS[sys.argv[1] if len(sys.argv) > 1 else "1"]
+    OUT = ROOT / "data/inputs" / folder
     if OUT.exists() and any(OUT.glob("*.yaml")):
         raise SystemExit(f"{OUT} already has households; they are frozen by the test plan")
     OUT.mkdir(parents=True, exist_ok=True)
-    for h in households():
+    for h in households(SEED, N, prefix):
         c = h["case"]
         head = f"# Engine test household {h['name']} (seed {SEED}): age {c['household']['age']}, need about {h['ratio']:g} times resources. Do not edit.\n"
         (OUT / f"{h['name']}.yaml").write_text(head + yaml.safe_dump(c, sort_keys=False, width=200), encoding="utf-8")

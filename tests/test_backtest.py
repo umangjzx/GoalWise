@@ -300,3 +300,55 @@ def test_due_now_strict_only_changes_high_priority_bills_in_hand():
     assert lim(True, 1, ev=5)["Medical"] is None                                 # not happened yet
     assert lim(True, 3)["School"] == 0.0                                         # due this year
     assert lim(False, 1, ev=1)["Medical"] is None                                # off by default
+
+
+# ---------------------------------------------------------------------------------------------- 60/40, important goals first
+def _reserved_case(wealth, surplus, goals, k=0, event=None):
+    from src.backtest.engine import GoalState
+    from src.backtest.policies import ReservedMix
+    ctx = _ctx(goals, k)
+    ctx.states = [GoalState(g, event_year=event if g.type == GoalType.RANDOM else None) for g in goals]
+    ctx.household, ctx.surplus = Household(surplus, step_up=0.0), surplus
+    ctx.accounts = {POOL: Holdings(np.array([0.0, wealth, 0.0]), np.array([0.0, wealth, 0.0]))}
+    return ReservedMix(), ctx
+
+
+def test_reserved_mix_holds_back_the_hand_worked_amount():
+    home = Goal("Home", 500_000, GoalType.FIXED, year=0, priority=1.0)
+    school = Goal("School", 1_000_000, GoalType.FIXED, year=2, priority=3.0, high_priority=True)
+    pol, ctx = _reserved_case(900_000, 100_000, [home, school])
+    # school: 10 lakh x (1.06 / 1.08)^2 = 963,306; savings to come: 100,000 / 1.08 + 100,000 / 1.08^2 = 178,326; hold back 784,979
+    held = pol.hold_back(ctx, ctx.states[0])
+    assert held == pytest.approx(963_305.9 - 178_326.5, abs=1.0)
+    assert pol.decide(ctx).pay["Home"] == pytest.approx((1_000_000 - held) / 500_000)      # 43% of the home
+
+
+def test_reserved_mix_ignores_less_important_goals_and_keeps_one_medical_bill():
+    home = Goal("Home", 500_000, GoalType.FLEXIBLE, year=0, max_postpone=1, priority=2.0)
+    trip = Goal("Trip", 900_000, GoalType.FIXED, year=1, priority=1.0)
+    med = Goal("Medical", 300_000, GoalType.RANDOM, annual_prob=0.05, priority=1.5, high_priority=True)
+    pol, ctx = _reserved_case(700_000, 0.0, [home, trip, med], event=7)
+    assert pol.hold_back(ctx, ctx.states[0]) == pytest.approx(300_000)       # the trip matters less; a future event is not peeked at
+    assert pol.decide(ctx).postpone == {"Home"}                              # 4 lakh free for a 5 lakh home: wait
+    ctx.states[2].settled = True
+    assert pol.decide(ctx).pay == {"Home": 1.0}                              # the bill has been and gone
+
+
+def test_reserved_mix_needs_are_checked_at_every_due_date():
+    home = Goal("Home", 100_000, GoalType.FIXED, year=0, priority=1.0)
+    near = Goal("Near", 1_000_000, GoalType.FIXED, year=1, priority=3.0)
+    far = Goal("Far", 100_000, GoalType.FIXED, year=9, priority=3.0)
+    pol, ctx = _reserved_case(0.0, 200_000, [home, near, far])
+    assert pol.hold_back(ctx, ctx.states[0]) == pytest.approx(1_000_000 * 1.06 / 1.08 - 200_000 / 1.08)   # later savings cannot pay the near goal
+
+
+def test_reserved_mix_saves_school_where_plain_60_40_spends_on_the_home():
+    from src.backtest.policies import ReservedMix
+    goals = [Goal("Home", 1_000_000, GoalType.FLEXIBLE, year=2, max_postpone=1, priority=1.0),
+             Goal("School", 1_000_000, GoalType.FIXED, year=4, priority=3.0, high_priority=True)]
+    hh = Household(100_000, step_up=0.0, initial_wealth=(0.0, 900_000, 0.0))
+    R = realised(eq=0.08, debt=0.08, infl=0.06)
+    run = lambda p: run_path(R, 2000, 6, hh, goals, p, {}, TaxRates(0, 0, 0)).goals.funded
+    plain, careful = run(FixedMix()), run(ReservedMix())
+    assert plain["School"] < 0.6 and careful["School"] > 0.999
+    assert careful["Home"] < plain["Home"]

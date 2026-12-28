@@ -1,0 +1,41 @@
+# Engine test household k03 (seed 20261229): age 37, need about 1.4 times resources. Do not edit.
+household:
+  age: 37
+  surplus: 400000.0
+  step_up: 0.032
+  initial_wealth:
+    equity: 310000.0
+    debt: 330000.0
+    gold: 260000.0
+  initial_basis:
+    equity: 310000.0
+    debt: 330000.0
+    gold: 260000.0
+model:
+  alpha: 0.9
+  default_cvar_limit: 0.25
+  terminal_return: 0.07
+  retirement_real_gap: 0.014
+goals:
+- name: Education 1
+  type: FIXED
+  year: 9
+  inflation: education
+  priority: 3.0
+  high_priority: true
+  target: 5040000.0
+- name: Home
+  type: FLEXIBLE
+  year: 3
+  max_postpone: 1
+  postpone_penalty: 0.1
+  inflation: housing
+  priority: 1.5
+  target: 1730000.0
+- name: Medical emergency
+  type: RANDOM
+  annual_prob: 0.05
+  inflation: health
+  priority: 2.5
+  high_priority: true
+  target: 390000.0

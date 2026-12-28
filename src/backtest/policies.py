@@ -53,6 +53,54 @@ class FixedMix(Policy):
         return Decision({POOL: ctx.surplus}, {POOL: self.w})
 
 
+class ReservedMix(FixedMix):
+    """The same fixed mix run by a careful family: goals that matter less are paid only from money that the more important
+    ones do not need (docs/engine-test-plan-2.md). No simulation, only today's costs, wealth and SIP-calculator arithmetic.
+
+    High-priority goals are paid when due, as far as the money goes. Any other lump-sum goal waits for, or in its last year is
+    limited to, the free money: what is available now minus the amount to hold back for every unsettled goal that is
+    high-priority or has a higher priority number. That amount is the largest, over those goals' due dates, of the needs due by
+    then less the savings still to come by then, both in present value. One full RANDOM bill is held back until it happens.
+    """
+
+    INFLATION, RETURN = 0.06, 0.08
+
+    def __init__(self, name: str = "60/40, important first"):
+        super().__init__(0.6, 0.4, name=name)
+
+    def hold_back(self, ctx: Context, st: GoalState) -> float:
+        k, needs = ctx.k, []                                             # (years from now, present value)
+        for o in ctx.states:
+            g = o.goal
+            if o is st or o.settled or not (g.high_priority or g.priority > st.goal.priority):
+                continue
+            if g.type == GoalType.RANDOM:
+                needs.append((0, ctx.amount_due(o)))
+            else:
+                n = max(g.year - k, 0)
+                amount = ctx.corpus(o) if g.type == GoalType.RETIREMENT else ctx.amount_due(o)
+                needs.append((n, amount * ((1 + self.INFLATION) / (1 + self.RETURN)) ** n))
+        worst = 0.0
+        for n, _ in needs:
+            saved = sum(ctx.household.surplus_at(k + j) / (1 + self.RETURN) ** j for j in range(1, n + 1))
+            worst = max(worst, sum(v for m, v in needs if m <= n) - saved)
+        return worst
+
+    def decide(self, ctx: Context) -> Decision:
+        d = super().decide(ctx)
+        have = ctx.accounts[POOL].net_liquid(ctx.tau) + ctx.surplus
+        due = [st for st in ctx.states if st.due_now(ctx.k) and not st.goal.high_priority]
+        for st in sorted(due, key=lambda s: -s.goal.priority):
+            D = ctx.amount_due(st)
+            f = 1.0 if D <= 0 else float(np.clip((have - self.hold_back(ctx, st)) / D, 0.0, 1.0))
+            if f < 1.0 - 1e-9 and not st.last_chance(ctx.k):
+                d.postpone.add(st.goal.name)
+                continue
+            d.pay[st.goal.name] = f
+            have -= f * D
+        return d
+
+
 class GlidePath(Policy):
     """Equity share = (100 - age)/100 clipped to [20%, 80%] (the rest in debt); age = start age + years elapsed."""
 

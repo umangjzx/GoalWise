@@ -106,8 +106,8 @@ def report(out: Path) -> None:
     print("D against 60/40:", "BEATS" if ahead else "BEHIND" if behind else "LEVEL")
 
 
-def save(out: Path, name: str, outs: list[dict], secs: float) -> None:
-    order = {sp["name"]: i for i, sp in enumerate(SPECS)}
+def save(out: Path, name: str, outs: list[dict], secs: float, specs: list[dict] = SPECS) -> None:
+    order = {sp["name"]: i for i, sp in enumerate(specs)}
     outs = sorted(outs, key=lambda o: (order[o["result"].strategy], o["task"]["start"], o["task"]["draw"]))
     gl, pl = bt.collect(outs, name)
     bills = pd.DataFrame([dict(group=name, strategy=o["result"].strategy, start=o["task"]["start"], draw=o["task"]["draw"], **b)
