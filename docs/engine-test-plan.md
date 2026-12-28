@@ -105,6 +105,17 @@ including the bad ones. If solver failures exceed 2% of yearly decisions in a st
 
 **Cost.** Estimated from earlier runs: about 2 hours for the new households and 1 hour for the existing six.
 
+### First run stopped, 28 December 2026
+
+The first run was stopped after about 20 minutes, before any household was finished or any outcome seen. With 14 solvers the laptop was at full load with
+0.9 GB of memory free, so solves hit their 30 s clock limit and 26 yearly decisions fell back to 60/40. Changes before the restart:
+
+- 8 solvers at once instead of 14.
+- The retry with continuous postponement may take 180 s instead of 30 s. The exact solve keeps its 30 s limit.
+- Yearly problems with exactly the same inputs are solved once and shared between event draws and between A and B. Checked on four paths: identical results.
+
+Strategies, households, windows, measures and decision rules are unchanged. The cost estimate above was too low: five-goal households take about 13 s per decision.
+
 ## Part 4. What this test cannot show
 
 - All windows overlap and share one market history. New households are new needs, not new markets, so 9 starts is the real sample at best.

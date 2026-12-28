@@ -1,7 +1,7 @@
 """Run and judge the engine test of docs/engine-test-plan.md.
 
-    python scripts/engine_test.py --set new          # the 12 generated households (main test), about 2 hours
-    python scripts/engine_test.py --set existing     # the six existing households (secondary), about 1 hour
+    python scripts/engine_test.py --set new          # the 12 generated households (main test), several hours
+    python scripts/engine_test.py --set existing     # the six existing households (secondary)
     python scripts/engine_test.py --set new --report # only re-print the verdicts from the saved paths
     python scripts/engine_test.py --set existing --trial   # 1 household, 2 starts, 1 draw: checks the machinery only
 
@@ -10,7 +10,6 @@ A finished household is saved and skipped on restart, so an interrupted run cont
 from __future__ import annotations
 
 import argparse
-import os
 import sys
 import time
 from pathlib import Path
@@ -21,9 +20,13 @@ sys.path.insert(0, str(ROOT))
 import numpy as np
 import pandas as pd
 
+from concurrent.futures import ProcessPoolExecutor, as_completed
+
 from src.backtest import run as bt
 from src.backtest.metrics import cvar
-from src.data.config import load_config
+from src.data.config import resolve
+from src.data.lifetable import read_life_table
+from src.model.io import load_case
 
 SPECS = [
     dict(kind="fixed", name="60/40"),
@@ -32,7 +35,20 @@ SPECS = [
     dict(kind="sp", name="D", bayes_stein=True, due_now_strict=True),
 ]
 STARTS, DRAWS, YEARS, FULL, Z = list(range(2008, 2017)), 3, 10, 0.999, 2.3
+WORKERS, RETRY_LIMIT = 8, 180.0
 DIRS = {"new": "households_enginetest", "existing": "households"}
+
+
+def piece(job: tuple) -> tuple:
+    """All draws of one start year for the strategies in ``specs``, in one process, so identical problems are solved once."""
+    file, start, draws, specs = job
+    if bt._G.get("case") != file:
+        cfg = bt._G["cfg"]
+        life = read_life_table(resolve(cfg, cfg["lifetable"]["csv"]), "total", cfg["lifetable"]["max_age"])
+        hh, goals, params = load_case(Path(file), life)
+        bt._G.update(hh=hh, goals=goals, params=params, case=file)
+    bt._G["cache"] = {}
+    return file, [bt.run_task(dict(spec=dict(sp, retry_time_limit=RETRY_LIMIT), start=start, draw=r, K=YEARS)) for sp in specs for r in range(draws)]
 
 
 def scores(gl: pd.DataFrame) -> pd.DataFrame:
@@ -90,35 +106,43 @@ def report(out: Path) -> None:
     print("D against 60/40:", "BEATS" if ahead else "BEHIND" if behind else "LEVEL")
 
 
+def save(out: Path, name: str, outs: list[dict], secs: float) -> None:
+    order = {sp["name"]: i for i, sp in enumerate(SPECS)}
+    outs = sorted(outs, key=lambda o: (order[o["result"].strategy], o["task"]["start"], o["task"]["draw"]))
+    gl, pl = bt.collect(outs, name)
+    bills = pd.DataFrame([dict(group=name, strategy=o["result"].strategy, start=o["task"]["start"], draw=o["task"]["draw"], **b)
+                          for o in outs for b in o["bills"]],
+                         columns=["group", "strategy", "start", "draw", "goal", "year", "due", "paid_share", "available"])
+    d = out / name
+    d.mkdir(parents=True, exist_ok=True)
+    pl.to_csv(d / "paths.csv", index=False)
+    bills.to_csv(d / "bills.csv", index=False)
+    gl.to_csv(d / "goals.csv", index=False)                  # last: its presence marks the household as done
+    print(f"{name}: {len(outs)} paths, {secs:.0f} s so far, failures {int(pl.failures.sum())}, relaxed {int(pl.relaxed.sum())}", flush=True)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--set", choices=DIRS, required=True)
     ap.add_argument("--report", action="store_true")
     ap.add_argument("--trial", action="store_true")
     args = ap.parse_args()
-    cfg = load_config()
     out = ROOT / "results" / ("engine_test_trial" if args.trial else f"engine_test_{args.set}")
     if not args.report:
         starts, draws = (STARTS[::8], 1) if args.trial else (STARTS, DRAWS)
         files = sorted((ROOT / "data/inputs" / DIRS[args.set]).glob("*.yaml"))[-1 if args.trial else None:]
         t0 = time.time()
-        for f in files:
-            d = out / f.stem
-            if (d / "goals.csv").exists():
-                print(f"{f.stem}: already done", flush=True)
-                continue
-            os.environ["GOALWISE_BACKTEST_CASE"] = str(f)
-            outs = bt.run_many([dict(spec=sp, start=s, draw=r, K=YEARS) for sp in SPECS for s in starts for r in range(draws)],
-                               cfg["backtest"]["workers"])
-            gl, pl = bt.collect(outs, f.stem)
-            bills = pd.DataFrame([dict(group=f.stem, strategy=o["result"].strategy, start=o["task"]["start"], draw=o["task"]["draw"], **b)
-                                  for o in outs for b in o["bills"]],
-                                 columns=["group", "strategy", "start", "draw", "goal", "year", "due", "paid_share", "available"])
-            d.mkdir(parents=True, exist_ok=True)
-            pl.to_csv(d / "paths.csv", index=False)
-            bills.to_csv(d / "bills.csv", index=False)
-            gl.to_csv(d / "goals.csv", index=False)                  # last: its presence marks the household as done
-            print(f"{f.stem}: {len(outs)} paths, {time.time() - t0:.0f} s so far, failures {int(pl.failures.sum())}, relaxed {int(pl.relaxed.sum())}", flush=True)
+        todo = [f for f in files if not (out / f.stem / "goals.csv").exists()]
+        print(f"{len(files) - len(todo)} households already done, {len(todo)} to run", flush=True)
+        parts, need = {str(f): [] for f in todo}, 2 * len(starts)
+        with ProcessPoolExecutor(WORKERS, initializer=bt._init) as ex:
+            # A and B share their solves; 60/40 costs nothing
+            jobs = [ex.submit(piece, (str(f), s, draws, specs)) for f in todo for s in starts for specs in (SPECS[:3], SPECS[3:])]
+            for fut in as_completed(jobs):
+                file, outs = fut.result()
+                parts[file].append(outs)
+                if len(parts[file]) == need:
+                    save(out, Path(file).stem, [o for p in parts[file] for o in p], time.time() - t0)
     report(out)
     return 0
 

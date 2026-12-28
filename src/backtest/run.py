@@ -66,7 +66,8 @@ def make_policy(spec: dict):
         return RollingSP(_G["ds"], _G["cfg"]["scenarios"], branching=spec.get("branching", bt["branching"]), params=params, name=spec["name"],
                          goal_specific=spec.get("goal_specific", True), planning_priorities=spec.get("planning_priorities"),
                          target_annual=target, prior_weight=spec.get("prior_weight", 1.0), time_limit=bt["time_limit"], mip_gap=bt["mip_gap"], seed=bt["seed"],
-                         due_now_strict=spec.get("due_now_strict", False), bayes_stein=spec.get("bayes_stein", False))
+                         due_now_strict=spec.get("due_now_strict", False), bayes_stein=spec.get("bayes_stein", False),
+                         retry_time_limit=spec.get("retry_time_limit"), cache=_G.get("cache"))
     raise ValueError(kind)
 
 

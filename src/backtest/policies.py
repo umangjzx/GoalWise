@@ -176,7 +176,8 @@ class RollingSP(Policy):
     def __init__(self, ds, sc_cfg: dict, branching=(4, 3, 3), params: ModelParams | None = None, name: str = "Rolling SP",
                  goal_specific: bool = True, planning_priorities: str | None = None, target_annual: dict | None = None,
                  prior_weight: float = 1.0, time_limit: float = 30.0, mip_gap: float = 0.02, seed: int = 2026,
-                 due_now_strict: bool = False, bayes_stein: bool = False):
+                 due_now_strict: bool = False, bayes_stein: bool = False,
+                 retry_time_limit: float | None = None, cache: dict | None = None):
         self.ds, self.sc_cfg = ds, sc_cfg
         self.branching = list(branching)
         self.params = params or ModelParams()
@@ -189,6 +190,8 @@ class RollingSP(Policy):
         self.seed = seed
         self.due_now_strict = due_now_strict     # a high-priority goal due this year gets a 0% shortfall limit
         self.bayes_stein = bayes_stein           # mean returns by Bayes-Stein shrinkage of the data so far
+        self.retry_time_limit = retry_time_limit # seconds for the continuous-postponement retry (None = time_limit)
+        self.cache = cache                       # solves shared between paths whose inputs are exactly the same (None = off)
         self.bills: list[dict] = []              # high-priority goals due at a decision: amount, money available, share paid
         self.failures = 0
         self.relaxed = 0           # years solved with continuous postponement because the exact solve found nothing
@@ -246,11 +249,22 @@ class RollingSP(Policy):
         R = ctx.K - k
         branching = self.branching[: max(1, min(R, len(self.branching)))]
         asof = pd.Timestamp(f"{ctx.start + k}-03-31")
+        key = None
+        if self.cache is not None:
+            key = repr((asof, self.seed, k, branching, goals, hh, [list(map(float, h)) for h in (pool.value, pool.basis)], self.params,
+                        self.goal_specific, self.target_annual, self.prior_weight, self.bayes_stein, self.kw, self.retry_time_limit))
         try:
+            if key is not None and key in self.cache:
+                sol, was_relaxed = self.cache[key]
+                if sol is None:
+                    raise RuntimeError("the same problem already failed")
+                self.relaxed += was_relaxed
+                return self._apply(ctx, goals, sol)
             gen, _ = fit_generator(self.ds, asof, self.sc_cfg, self.goal_specific, self.target_annual, seed=self.seed + k,
                                     prior_weight=self.prior_weight, bayes_stein=self.bayes_stein)
             tree = build_tree(gen, branching, np.random.default_rng(self.seed + 31 * k), match=True)
             dt = build_decision_tree(tree, goals)
+            was_relaxed = 0
             try:
                 sol = solve(dt, build_schedules(dt, goals, self.params, hh), hh, self.params, **self.kw)
             except Exception as exc:
@@ -259,13 +273,24 @@ class RollingSP(Policy):
                 # the integer plan and far better than ignoring the optimiser.
                 log.warning("exact solve failed at year %d (%s); retrying with continuous postponement", k, str(exc)[:80])
                 relaxed = replace(self.params, binary_postponement=False)
-                sol = solve(dt, build_schedules(dt, goals, relaxed, hh), hh, relaxed, **self.kw)
-                self.relaxed += 1
+                kw = dict(self.kw, time_limit=self.retry_time_limit or self.kw["time_limit"])
+                sol = solve(dt, build_schedules(dt, goals, relaxed, hh), hh, relaxed, **kw)
+                was_relaxed = 1
+            self.relaxed += was_relaxed
+            if key is not None:
+                self.cache[key] = (sol, was_relaxed)
         except Exception as exc:                                  # fall back to a neutral 60/40 + default settlement
             log.warning("optimiser failed at year %d (%s); using 60/40", k, exc)
             self.failures += 1
+            if key is not None:
+                self.cache[key] = (None, 0)
             return Decision({POOL: ctx.surplus}, {POOL: _w(0.6, 0.4)})
         self.solve_seconds += sol.seconds
+        return self._apply(ctx, goals, sol)
+
+    def _apply(self, ctx: Context, goals: list[Goal], sol) -> Decision:
+        """First-stage decision of a solved plan, and the payments due now."""
+        k, pool = ctx.k, ctx.accounts[POOL]
         tot = sol.x[0].sum(0)
         weights = tot / tot.sum() if tot.sum() > 1e-9 else _w(0.0, 1.0)
         invest = float(sol.c[0].sum())
