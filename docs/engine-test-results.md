@@ -1,5 +1,8 @@
 # Engine test: results
 
+> **Later result:** the second test (`engine-test-2-results.md`) found that a 60/40 family that holds money back for important goals protects them more often than the
+> optimiser does, and that change 1 passes its new rule on new households. Read the claim at the end of this page together with that result.
+
 Run on 28 December 2026 by the rules in `engine-test-plan.md`, which were committed before the run. Tables: `results/engine_test_new/`,
 `results/engine_test_existing/`. Reprint: `python scripts/engine_test.py --set new --report`.
 
