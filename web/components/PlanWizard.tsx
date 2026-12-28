@@ -411,7 +411,7 @@ function GoalEditor({
           <span>
             <span className="font-medium">Protect this goal in bad markets</span>
             <HelpTip label="protecting a goal">
-              Adds a hard limit on how far this goal may fall short in the worst tenth of simulated futures (a CVaR limit). It can lower expected returns to keep this goal safe. Use it for essentials.
+              Adds a hard limit on how far this goal may fall short in the worst tenth of simulated futures (a CVaR limit). It can lower expected returns to keep this goal safe. If the cost is due this year (0 years), the plan aims to pay it in full. Use it for essentials.
             </HelpTip>
             <span className="mt-0.5 block text-xs text-slate-500">Recommended for essentials like education or medical emergencies.</span>
           </span>
@@ -677,7 +677,7 @@ function ReviewStep({ value, onChange, defaults, err }: { value: PlanRequest; on
             field="settings.default_cvar_limit"
             error={err("settings.default_cvar_limit")}
             hint="0 = never short, 1 = no limit"
-            help={<HelpTip label="allowed shortfall">For protected goals: the largest average shortfall (as a share of the goal) allowed in the worst-case futures.</HelpTip>}
+            help={<HelpTip label="allowed shortfall">For protected goals: the largest average shortfall (as a share of the goal) allowed in the worst-case futures. A protected fixed-date goal due this year is always planned with 0.</HelpTip>}
           />
           <NumField
             label="Max equity in any goal"

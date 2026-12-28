@@ -59,4 +59,6 @@ homes and the protected-goal measure does not, so which strategy looks better de
 
 ## Status
 
-Change 1 has passed its rule but is not switched on yet: it is still off by default in the code.
+Change 1 was switched on in the app on 28 December 2026 (`build_case` in `src/api/service.py`): a protected fixed-date goal due this year (year 0) gets a 0% shortfall
+limit unless the request sets its own. A plan with no such goal is unchanged; the rule matters when a bill has arrived and the plan is made again. The back-test code keeps it
+off by default (`due_now_strict`), so the saved results, including the back-test page of the app, are still those of the earlier settings and can be reproduced.
